@@ -1,0 +1,213 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Steam Complaint Annotator</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{
+  --bg:#f7f7f8; --panel:#fff; --ink:#15171a; --muted:#6b7280; --line:#e4e4e7;
+  --perf:#1d4ed8; --perf-bg:#e6edff; --story:#a3410b; --story-bg:#fdeee0;
+  --ok:#15803d; --warn:#b45309;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --bg:#17181b; --panel:#202126; --ink:#eceef1; --muted:#9ca3af; --line:#33343a;
+  --perf:#93b4ff; --perf-bg:#1e2a4d; --story:#f0b183; --story-bg:#40281a;
+  --ok:#86efac; --warn:#fcd34d;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.55 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 90px}
+h1{font-size:17px;margin:0 0 2px;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:13px;margin-bottom:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--muted);margin-bottom:14px}
+.tag{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+.rec{color:var(--ok)} .notrec{color:var(--warn)}
+.review{white-space:pre-wrap;word-break:break-word;font-size:15.5px;max-height:46vh;overflow:auto;
+  padding-right:6px;border-left:3px solid var(--line);padding-left:14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel);
+  color:var(--ink);border-radius:9px;padding:9px 14px}
+button:hover{border-color:var(--muted)}
+button.on[data-k=perf]{background:var(--perf-bg);border-color:var(--perf);color:var(--perf);font-weight:600}
+button.on[data-k=story]{background:var(--story-bg);border-color:var(--story);color:var(--story);font-weight:600}
+button.on[data-k=unsure]{border-color:var(--warn);color:var(--warn);font-weight:600}
+kbd{font:600 11px ui-monospace,monospace;background:var(--bg);border:1px solid var(--line);
+  border-radius:4px;padding:1px 5px;margin-left:6px;color:var(--muted)}
+input[type=text]{font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);
+  border-radius:8px;padding:8px 10px}
+#notes{width:100%;margin-top:12px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--panel);border-top:1px solid var(--line);
+  padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:13px}
+.bar .grow{flex:1}
+.prog{height:5px;background:var(--bg);border-radius:3px;overflow:hidden;margin-top:10px}
+.prog i{display:block;height:100%;background:var(--perf);width:0}
+.setup{display:grid;gap:12px}
+.codebook{font-size:13px;color:var(--muted);margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+.codebook b{color:var(--ink)}
+.hide{display:none}
+</style>
+
+<div class="wrap">
+  <h1>Steam complaint annotator</h1>
+  <div class="sub">Two independent binary labels per review: performance complaint, story complaint.</div>
+
+  <div id="setup" class="card setup">
+    <label>Your annotator ID (e.g. <code>A1</code>, <code>A2</code>) <br>
+      <input type="text" id="who" placeholder="A1" autocomplete="off"></label>
+    <label>Pool file (<code>data/pool/*_pool.jsonl</code>)<br>
+      <input type="file" id="file" accept=".jsonl,.json,.csv"></label>
+    <label>Limit to first N items (blank = all; use e.g. 200 for the double-labelled subset)<br>
+      <input type="text" id="limit" placeholder="" inputmode="numeric"></label>
+    <div><button id="start">Start</button></div>
+    <div class="codebook">
+      <b>performance complaint</b> — the reviewer reports the game running badly on their
+      machine or being technically unstable: low or unstable frame rate, stutter, hitching,
+      crashes, freezes, long loads, memory problems, driver issues, or "unoptimised/unplayable"
+      in a technical sense.<br>
+      <b>not</b> a performance complaint: praise ("runs great", "no crashes for me"),
+      balance or difficulty gripes, bad UI design, or bugs that are purely cosmetic/logic
+      glitches with no stated impact on running the game.<br><br>
+      <b>story complaint</b> — the reviewer expresses dissatisfaction with the narrative:
+      plot, writing, dialogue, voice acting as writing, characters, ending, narrative pacing,
+      or quest/mission writing.<br>
+      <b>not</b> a story complaint: praise of the story, complaints about gameplay systems,
+      graphics, price, or DRM.<br><br>
+      Label what the <b>reviewer asserts</b>, including negation ("I had zero crashes" = no
+      perf complaint). Sarcasm counts as a complaint if the intent is clearly negative.
+      Use <b>unsure</b> sparingly — those items get adjudicated, not dropped silently.
+    </div>
+  </div>
+
+  <div id="app" class="hide">
+    <div class="card">
+      <div class="meta" id="meta"></div>
+      <div class="review" id="review"></div>
+      <div class="btns">
+        <button data-k="perf">performance complaint<kbd>P</kbd></button>
+        <button data-k="story">story complaint<kbd>S</kbd></button>
+        <button data-k="unsure">unsure<kbd>U</kbd></button>
+        <button id="neither">neither<kbd>0</kbd></button>
+      </div>
+      <input type="text" id="notes" placeholder="note (optional)" autocomplete="off">
+      <div class="prog"><i id="progfill"></i></div>
+    </div>
+  </div>
+</div>
+
+<div id="bar" class="bar hide">
+  <button id="prev">← back</button>
+  <button id="next">next / save <kbd>↵</kbd></button>
+  <span class="grow" id="status"></span>
+  <button id="export">export CSV</button>
+</div>
+
+<script>
+const S = {items:[], i:0, who:"", ann:{}, key:""};
+const $ = s => document.querySelector(s);
+
+function save(){ try{ localStorage.setItem(S.key, JSON.stringify(S.ann)); }catch(e){} }
+function load(){ try{ return JSON.parse(localStorage.getItem(S.key)||"{}"); }catch(e){ return {}; } }
+
+function parseFile(name, text){
+  if(name.toLowerCase().endsWith(".csv")) return parseCsv(text);
+  return text.split("\n").filter(l=>l.trim()).map(l=>JSON.parse(l));
+}
+function parseCsv(text){
+  const rows=[]; let row=[], cell="", q=false;
+  for(let i=0;i<text.length;i++){ const c=text[i];
+    if(q){ if(c==='"'){ if(text[i+1]==='"'){cell+='"';i++;} else q=false; } else cell+=c; }
+    else if(c==='"') q=true;
+    else if(c===","){ row.push(cell); cell=""; }
+    else if(c==="\n"){ row.push(cell); rows.push(row); row=[]; cell=""; }
+    else if(c!=="\r") cell+=c;
+  }
+  if(cell.length||row.length){ row.push(cell); rows.push(row); }
+  const head=rows.shift();
+  return rows.filter(r=>r.length>1).map(r=>Object.fromEntries(head.map((h,j)=>[h,r[j]])));
+}
+
+function cur(){ return S.items[S.i]; }
+function rec(){
+  const id = cur().item_id;
+  if(!S.ann[id]) S.ann[id] = {perf:0, story:0, unsure:0, notes:"", seen:0};
+  return S.ann[id];
+}
+
+function render(){
+  const it = cur(), r = rec();
+  const recd = String(it.voted_up)==="true" || it.voted_up===true;
+  $("#meta").innerHTML =
+    `<span class="tag">${S.i+1} / ${S.items.length}</span>`+
+    `<span class="tag">${esc(it.game||"")}</span>`+
+    `<span class="tag ${recd?"rec":"notrec"}">${recd?"recommended":"not recommended"}</span>`+
+    `<span class="tag">${esc(it.posted_date||"")}</span>`+
+    `<span class="tag">${Math.round((+it.playtime_at_review_min||0)/60)} h played</span>`+
+    `<span class="tag">${esc(it.item_id)}</span>`;
+  $("#review").textContent = it.review || "";
+  $("#review").scrollTop = 0;
+  for(const b of document.querySelectorAll("button[data-k]")) b.classList.toggle("on", !!r[b.dataset.k]);
+  $("#notes").value = r.notes || "";
+  const done = Object.values(S.ann).filter(a=>a.seen).length;
+  $("#progfill").style.width = (100*done/S.items.length).toFixed(1)+"%";
+  $("#status").textContent = `${done} of ${S.items.length} labelled · annotator ${S.who} · saved locally`;
+}
+function esc(s){ return String(s).replace(/[&<>]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
+
+function toggle(k){ const r=rec(); r[k]=r[k]?0:1; r.seen=1; save(); render(); }
+function step(d){
+  const r=rec(); r.notes=$("#notes").value; r.seen=1; save();
+  S.i = Math.min(S.items.length-1, Math.max(0, S.i+d));
+  render();
+}
+
+document.addEventListener("keydown", e=>{
+  if($("#app").classList.contains("hide")) return;
+  if(e.target.tagName==="INPUT" && e.key!=="Enter") return;
+  const k=e.key.toLowerCase();
+  if(k==="p"){ toggle("perf"); e.preventDefault(); }
+  else if(k==="s"){ toggle("story"); e.preventDefault(); }
+  else if(k==="u"){ toggle("unsure"); e.preventDefault(); }
+  else if(k==="0"||k==="n"){ const r=rec(); r.perf=0; r.story=0; r.seen=1; save(); step(1); e.preventDefault(); }
+  else if(e.key==="Enter"||e.key==="ArrowRight"){ step(1); e.preventDefault(); }
+  else if(e.key==="ArrowLeft"||k==="b"){ step(-1); e.preventDefault(); }
+});
+for(const b of document.querySelectorAll("button[data-k]")) b.onclick=()=>toggle(b.dataset.k);
+$("#neither").onclick=()=>{ const r=rec(); r.perf=0; r.story=0; r.seen=1; save(); step(1); };
+$("#next").onclick=()=>step(1);
+$("#prev").onclick=()=>step(-1);
+
+$("#start").onclick=async()=>{
+  const who=$("#who").value.trim(), f=$("#file").files[0];
+  if(!who) return alert("enter an annotator ID");
+  if(!f) return alert("choose a pool file");
+  let items=parseFile(f.name, await f.text());
+  const lim=parseInt($("#limit").value,10);
+  if(!isNaN(lim) && lim>0) items=items.slice(0,lim);
+  if(!items.length || !items[0].item_id) return alert("file has no item_id column");
+  S.items=items; S.who=who; S.key="ann:"+who+":"+f.name+":"+items.length;
+  S.ann=load();
+  const firstUnlabelled=items.findIndex(it=>!(S.ann[it.item_id]||{}).seen);
+  S.i = firstUnlabelled<0 ? 0 : firstUnlabelled;
+  $("#setup").classList.add("hide"); $("#app").classList.remove("hide"); $("#bar").classList.remove("hide");
+  render();
+};
+
+$("#export").onclick=()=>{
+  const r0=rec(); r0.notes=$("#notes").value; save();
+  const head=["annotator","item_id","appid","game","stratum","perf","story","unsure","notes","labeled_at"];
+  const now=new Date().toISOString();
+  const lines=[head.join(",")];
+  for(const it of S.items){
+    const a=S.ann[it.item_id];
+    if(!a || !a.seen) continue;
+    lines.push([S.who,it.item_id,it.appid,it.game,it.stratum||"",a.perf?1:0,a.story?1:0,a.unsure?1:0,a.notes||"",now]
+      .map(v=>{ v=String(v); return /[",\n]/.test(v) ? '"'+v.replace(/"/g,'""')+'"' : v; }).join(","));
+  }
+  const blob=new Blob([lines.join("\n")+"\n"],{type:"text/csv"});
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download=`annotations_${S.who}_${lines.length-1}.csv`;
+  a.click();
+};
+</script>

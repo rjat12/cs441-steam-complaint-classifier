@@ -1,0 +1,6 @@
+# Colab / GPU extras (on top of requirements.txt) -- for the DistilBERT and
+# embedding models. Not installable on macOS system Python 3.9 without a wheel
+# for torch; run these in Colab.
+torch>=2.2
+transformers>=4.40
+sentence-transformers>=2.7

@@ -1,0 +1,45 @@
+# Game-disjoint splits: no appid may appear in both lists.
+# Names are the exact Steam store names -- verify with:  python -m src.verify_games
+train_val:
+  - {appid: 1091500, name: "Cyberpunk 2077"}
+  - {appid: 1245620, name: "ELDEN RING"}
+  - {appid: 949230,  name: "Cities: Skylines II"}
+  - {appid: 1716740, name: "Starfield"}
+  - {appid: 990080,  name: "Hogwarts Legacy"}
+  - {appid: 1086940, name: "Baldur's Gate 3"}
+  - {appid: 2344520, name: "Diablo® IV"}
+  - {appid: 1845910, name: "Dragon Age™: The Veilguard"}
+  - {appid: 1174180, name: "Red Dead Redemption 2"}
+  - {appid: 377160,  name: "Fallout 4"}
+  - {appid: 2124490, name: "SILENT HILL 2"}
+  - {appid: 1774580, name: "STAR WARS Jedi: Survivor™"}
+
+test:
+  - {appid: 1680880, name: "Forspoken"}
+  - {appid: 1544020, name: "The Callisto Protocol™"}
+  - {appid: 315210,  name: "Suicide Squad: Kill the Justice League"}
+  - {appid: 1496790, name: "Gotham Knights"}
+  - {appid: 1282100, name: "REMNANT II®"}
+  - {appid: 1627720, name: "Lies of P"}
+  - {appid: 1693980, name: "Dead Space"}
+
+scrape:
+  per_game: 1500          # max reviews pulled per game before filtering
+  language: english
+  review_type: all        # all | positive | negative  (keep 'all': need both)
+  filter: recent          # reproducible ordering, not weighted by helpfulness votes
+  min_chars: 120          # drop one-liners that carry no complaint signal
+  max_chars: 6000
+
+pools:
+  # Annotation pool sizes. Seeded strata exist because story complaints are rare
+  # under uniform sampling -- see docs/sampling.md
+  train_val:
+    random: 800
+    perf_seed: 350
+    story_seed: 350
+  test:
+    random: 100
+    perf_seed: 50
+    story_seed: 50
+  seed: 441
