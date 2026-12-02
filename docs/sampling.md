@@ -30,6 +30,28 @@ Two passes in `src/dedupe.py`:
 Copy-pasted review-bomb text and boilerplate templates are common on Steam and would
 otherwise leak between train and test.
 
+## Length filter (`scrape.min_chars = 40`)
+
+Measured over the 28,500-review raw pull with `scripts/length_threshold.py`:
+
+| chars | n | share of corpus | touches complaint vocabulary |
+|---|---|---|---|
+| 0-40 | 10,101 | 35.4% | 3.7% |
+| 40-60 | 2,283 | 8.0% | 13.9% |
+| 60-90 | 2,340 | 8.2% | 20.7% |
+| 90-120 | 1,664 | 5.8% | 28.1% |
+| 120-200 | 2,785 | 9.8% | 39.9% |
+| 200+ | 9,327 | 32.7% | 73.4% |
+
+A third of Steam reviews are under 40 characters and almost none of them say anything
+about performance or story ("10/10", "good game", a single emote) -- those are dropped.
+Above 40 characters the rate jumps sharply, and the 40-120 band holds roughly 1,250
+reviews that do touch complaint vocabulary, including the terse ones the deployed app
+would actually meet: "i get 15 fps", "dead fps", "full of bugs". An earlier threshold of
+120 discarded all of those, which would have biased the dataset toward long-form reviews
+and made the task easier than the real thing. Final filter: 40 <= chars <= 6000, keeping
+64.6% of the pull.
+
 ## Stratified pools (why the sample is not uniform)
 
 The proposal review flagged that story complaints are rare, so a uniform 200-review test

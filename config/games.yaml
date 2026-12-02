@@ -28,7 +28,9 @@ scrape:
   language: english
   review_type: all        # all | positive | negative  (keep 'all': need both)
   filter: recent          # reproducible ordering, not weighted by helpfulness votes
-  min_chars: 120          # drop one-liners that carry no complaint signal
+  min_chars: 40           # see docs/sampling.md: 120 dropped real terse
+                          # complaints ("i get 15 fps"); under 40 chars only
+                          # 3.7% of reviews touch complaint vocabulary at all
   max_chars: 6000
 
 pools:
