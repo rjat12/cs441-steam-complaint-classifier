@@ -33,6 +33,7 @@ def gold_labels():
         row = {"item_id": item_id, "n_annotators": grp["annotator"].nunique()}
         conflict = any(grp[lab].nunique() > 1 for lab in LABELS)
         unsure = bool(grp.get("unsure", pd.Series([0])).max())
+        row["offtopic"] = int(grp["offtopic"].max()) if "offtopic" in grp else 0
         if (conflict or unsure) and adj is not None and item_id in adj.index:
             for lab in LABELS:
                 row[lab] = int(adj.loc[item_id, lab])
@@ -97,7 +98,7 @@ def main():
     test["split"] = "test"
 
     cols = ["item_id", "appid", "game", "review", "voted_up", "posted_date", "stratum",
-            "n_chars"] + LABELS + ["n_annotators", "source", "split"]
+            "n_chars"] + LABELS + ["offtopic", "n_annotators", "source", "split"]
     out = {}
     for name, part in (("train", trainval[trainval["split"] == "train"]),
                        ("val", trainval[trainval["split"] == "val"]),
@@ -111,6 +112,11 @@ def main():
                           for lab in LABELS)
               + f"  neither={int(((part[LABELS].sum(axis=1)) == 0).sum())}"
               + f"  both={int(((part[LABELS].sum(axis=1)) == 2).sum())}")
+
+    off = int(df["offtopic"].sum()) if "offtopic" in df else 0
+    if off:
+        print(f"\n{off} of {len(df)} labelled items ({off / len(df):.1%}) are flagged "
+              f"off-topic; they are kept with their labels, the flag is for the write-up")
 
     if len(held):
         held.to_csv(SPLITS / "held_out_unresolved.csv", index=False)

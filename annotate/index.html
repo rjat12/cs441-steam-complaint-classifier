@@ -32,6 +32,7 @@ button:hover{border-color:var(--muted)}
 button.on[data-k=perf]{background:var(--perf-bg);border-color:var(--perf);color:var(--perf);font-weight:600}
 button.on[data-k=story]{background:var(--story-bg);border-color:var(--story);color:var(--story);font-weight:600}
 button.on[data-k=unsure]{border-color:var(--warn);color:var(--warn);font-weight:600}
+button.on[data-k=offtopic]{border-color:var(--muted);color:var(--muted);font-weight:600;text-decoration:line-through}
 kbd{font:600 11px ui-monospace,monospace;background:var(--bg);border:1px solid var(--line);
   border-radius:4px;padding:1px 5px;margin-left:6px;color:var(--muted)}
 input[type=text]{font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);
@@ -75,7 +76,10 @@ input[type=text]{font:inherit;background:var(--bg);color:var(--ink);border:1px s
       graphics, price, or DRM.<br><br>
       Label what the <b>reviewer asserts</b>, including negation ("I had zero crashes" = no
       perf complaint). Sarcasm counts as a complaint if the intent is clearly negative.
-      Use <b>unsure</b> sparingly — those items get adjudicated, not dropped silently.
+      Use <b>unsure</b> sparingly — those items get adjudicated, not dropped silently.<br><br>
+      <b>off-topic</b> — the review says nothing about the game (political screed,
+      copypasta, ASCII art). Still label it neither; the flag only records how much of
+      the corpus is noise.
     </div>
   </div>
 
@@ -87,6 +91,7 @@ input[type=text]{font:inherit;background:var(--bg);color:var(--ink);border:1px s
         <button data-k="perf">performance complaint<kbd>P</kbd></button>
         <button data-k="story">story complaint<kbd>S</kbd></button>
         <button data-k="unsure">unsure<kbd>U</kbd></button>
+        <button data-k="offtopic">off-topic<kbd>O</kbd></button>
         <button id="neither">neither<kbd>0</kbd></button>
       </div>
       <input type="text" id="notes" placeholder="note (optional)" autocomplete="off">
@@ -130,7 +135,7 @@ function parseCsv(text){
 function cur(){ return S.items[S.i]; }
 function rec(){
   const id = cur().item_id;
-  if(!S.ann[id]) S.ann[id] = {perf:0, story:0, unsure:0, notes:"", seen:0};
+  if(!S.ann[id]) S.ann[id] = {perf:0, story:0, unsure:0, offtopic:0, notes:"", seen:0};
   return S.ann[id];
 }
 
@@ -168,6 +173,7 @@ document.addEventListener("keydown", e=>{
   if(k==="p"){ toggle("perf"); e.preventDefault(); }
   else if(k==="s"){ toggle("story"); e.preventDefault(); }
   else if(k==="u"){ toggle("unsure"); e.preventDefault(); }
+  else if(k==="o"){ toggle("offtopic"); e.preventDefault(); }
   else if(k==="0"||k==="n"){ const r=rec(); r.perf=0; r.story=0; r.seen=1; save(); step(1); e.preventDefault(); }
   else if(e.key==="Enter"||e.key==="ArrowRight"){ step(1); e.preventDefault(); }
   else if(e.key==="ArrowLeft"||k==="b"){ step(-1); e.preventDefault(); }
@@ -195,13 +201,13 @@ $("#start").onclick=async()=>{
 
 $("#export").onclick=()=>{
   const r0=rec(); r0.notes=$("#notes").value; save();
-  const head=["annotator","item_id","appid","game","stratum","perf","story","unsure","notes","labeled_at"];
+  const head=["annotator","item_id","appid","game","stratum","perf","story","unsure","offtopic","notes","labeled_at"];
   const now=new Date().toISOString();
   const lines=[head.join(",")];
   for(const it of S.items){
     const a=S.ann[it.item_id];
     if(!a || !a.seen) continue;
-    lines.push([S.who,it.item_id,it.appid,it.game,it.stratum||"",a.perf?1:0,a.story?1:0,a.unsure?1:0,a.notes||"",now]
+    lines.push([S.who,it.item_id,it.appid,it.game,it.stratum||"",a.perf?1:0,a.story?1:0,a.unsure?1:0,a.offtopic?1:0,a.notes||"",now]
       .map(v=>{ v=String(v); return /[",\n]/.test(v) ? '"'+v.replace(/"/g,'""')+'"' : v; }).join(","));
   }
   const blob=new Blob([lines.join("\n")+"\n"],{type:"text/csv"});
