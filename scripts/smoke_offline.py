@@ -137,8 +137,11 @@ def main():
             path = out / "data" / "annotations" / f"annotations_{ann}_{split}.csv"
             with open(path, "w", newline="") as fh:
                 w = csv.writer(fh)
-                w.writerow(["annotator", "item_id", "appid", "game", "stratum",
-                            "perf", "story", "unsure", "notes", "labeled_at"])
+                head = ["annotator", "item_id", "appid", "game", "stratum",
+                        "perf", "story", "unsure", "notes", "labeled_at"]
+                if ann == "A1":           # new schema
+                    head.insert(8, "offtopic")
+                w.writerow(head)
                 for r in rows[:limit]:
                     p, s = truth[r["item_id"]]
                     if rng.random() < noise:
@@ -147,8 +150,11 @@ def main():
                         else:
                             s = 1 - s
                     uns = 1 if (ann == "A2" and rng.random() < 0.02) else 0
-                    w.writerow([ann, r["item_id"], r["appid"], r["game"], r["stratum"],
-                                p, s, uns, "", "2026-11-30T00:00:00Z"])
+                    vals = [ann, r["item_id"], r["appid"], r["game"], r["stratum"],
+                            p, s, uns, "", "2026-11-30T00:00:00Z"]
+                    if ann == "A1":
+                        vals.insert(8, 1 if rng.random() < 0.03 else 0)
+                    w.writerow(vals)
             print(f"  simulated {limit} labels for {ann} on {split}")
 
     run(py, "-m", "src.agreement")

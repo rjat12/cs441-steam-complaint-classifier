@@ -26,7 +26,7 @@ def load_annotations():
             raise SystemExit(f"{f} has no 'annotator' column")
         frames.append(df)
     df = pd.concat(frames, ignore_index=True)
-    for c in LABELS + ["unsure"]:
+    for c in LABELS + ["unsure", "offtopic"]:
         if c in df.columns:
             df[c] = df[c].fillna(0).astype(int)
     # last export per (annotator, item) wins
