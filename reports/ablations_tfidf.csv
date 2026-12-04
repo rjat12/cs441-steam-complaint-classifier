@@ -1,0 +1,11 @@
+setting,macro_f1,perf_f1,story_f1,perf_precision,story_precision,delta_vs_chosen
+"chosen: word 1-2 + char_wb 3-5, C=4, balanced",0.5915,0.6705,0.5125,0.8136,0.8071,0.0
+word n-grams only,0.5347,0.6271,0.4423,0.8069,0.8,-0.0568
+char n-grams only,0.5824,0.6871,0.4778,0.8037,0.8095,-0.0091
+"word unigrams only (no bigrams, no char)",0.544,0.6186,0.4695,0.8083,0.8,-0.0475
+no sublinear tf,0.5622,0.6636,0.4608,0.8011,0.8083,-0.0293
+min_df=1 (keep hapax terms),0.587,0.6728,0.5011,0.8044,0.8134,-0.0045
+char 2-6 grams instead of 3-5,0.5915,0.6841,0.4988,0.8027,0.8182,-0.0
+no class weighting,0.5614,0.6557,0.467,0.8023,0.8049,-0.0301
+C=0.5 (stronger regularisation),0.5313,0.6371,0.4254,0.8061,0.8056,-0.0602
+C=16 (weaker regularisation),0.5915,0.6705,0.5125,0.8017,0.8071,-0.0

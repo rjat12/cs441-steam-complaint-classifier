@@ -1,0 +1,155 @@
+{
+  "history": [
+    {
+      "epochs": 1,
+      "oof_macro_f1": 0.045084013681871524
+    },
+    {
+      "epochs": 2,
+      "oof_macro_f1": 0.5216759695716645
+    },
+    {
+      "epochs": 3,
+      "oof_macro_f1": 0.6304421768707483
+    },
+    {
+      "epochs": 4,
+      "oof_macro_f1": 0.672613506396787
+    }
+  ],
+  "epochs_used": 4,
+  "selection": {
+    "name": "distilbert 4 epochs [train+val OOF]",
+    "n": 1500,
+    "thresholds": {
+      "perf": 0.77,
+      "story": 0.82
+    },
+    "macro_f1": 0.672613506396787,
+    "exact_match_accuracy": 0.7166666666666667,
+    "per_label": {
+      "perf": {
+        "precision": 0.800561797752809,
+        "recall": 0.5643564356435643,
+        "f1": 0.662020905923345,
+        "tp": 285,
+        "fp": 71,
+        "fn": 220,
+        "support": 505,
+        "n": 1500
+      },
+      "story": {
+        "precision": 0.8026905829596412,
+        "recall": 0.5946843853820598,
+        "f1": 0.683206106870229,
+        "tp": 179,
+        "fp": 44,
+        "fn": 122,
+        "support": 301,
+        "n": 1500
+      }
+    },
+    "meets_target": false,
+    "random_stratum_only": {
+      "n": 800,
+      "macro_f1": 0.6602742334793372,
+      "exact_match_accuracy": 0.8025,
+      "per_label": {
+        "perf": {
+          "precision": 0.776,
+          "recall": 0.5705882352941176,
+          "f1": 0.6576271186440678,
+          "tp": 97,
+          "fp": 28,
+          "fn": 73,
+          "support": 170,
+          "n": 800
+        },
+        "story": {
+          "precision": 0.7468354430379747,
+          "recall": 0.5959595959595959,
+          "f1": 0.6629213483146067,
+          "tp": 59,
+          "fp": 20,
+          "fn": 40,
+          "support": 99,
+          "n": 800
+        }
+      }
+    }
+  },
+  "test": {
+    "name": "DistilBERT fine-tuned [test]",
+    "n": 200,
+    "thresholds": {
+      "perf": 0.77,
+      "story": 0.82
+    },
+    "macro_f1": 0.6698978708672321,
+    "exact_match_accuracy": 0.71,
+    "per_label": {
+      "perf": {
+        "precision": 0.8,
+        "recall": 0.5901639344262295,
+        "f1": 0.6792452830188679,
+        "tp": 36,
+        "fp": 9,
+        "fn": 25,
+        "support": 61,
+        "n": 200
+      },
+      "story": {
+        "precision": 0.6923076923076923,
+        "recall": 0.631578947368421,
+        "f1": 0.6605504587155963,
+        "tp": 36,
+        "fp": 16,
+        "fn": 21,
+        "support": 57,
+        "n": 200
+      }
+    },
+    "meets_target": false,
+    "random_stratum_only": {
+      "n": 100,
+      "macro_f1": 0.6925872093023255,
+      "exact_match_accuracy": 0.79,
+      "per_label": {
+        "perf": {
+          "precision": 0.8461538461538461,
+          "recall": 0.5789473684210527,
+          "f1": 0.6875,
+          "tp": 11,
+          "fp": 2,
+          "fn": 8,
+          "support": 19,
+          "n": 100
+        },
+        "story": {
+          "precision": 0.6818181818181818,
+          "recall": 0.7142857142857143,
+          "f1": 0.6976744186046512,
+          "tp": 15,
+          "fp": 7,
+          "fn": 6,
+          "support": 21,
+          "n": 100
+        }
+      }
+    }
+  },
+  "args": {
+    "model": "distilbert-base-uncased",
+    "epochs": 4,
+    "folds": 5,
+    "lr": 2e-05,
+    "bs": 16,
+    "max_len": 320,
+    "truncation": "head",
+    "seed": 441,
+    "min_precision": 0.8,
+    "no_pos_weight": false,
+    "tag": "_headonly",
+    "no_val_check": true
+  }
+}

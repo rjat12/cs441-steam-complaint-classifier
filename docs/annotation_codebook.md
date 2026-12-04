@@ -42,6 +42,8 @@ Label 1 when the reviewer expresses dissatisfaction with the narrative:
 - the ending: rushed, unearned, undoes earlier setup
 - narrative pacing: filler, padding, sagging middle, "third act falls apart"
 - quest or mission *writing* (not quest *mechanics*)
+- **lore and worldbuilding**: contradictions, retcons, a setting that does not hold
+  together. The keyword seeds already treat lore as narrative, and reviewers do too.
 
 Label 0 when:
 
@@ -62,6 +64,11 @@ play these games for the story" and "some of the main quests are not exactly gro
 breaking" both name a narrative element as a shortcoming, so both are `story` = 1. The
 reviewer softening or excusing the criticism does not remove it. What matters is whether
 a shortcoming is asserted, not how forcefully.
+
+**A bare "it's buggy" counts as `perf`.** "Still buggy as a cheap motel, but fun!" and
+"it has some annoying bugs" name no specific failure, but they do assert the game is
+technically unstable, which is what the label is for. Only go to 0 when the reviewer
+makes clear the bugs are cosmetic ("sometimes your character model disappears").
 
 **Tone does not matter; the assertion does.** "Expect the simulation to hit the CPU hard
 past 200k population — I get 15fps on an 800k city" is reported as a calm caveat by a
@@ -89,9 +96,86 @@ Equally, sarcasm and mock-praise count when the negative intent is clear.
 | "Crashes every time I open the map." | 1 | 0 |
 | "Writing is fine but combat is boring." | 0 | 0 |
 | "Unoptimised garbage, don't buy." | 1 | 0 |
+| "Voice acting is bad, but the story itself is fine." | 0 | 0 |
+| "Bad voice acting and the plot goes nowhere." | 0 | 1 |
+| "It crashed every 10 minutes — turned out to be XeSS. Runs fine now." | 0 | 0 |
+| "Terribly optimised mess of a port, but one setting fixes it." | 1 | 0 |
+| "Awful at launch, mostly fixed, still feels a bit unfinished." | 1 | 0 |
+| "Quests are lame." | 0 | 0 |
+| "The side quests are all fetch quests you have to run back and forth for." | 0 | 0 |
+| "Boring story missions and radiant filler quests." | 0 | 1 |
+| "Too much talking. Six hours in and I just want to shoot something." | 0 | 0 |
+| "The NPCs are braindead idiots." | 0 | 0 |
+| "Companions get stuck floating in the air and block the door." | 1 | 0 |
+| "Error authenticating with Rockstar services every time I start it." | 1 | 0 |
+| "I lost access to my old Social Club email and support won't verify me." | 0 | 0 |
+| "Road building sometimes gives visual glitches. Performance is fine." | 0 | 0 |
+| "The main story is way too short." | 0 | 1 |
+| "The missions are bland: fly from A to B, then to C, then back to A." | 0 | 0 |
+| "10/10 if you have the specs to run it (you wont)." | 1 | 0 |
+| "You need a fat card to run it proper. My 4080 keeps up fine." | 0 | 0 |
+| "Excellent remake. Too bad V-sync isn't working." | 1 | 0 |
+| "Only one bug in my whole playthrough, and it scared me more than the monsters." | 0 | 0 |
 
 Sarcasm counts as a complaint when the negative intent is clear
 ("runs *great* — if you enjoy 15 fps" → `perf` = 1).
+
+**Voice acting on its own is not a `story` complaint.** Line delivery is the
+performance of the writing, not the writing. "Bad voice acting" alone → `story` = 0;
+it counts only when the review also faults the writing, plot, characters or pacing.
+This came up 4 times in the first 580 items, so it is worth being explicit about.
+
+**A technical problem the reviewer solved themselves is not a `perf` complaint**
+when they report it neutrally and say it now runs fine — the review no longer asserts
+the game performs badly. It *is* a complaint when the review passes a negative
+judgement on performance even while giving a workaround ("terribly optimised mess of a
+port, but one setting fixes it" → `perf` = 1), or when any part of the problem is
+described as still present ("mostly fixed", "still feels unfinished" → `perf` = 1).
+
+**Quests: content, not form.** A complaint about quests is `story` only when it faults
+their narrative content — writing, plot, characters, meaning ("boring story missions",
+"meaningless side quest lines", "the plot goes nowhere"). A complaint about their form —
+fetch structure, repetition, tedium, gating, length — is gameplay, so `story` = 0. An
+unspecific "the quests are lame" does not name a narrative fault, so it is 0 too.
+
+**"Too much story" is not a story complaint.** Reviews that fault a game for being a
+movie, for too much dialogue, or for a slow talky opening are complaining about the
+balance of narrative and gameplay, not about the narrative's quality: `story` = 0. A
+review that faults the *story's own* pacing ("the second act drags", "absurdly long to
+the point of boredom", "the remake's pacing is worse than the original's") is `story` = 1.
+This split was applied consistently from item 428 onward; the three reviews it turns on
+are worth putting to the second annotator, since the opposite reading is defensible.
+
+**AI: stupid vs broken.** NPCs behaving stupidly (bad pathing choices, dumb combat
+decisions, lifeless crowds) is simulation quality, so `perf` = 0. NPCs that break —
+stuck in geometry, frozen until the game catches up, floating, blocking a required
+door — are bugs, so `perf` = 1.
+
+**Launchers: the game failing vs the account failing.** A third-party launcher or
+online service that stops the game starting — an authentication error on every launch,
+a connect screen it never leaves, a launcher that refuses to start the game after the
+reviewer has reinstalled and cleared caches — is `perf` = 1: the reviewer reports they
+cannot play. A reviewer locked out of their *own* account (lost the email on an old
+Social Club login, 2FA on a device they no longer have, support never answering) is
+`perf` = 0: nothing is reported as malfunctioning, and the mandatory-launcher gripe
+on its own is a DRM complaint, which this label does not cover. Four reviews in the
+first 1,300 items turn on this split.
+
+**"You need a good PC" is a requirement, not a complaint.** A review that states the
+game is demanding and leaves it there ("you need a fat card to run it proper", "if you
+don't have a high spec PC, save yourself the time") is reporting a system requirement,
+not asserting the game runs badly: `perf` = 0. It flips to 1 when the review says it
+runs badly on hardware that should cope ("my 4090 is working way too hard for what it
+renders"), or when the demands are named as absurd rather than stated as fact ("10/10 if
+you have the specs to run it — you won't"). Six reviews across the two pools turn on
+this, and the line between "demanding" and "absurdly demanding" is a judgement call, so
+these carry a `BORDERLINE` note.
+
+**"Too short" is a story complaint; "A to B to C" is not.** A review that faults the
+main story's *length or scope* ("the main story is way too short", "so little main
+story here") asserts a shortcoming in the narrative, so `story` = 1. A review that
+faults missions for being structurally repetitive ("fly from A to B then back to A")
+is describing quest form, so `story` = 0 — the same split as the quests rule above.
 
 ## Off-topic reviews
 

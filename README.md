@@ -17,11 +17,12 @@ positive review a complaint is the failure that misleads a user.
 | | what it is | where it runs |
 |---|---|---|
 | baseline | TF-IDF (word 1-2 grams + char 3-5 grams) → one logistic regression per label | locally, CPU, seconds |
-| middle point | frozen MiniLM sentence embeddings → logistic regression per label | Colab |
-| proposed | fine-tuned DistilBERT, 2 sigmoid outputs, `BCEWithLogitsLoss` | Colab, T4 GPU |
+| middle point | frozen MiniLM sentence embeddings → logistic regression per label | locally, CPU, ~1 min |
+| proposed | fine-tuned DistilBERT, 2 sigmoid outputs, `BCEWithLogitsLoss` | locally on MPS, 33 min (or a T4) |
 
-All three are scored by the same harness (`src/evaluate.py`): epoch/hyperparameters and
-thresholds are chosen on **validation**, and the **test split is scored exactly once**
+All three are scored by the same harness (`src/evaluate.py`): hyperparameters, epoch
+count and both thresholds are chosen on **grouped-by-game out-of-fold predictions over
+train+val**, and the **test split is scored exactly once**
 with those frozen thresholds.
 
 ## Setup
@@ -30,8 +31,15 @@ with those frozen thresholds.
 python3 -m venv .venv && ./.venv/bin/pip install -r requirements.txt
 ```
 
-macOS system Python 3.9 is enough for everything except the two neural models —
-those go to Colab (`notebooks/distilbert_colab.ipynb`), as the proposal review expected.
+macOS system Python 3.9 is enough for the whole pipeline. `torch` and `transformers`
+do install on it after all, and DistilBERT fine-tunes on Apple MPS in 33 minutes (measured, M-series, 7 fine-tunes):
+
+```bash
+./.venv/bin/pip install -r requirements-gpu.txt   # torch + transformers
+```
+
+A T4 should do the same run in roughly half that, so `notebooks/distilbert_colab.ipynb` is still
+there for the GPU path the proposal review expected.
 
 ## Workflow
 
@@ -53,9 +61,23 @@ come back. Read `docs/annotation_codebook.md` first; it has the hard cases.
 ./.venv/bin/python -m src.baseline_tfidf            # baseline + reports/tfidf_logreg.json
 ```
 
-DistilBERT and the embedding model: upload the project (or `git clone` it) in
-`notebooks/distilbert_colab.ipynb` and run the cells. It prints the comparison table and
-writes `reports/model_comparison.csv`.
+```bash
+./.venv/bin/python -m src.distilbert_train          # -> reports/distilbert.json
+```
+
+```bash
+./.venv/bin/python -m src.embed_linear              # MiniLM middle point (optional)
+./.venv/bin/python scripts/per_label_select.py      # best model per label, chosen on OOF
+./.venv/bin/python scripts/ablations.py             # design-decision ablations (OOF)
+./.venv/bin/python scripts/significance.py --power  # McNemar + bootstrap CIs
+./.venv/bin/python scripts/plots.py                 # -> reports/figures/*.png
+./.venv/bin/python scripts/compare_models.py        # -> reports/model_comparison.csv
+```
+
+The DistilBERT run is 7 fine-tunes: 5 grouped-by-game OOF folds that choose the epoch count and
+both thresholds, 1 train-only run scored on the held-out val games, and 1 refit on
+train+val that scores test once. For the GPU path instead, `python
+scripts/make_colab_bundle.py` and upload the zip in `notebooks/distilbert_colab.ipynb`.
 
 Offline check of the whole chain, on synthetic data, no network:
 

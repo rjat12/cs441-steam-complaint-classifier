@@ -1,0 +1,212 @@
+{
+  "n_test": 200,
+  "boot": 10000,
+  "models": {
+    "TF-IDF": {
+      "macro_f1": 0.5833333333333333,
+      "ci95": [
+        0.49350960235735586,
+        0.6630384798817476
+      ],
+      "per_label_f1": {
+        "perf": 0.6666666666666665,
+        "story": 0.5
+      },
+      "thresholds": {
+        "perf": 0.6,
+        "story": 0.74
+      }
+    },
+    "MiniLM": {
+      "macro_f1": 0.5310734463276836,
+      "ci95": [
+        0.4451030941548939,
+        0.6104104665473259
+      ],
+      "per_label_f1": {
+        "perf": 0.7288135593220338,
+        "story": 0.3333333333333333
+      },
+      "thresholds": {
+        "perf": 0.61,
+        "story": 0.78
+      }
+    },
+    "DistilBERT": {
+      "macro_f1": 0.6680950163018164,
+      "ci95": [
+        0.5870559504092598,
+        0.7410298479792361
+      ],
+      "per_label_f1": {
+        "perf": 0.6105263157894736,
+        "story": 0.7256637168141592
+      },
+      "thresholds": {
+        "perf": 0.81,
+        "story": 0.81
+      }
+    },
+    "per-label best": {
+      "macro_f1": 0.7272386380680965,
+      "ci95": [
+        0.6550099112031923,
+        0.7910602943895478
+      ],
+      "per_label_f1": {
+        "perf": 0.7288135593220338,
+        "story": 0.7256637168141592
+      },
+      "thresholds": {
+        "perf": 0.61,
+        "story": 0.81
+      }
+    }
+  },
+  "pairs": {
+    "TF-IDF vs MiniLM": {
+      "perf": {
+        "b": 16,
+        "c": 18,
+        "p_value": 0.8641662404406816,
+        "significant": false,
+        "favours": "MiniLM"
+      },
+      "story": {
+        "b": 15,
+        "c": 9,
+        "p_value": 0.30745625495910645,
+        "significant": false,
+        "favours": "TF-IDF"
+      },
+      "macro_f1_diff": {
+        "point": 0.05225988700564965,
+        "ci95": [
+          -0.05119446770972642,
+          0.1558145061351805
+        ],
+        "excludes_zero": false
+      }
+    },
+    "TF-IDF vs DistilBERT": {
+      "perf": {
+        "b": 18,
+        "c": 15,
+        "p_value": 0.7283324808813632,
+        "significant": false,
+        "favours": "TF-IDF"
+      },
+      "story": {
+        "b": 16,
+        "c": 27,
+        "p_value": 0.12628947438543037,
+        "significant": false,
+        "favours": "DistilBERT"
+      },
+      "macro_f1_diff": {
+        "point": -0.08476168296848319,
+        "ci95": [
+          -0.18995758778950014,
+          0.01790091532895928
+        ],
+        "excludes_zero": false
+      }
+    },
+    "TF-IDF vs per-label best": {
+      "perf": {
+        "b": 16,
+        "c": 18,
+        "p_value": 0.8641662404406816,
+        "significant": false,
+        "favours": "per-label best"
+      },
+      "story": {
+        "b": 16,
+        "c": 27,
+        "p_value": 0.12628947438543037,
+        "significant": false,
+        "favours": "per-label best"
+      },
+      "macro_f1_diff": {
+        "point": -0.14390530473476326,
+        "ci95": [
+          -0.2439524181263687,
+          -0.04587922018336979
+        ],
+        "excludes_zero": true
+      }
+    },
+    "MiniLM vs DistilBERT": {
+      "perf": {
+        "b": 22,
+        "c": 17,
+        "p_value": 0.5223973804968411,
+        "significant": false,
+        "favours": "MiniLM"
+      },
+      "story": {
+        "b": 12,
+        "c": 29,
+        "p_value": 0.011507789735333063,
+        "significant": true,
+        "favours": "DistilBERT"
+      },
+      "macro_f1_diff": {
+        "point": -0.13702156997413284,
+        "ci95": [
+          -0.23168836901927636,
+          -0.04064811612962264
+        ],
+        "excludes_zero": true
+      }
+    },
+    "MiniLM vs per-label best": {
+      "perf": {
+        "b": 0,
+        "c": 0,
+        "p_value": 1.0,
+        "significant": false,
+        "favours": "tie"
+      },
+      "story": {
+        "b": 12,
+        "c": 29,
+        "p_value": 0.011507789735333063,
+        "significant": true,
+        "favours": "per-label best"
+      },
+      "macro_f1_diff": {
+        "point": -0.19616519174041291,
+        "ci95": [
+          -0.26956544499074653,
+          -0.12509503067875502
+        ],
+        "excludes_zero": true
+      }
+    },
+    "DistilBERT vs per-label best": {
+      "perf": {
+        "b": 17,
+        "c": 22,
+        "p_value": 0.5223973804968411,
+        "significant": false,
+        "favours": "per-label best"
+      },
+      "story": {
+        "b": 0,
+        "c": 0,
+        "p_value": 1.0,
+        "significant": false,
+        "favours": "tie"
+      },
+      "macro_f1_diff": {
+        "point": -0.059143621766280075,
+        "ci95": [
+          -0.1280607878018767,
+          0.006289328360016466
+        ],
+        "excludes_zero": false
+      }
+    }
+  }
+}
