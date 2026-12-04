@@ -1,0 +1,122 @@
+{
+  "oof": {
+    "name": "tfidf C=4.0 [train+val OOF]",
+    "n": 1500,
+    "thresholds": {
+      "perf": 0.6,
+      "story": 0.74
+    },
+    "macro_f1": 0.5915094015875655,
+    "exact_match_accuracy": 0.6926666666666667,
+    "per_label": {
+      "perf": {
+        "precision": 0.8135593220338984,
+        "recall": 0.5702970297029702,
+        "f1": 0.6705471478463328,
+        "tp": 288,
+        "fp": 66,
+        "fn": 217,
+        "support": 505,
+        "n": 1500
+      },
+      "story": {
+        "precision": 0.8071428571428572,
+        "recall": 0.3754152823920266,
+        "f1": 0.5124716553287981,
+        "tp": 113,
+        "fp": 27,
+        "fn": 188,
+        "support": 301,
+        "n": 1500
+      }
+    },
+    "meets_target": false,
+    "random_stratum_only": {
+      "n": 800,
+      "macro_f1": 0.5303066762920777,
+      "exact_match_accuracy": 0.78,
+      "per_label": {
+        "perf": {
+          "precision": 0.8058252427184466,
+          "recall": 0.48823529411764705,
+          "f1": 0.608058608058608,
+          "tp": 83,
+          "fp": 20,
+          "fn": 87,
+          "support": 170,
+          "n": 800
+        },
+        "story": {
+          "precision": 0.8157894736842105,
+          "recall": 0.31313131313131315,
+          "f1": 0.4525547445255474,
+          "tp": 31,
+          "fp": 7,
+          "fn": 68,
+          "support": 99,
+          "n": 800
+        }
+      }
+    }
+  },
+  "test": {
+    "name": "TF-IDF + logistic regression [test]",
+    "n": 200,
+    "thresholds": {
+      "perf": 0.6,
+      "story": 0.74
+    },
+    "macro_f1": 0.5833333333333333,
+    "exact_match_accuracy": 0.67,
+    "per_label": {
+      "perf": {
+        "precision": 0.8292682926829268,
+        "recall": 0.5573770491803278,
+        "f1": 0.6666666666666665,
+        "tp": 34,
+        "fp": 7,
+        "fn": 27,
+        "support": 61,
+        "n": 200
+      },
+      "story": {
+        "precision": 0.7777777777777778,
+        "recall": 0.3684210526315789,
+        "f1": 0.5,
+        "tp": 21,
+        "fp": 6,
+        "fn": 36,
+        "support": 57,
+        "n": 200
+      }
+    },
+    "meets_target": false,
+    "random_stratum_only": {
+      "n": 100,
+      "macro_f1": 0.6363636363636364,
+      "exact_match_accuracy": 0.78,
+      "per_label": {
+        "perf": {
+          "precision": 0.8571428571428571,
+          "recall": 0.631578947368421,
+          "f1": 0.7272727272727273,
+          "tp": 12,
+          "fp": 2,
+          "fn": 7,
+          "support": 19,
+          "n": 100
+        },
+        "story": {
+          "precision": 0.75,
+          "recall": 0.42857142857142855,
+          "f1": 0.5454545454545454,
+          "tp": 9,
+          "fp": 3,
+          "fn": 12,
+          "support": 21,
+          "n": 100
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+model,n_test,macro_f1,exact_match,perf_thr,perf_p,perf_r,perf_f1,story_thr,story_p,story_r,story_f1,macro_f1_random,meets_target
+TF-IDF + logreg,200,0.583,0.67,0.6,0.829,0.557,0.667,0.74,0.778,0.368,0.5,0.636,no
+MiniLM embeddings + logreg,200,0.531,0.64,0.61,0.754,0.705,0.729,0.78,0.8,0.211,0.333,0.543,no
+DistilBERT fine-tuned,200,0.668,0.72,0.81,0.853,0.475,0.611,0.81,0.732,0.719,0.726,0.676,no
+per-label best (OOF-chosen),200,0.727,0.73,0.61,0.754,0.705,0.729,0.81,0.732,0.719,0.726,0.755,no

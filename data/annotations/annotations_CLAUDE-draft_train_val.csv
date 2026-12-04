@@ -1,0 +1,1501 @@
+annotator,item_id,appid,game,stratum,perf,story,unsure,offtopic,notes,labeled_at
+CLAUDE-draft,8523b5381691,990080,Hogwarts Legacy,story_seed,0,1,0,0,"stale world-building, patronising writing",2026-12-02T00:00:00Z
+CLAUDE-draft,4f2e3e187d73,1716740,Starfield,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,8bd9a5b55af9,377160,Fallout 4,perf_seed,1,0,0,0,crashes + fps drops + badly optimized,2026-12-02T00:00:00Z
+CLAUDE-draft,b366b2d8fc8a,377160,Fallout 4,random,1,0,0,0,softlock = progression-blocking,2026-12-02T00:00:00Z
+CLAUDE-draft,bdeff78f6b5d,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,410a42897137,1086940,Baldur's Gate 3,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,3c102b7e039f,1091500,Cyberpunk 2077,story_seed,0,1,0,0,"story very slow, too many cutscenes",2026-12-02T00:00:00Z
+CLAUDE-draft,c9a78e26d846,1091500,Cyberpunk 2077,random,0,0,0,1,"political screed, no game content",2026-12-02T00:00:00Z
+CLAUDE-draft,909f82d09fbb,2124490,SILENT HILL 2,random,0,0,0,0,gameplay repetition not narrative,2026-12-02T00:00:00Z
+CLAUDE-draft,3d67d12b20c7,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,NEGATION ran fine,2026-12-02T00:00:00Z
+CLAUDE-draft,04309350d5be,949230,Cities: Skylines II,random,1,0,0,0,"15fps at 800k, calm caveat still counts",2026-12-02T00:00:00Z
+CLAUDE-draft,359d8d73e1db,1845910,Dragon Age™: The Veilguard,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,aa11e4a1879e,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,TRAP writing was on the wall idiom,2026-12-02T00:00:00Z
+CLAUDE-draft,8ccc59d010d3,990080,Hogwarts Legacy,story_seed,0,0,0,0,cosmetic glitch only,2026-12-02T00:00:00Z
+CLAUDE-draft,e388f7c85691,2344520,Diablo® IV,perf_seed,1,0,0,0,says runs fine then describes hang needing restart,2026-12-02T00:00:00Z
+CLAUDE-draft,f15ec4670900,1091500,Cyberpunk 2077,story_seed,0,1,0,0,BORDERLINE story stall vs progression bug,2026-12-02T00:00:00Z
+CLAUDE-draft,bb36dd92b4c8,949230,Cities: Skylines II,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,59576f363cf3,1091500,Cyberpunk 2077,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,cee7be32ab9d,949230,Cities: Skylines II,random,1,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,d33accb76740,2344520,Diablo® IV,random,0,0,0,0,monetisation,2026-12-02T00:00:00Z
+CLAUDE-draft,04b5954c025c,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,3529c36cccd6,1774580,STAR WARS Jedi: Survivor™,random,0,1,0,0,SARCASM plot holes as mock-praise,2026-12-02T00:00:00Z
+CLAUDE-draft,466ed5d3f89c,377160,Fallout 4,random,0,1,0,0,"uninspired writing, repeated plot",2026-12-02T00:00:00Z
+CLAUDE-draft,b1b0db21a627,1774580,STAR WARS Jedi: Survivor™,story_seed,1,0,0,0,crashes + traversal stutter,2026-12-02T00:00:00Z
+CLAUDE-draft,cde02a753211,2344520,Diablo® IV,story_seed,0,1,0,0,HEDGED story nothing great,2026-12-02T00:00:00Z
+CLAUDE-draft,7f37a447062a,1716740,Starfield,perf_seed,1,1,0,0,terrible optimization + average storyline,2026-12-02T00:00:00Z
+CLAUDE-draft,07ac2d85c110,2344520,Diablo® IV,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,88df0c1e810e,1716740,Starfield,random,0,0,0,0,"generic boring, no narrative element",2026-12-02T00:00:00Z
+CLAUDE-draft,68bc5f07b57f,1716740,Starfield,random,0,1,0,0,NEGATION on perf + hedged quest criticism,2026-12-02T00:00:00Z
+CLAUDE-draft,d95648264714,1174180,Red Dead Redemption 2,random,1,0,0,0,lags on fullscreen/alt-tab,2026-12-02T00:00:00Z
+CLAUDE-draft,7d9b7c056d93,949230,Cities: Skylines II,random,0,0,0,0,"past frustration, now positive",2026-12-02T00:00:00Z
+CLAUDE-draft,4ce307303e76,1716740,Starfield,story_seed,0,0,0,0,BORDERLINE complaints are systems/representation; story quests praised,2026-12-02T00:00:00Z
+CLAUDE-draft,81f3a7b0f013,1245620,ELDEN RING,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,a3289b7c7998,1716740,Starfield,perf_seed,1,0,0,0,audio issues + frame rate unplayable,2026-12-02T00:00:00Z
+CLAUDE-draft,6cf63b421ba3,990080,Hogwarts Legacy,random,0,0,0,0,generic + author politics,2026-12-02T00:00:00Z
+CLAUDE-draft,fde4c6f83eb8,2344520,Diablo® IV,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,06218c960376,2344520,Diablo® IV,random,0,0,0,0,"difficulty/balance, narrative called grandiose",2026-12-02T00:00:00Z
+CLAUDE-draft,3965d6d2e8f1,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,"publisher boycott, nothing about the game",2026-12-02T00:00:00Z
+CLAUDE-draft,aade304a61b6,377160,Fallout 4,random,1,0,0,0,unspecified buggy asserted as a flaw,2026-12-02T00:00:00Z
+CLAUDE-draft,c0de84bc6858,2124490,SILENT HILL 2,story_seed,0,0,0,0,"criticism aimed at the original, not this remake",2026-12-02T00:00:00Z
+CLAUDE-draft,e1d3f48d810a,1245620,ELDEN RING,random,0,0,0,0,camera controls = design,2026-12-02T00:00:00Z
+CLAUDE-draft,25810f94589f,377160,Fallout 4,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,33d939e0200d,1174180,Red Dead Redemption 2,story_seed,0,1,0,0,"first chapter pacing, linear story missions",2026-12-02T00:00:00Z
+CLAUDE-draft,3358d8b5a64f,377160,Fallout 4,perf_seed,1,0,0,0,buggy as a cheap motel,2026-12-02T00:00:00Z
+CLAUDE-draft,ab9bb771c0fd,949230,Cities: Skylines II,random,1,0,0,0,"hard on my laptop, make it run easier",2026-12-02T00:00:00Z
+CLAUDE-draft,c4cbe7290173,2344520,Diablo® IV,random,0,0,0,0,"generic boredom, declines specifics",2026-12-02T00:00:00Z
+CLAUDE-draft,7cfd94c8f0a3,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,audio glitch + nineties loading screens,2026-12-02T00:00:00Z
+CLAUDE-draft,8c9e3f94848b,949230,Cities: Skylines II,random,0,0,0,0,BORDERLINE janky = design polish not stability,2026-12-02T00:00:00Z
+CLAUDE-draft,32d1468b7a00,2124490,SILENT HILL 2,random,0,1,0,0,drags on too long,2026-12-02T00:00:00Z
+CLAUDE-draft,874847ca5ad3,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,08bb6eac23b6,1774580,STAR WARS Jedi: Survivor™,story_seed,0,1,0,0,HEDGED story predictable,2026-12-02T00:00:00Z
+CLAUDE-draft,e71e6bc0fb0f,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,8428bd255721,2124490,SILENT HILL 2,perf_seed,1,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,a67062ee2b69,990080,Hogwarts Legacy,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,1616b361fbb1,949230,Cities: Skylines II,random,1,0,0,0,performance still isnt great,2026-12-02T00:00:00Z
+CLAUDE-draft,f686351b1f78,1774580,STAR WARS Jedi: Survivor™,story_seed,1,0,0,0,"BORDERLINE story: resource-allocation gripe, no narrative evaluation",2026-12-02T00:00:00Z
+CLAUDE-draft,72d79182291c,1091500,Cyberpunk 2077,random,0,1,0,0,far too much dialogue,2026-12-02T00:00:00Z
+CLAUDE-draft,f2ace01d0438,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,FRENCH review in english corpus; optimisation complaint,2026-12-02T00:00:00Z
+CLAUDE-draft,ba7f19341f85,1716740,Starfield,perf_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,9b5fb14459ba,2344520,Diablo® IV,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,d38d68e03ee8,1716740,Starfield,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,4de94d865e00,2124490,SILENT HILL 2,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,1fd7b7b08e1f,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"characters generic, lack depth",2026-12-02T00:00:00Z
+CLAUDE-draft,d5820e361986,1086940,Baldur's Gate 3,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,22e521683623,1174180,Red Dead Redemption 2,random,1,0,0,0,cannot launch via rockstar launcher,2026-12-02T00:00:00Z
+CLAUDE-draft,79eed6b142e2,2344520,Diablo® IV,perf_seed,1,0,0,0,too many bugs and random disconnects,2026-12-02T00:00:00Z
+CLAUDE-draft,771471597815,1716740,Starfield,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,0b9d41871f9d,949230,Cities: Skylines II,perf_seed,0,0,0,0,"was bad at launch, reviewer says it is fine now",2026-12-02T00:00:00Z
+CLAUDE-draft,c173071720de,377160,Fallout 4,story_seed,0,1,0,0,plot choices and faction writing criticised,2026-12-02T00:00:00Z
+CLAUDE-draft,1c7df39b521e,1086940,Baldur's Gate 3,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,f240eb06be05,990080,Hogwarts Legacy,random,0,1,0,0,SPANISH; la historia esta meh; perf caveat is about other PCs,2026-12-02T00:00:00Z
+CLAUDE-draft,f282b0cf5011,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,AMBIGUOUS if you change game gets stuck,2026-12-02T00:00:00Z
+CLAUDE-draft,7fb8e0361f08,2344520,Diablo® IV,perf_seed,1,0,0,0,so damn buggy,2026-12-02T00:00:00Z
+CLAUDE-draft,6eddaf7a32dd,1716740,Starfield,perf_seed,1,0,0,0,"INDIRECT mods make it bug-free and playable, implies base game is not",2026-12-02T00:00:00Z
+CLAUDE-draft,b7887375e571,949230,Cities: Skylines II,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,f98cbfeb3597,1091500,Cyberpunk 2077,random,0,0,0,0,"minor glitches only, story praised",2026-12-02T00:00:00Z
+CLAUDE-draft,027e69bd3dfe,1716740,Starfield,random,0,1,0,0,"choices barely matter, shallow",2026-12-02T00:00:00Z
+CLAUDE-draft,6e945bd2d0b8,2124490,SILENT HILL 2,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,8c3ed9d65216,1245620,ELDEN RING,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,12cd2fb6d760,377160,Fallout 4,story_seed,1,1,0,0,badly written + crashes every few minutes,2026-12-02T00:00:00Z
+CLAUDE-draft,c3b1745fd104,2344520,Diablo® IV,random,1,0,0,0,"kicked off during cutscenes, long queues",2026-12-02T00:00:00Z
+CLAUDE-draft,6acc1c34ad8f,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,obnoxiously cringe writing,2026-12-02T00:00:00Z
+CLAUDE-draft,fa53e86a3343,1774580,STAR WARS Jedi: Survivor™,random,0,1,0,0,main story too short; visual clipping is cosmetic so perf 0,2026-12-02T00:00:00Z
+CLAUDE-draft,de971bd3479a,1716740,Starfield,perf_seed,0,0,0,0,"perf limits were on Xbox, PC fine",2026-12-02T00:00:00Z
+CLAUDE-draft,9092b08e6771,990080,Hogwarts Legacy,perf_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,93e2c9b04901,1245620,ELDEN RING,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,093e4f9c3e4d,1245620,ELDEN RING,random,0,1,0,0,lore weakest of the souls games,2026-12-02T00:00:00Z
+CLAUDE-draft,79f636929eb2,990080,Hogwarts Legacy,random,0,1,0,0,"worldbuilding contradictory, dialogue feels modern",2026-12-02T00:00:00Z
+CLAUDE-draft,76c7a1d99ff9,1774580,STAR WARS Jedi: Survivor™,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,8a1da9f09359,2124490,SILENT HILL 2,perf_seed,1,0,0,0,unplayable stuttering on good specs,2026-12-02T00:00:00Z
+CLAUDE-draft,f78acd388095,1716740,Starfield,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,b3f384b51bc1,949230,Cities: Skylines II,random,1,0,0,0,runs like garbage,2026-12-02T00:00:00Z
+CLAUDE-draft,35eaee89388c,990080,Hogwarts Legacy,random,0,0,0,0,story rated 8/10; con is choice consequence not narrative quality,2026-12-02T00:00:00Z
+CLAUDE-draft,f6e7b7f91716,377160,Fallout 4,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,cad1a14369c5,990080,Hogwarts Legacy,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,5e705f51c5e5,1716740,Starfield,perf_seed,1,0,0,0,unspecified functional bug,2026-12-02T00:00:00Z
+CLAUDE-draft,62398c5e12f7,2124490,SILENT HILL 2,story_seed,0,0,0,0,"BORDERLINE atmosphere/art direction, not narrative",2026-12-02T00:00:00Z
+CLAUDE-draft,e1be01e7efcd,2344520,Diablo® IV,perf_seed,1,0,0,0,BORDERLINE always-online causes lag,2026-12-02T00:00:00Z
+CLAUDE-draft,0e68fd258fab,2124490,SILENT HILL 2,story_seed,1,0,0,0,"frame drops and micro-stutters, story praised",2026-12-02T00:00:00Z
+CLAUDE-draft,b3784fc5b6ea,2124490,SILENT HILL 2,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,be4ac343c911,2344520,Diablo® IV,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,9df9c5148a69,2124490,SILENT HILL 2,perf_seed,1,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,c7f8c1e016d3,1174180,Red Dead Redemption 2,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,4b5d79f23e16,377160,Fallout 4,random,1,0,0,0,"crashes, game broken",2026-12-02T00:00:00Z
+CLAUDE-draft,8454eb90cf62,2344520,Diablo® IV,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,6e840457dd12,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"badly written, dialogue makes no sense",2026-12-02T00:00:00Z
+CLAUDE-draft,efd976d620da,990080,Hogwarts Legacy,perf_seed,1,1,0,0,crashing with mods + setting/worldbuilding ruined,2026-12-02T00:00:00Z
+CLAUDE-draft,3e880d9cb735,1774580,STAR WARS Jedi: Survivor™,story_seed,0,1,0,0,linear storytelling of original was better,2026-12-02T00:00:00Z
+CLAUDE-draft,20d10bb6e8c1,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,1,0,0,FPS drops + story weak,2026-12-02T00:00:00Z
+CLAUDE-draft,100b07fb435c,949230,Cities: Skylines II,story_seed,0,0,0,0,graphic bugs described as not game breaking,2026-12-02T00:00:00Z
+CLAUDE-draft,a72730f86380,1716740,Starfield,story_seed,0,1,0,0,"story, characters, lore all called uninteresting",2026-12-02T00:00:00Z
+CLAUDE-draft,53d6d08f4046,1174180,Red Dead Redemption 2,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,9ad3b517ce17,2344520,Diablo® IV,random,0,0,0,0,localisation,2026-12-02T00:00:00Z
+CLAUDE-draft,0c6615f71ed5,1845910,Dragon Age™: The Veilguard,perf_seed,1,1,0,0,wont run on lowest settings + crashes; story feels like a first draft,2026-12-02T00:00:00Z
+CLAUDE-draft,f3170d6ed73b,1716740,Starfield,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,3fc3a3c5d1e8,2124490,SILENT HILL 2,random,0,0,0,0,"BORDERLINE warns the game is demanding, no failure asserted",2026-12-02T00:00:00Z
+CLAUDE-draft,8e10f39185ef,990080,Hogwarts Legacy,story_seed,0,1,0,0,story completely boring and generic,2026-12-02T00:00:00Z
+CLAUDE-draft,0729debeeb84,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"main story uninspiring, lore discarded",2026-12-02T00:00:00Z
+CLAUDE-draft,febcf0798936,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,WEAK little buggy offered as an aside flaw,2026-12-02T00:00:00Z
+CLAUDE-draft,21edce211a67,1845910,Dragon Age™: The Veilguard,perf_seed,0,1,0,0,"lore inconsistency, writing goes off the rails",2026-12-02T00:00:00Z
+CLAUDE-draft,352857d1d60d,1716740,Starfield,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,2fb587dcca2d,1174180,Red Dead Redemption 2,perf_seed,0,0,0,0,mentions 30fps without complaining; blames own hardware,2026-12-02T00:00:00Z
+CLAUDE-draft,c6cfcc970ef9,2124490,SILENT HILL 2,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,11774235c54d,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,"game sometimes does not start, crashes mid game",2026-12-02T00:00:00Z
+CLAUDE-draft,0198b3558787,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,HEDGED every dialogue response too positive; story praised otherwise,2026-12-02T00:00:00Z
+CLAUDE-draft,7ac295711f62,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,"BORDERLINE unresponsive controls, janky lock-on = design not stability",2026-12-02T00:00:00Z
+CLAUDE-draft,d3c2ea4e3308,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,"reports lag and crashes, cause attributed to cheaters",2026-12-02T00:00:00Z
+CLAUDE-draft,b1c9e7ad1b5f,1174180,Red Dead Redemption 2,perf_seed,1,1,0,0,WEAK both: horse glitches warning + story starts jumbled,2026-12-02T00:00:00Z
+CLAUDE-draft,b5d5cff4c724,1845910,Dragon Age™: The Veilguard,perf_seed,0,1,0,0,"writing poor, dialogue painful, characters forgettable",2026-12-02T00:00:00Z
+CLAUDE-draft,19b1551fdf9e,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,poorly optimized + phasing through map,2026-12-02T00:00:00Z
+CLAUDE-draft,5d336337da93,2344520,Diablo® IV,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,03a2d7cef211,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,20b88d8af714,949230,Cities: Skylines II,random,1,0,0,0,optimisation is mid,2026-12-02T00:00:00Z
+CLAUDE-draft,d5ebca6a9c42,990080,Hogwarts Legacy,perf_seed,0,0,0,0,"BORDERLINE missing DLSS support, no failure reported",2026-12-02T00:00:00Z
+CLAUDE-draft,052aedec6f13,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,bf8f044f59ea,1086940,Baldur's Gate 3,story_seed,0,1,0,0,companions extremely unlikeable,2026-12-02T00:00:00Z
+CLAUDE-draft,5890727bafe6,2344520,Diablo® IV,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,acb6d0306be5,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,difficulty balance,2026-12-02T00:00:00Z
+CLAUDE-draft,f45e9cdcc3cf,377160,Fallout 4,perf_seed,1,0,0,0,"updates crash the game, heavy CTDs",2026-12-02T00:00:00Z
+CLAUDE-draft,205cc05bd93b,1716740,Starfield,random,1,0,0,0,12-13fps on the main menu,2026-12-02T00:00:00Z
+CLAUDE-draft,13ff27a4bb06,990080,Hogwarts Legacy,random,1,0,0,0,freezes loading shaders,2026-12-02T00:00:00Z
+CLAUDE-draft,1b04e1e94dfb,1086940,Baldur's Gate 3,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,ee8f48faedf2,990080,Hogwarts Legacy,random,0,0,0,0,"BORDERLINE linearity of structure, not narrative quality",2026-12-02T00:00:00Z
+CLAUDE-draft,f8fd9b1095b0,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,HEDGED romance and companion bonding felt lacking,2026-12-02T00:00:00Z
+CLAUDE-draft,f2d03faeeaba,2124490,SILENT HILL 2,random,1,0,0,0,sarcastic 10/10 but reports a crash losing progress,2026-12-02T00:00:00Z
+CLAUDE-draft,a9930dd88ca7,1086940,Baldur's Gate 3,random,0,0,0,0,BORDERLINE failure is with third-party mods,2026-12-02T00:00:00Z
+CLAUDE-draft,fcb210a79837,377160,Fallout 4,perf_seed,1,0,0,0,buggy museum,2026-12-02T00:00:00Z
+CLAUDE-draft,8fa9e2aebbf2,2344520,Diablo® IV,perf_seed,1,0,0,0,latency and optimization issues,2026-12-02T00:00:00Z
+CLAUDE-draft,ea711f0bb28e,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,crashes every time on loading screen,2026-12-02T00:00:00Z
+CLAUDE-draft,eebc820a5b0b,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,weak writing for the characters,2026-12-02T00:00:00Z
+CLAUDE-draft,b7af0cdcf35f,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"ideological, but aimed at the storyline",2026-12-02T00:00:00Z
+CLAUDE-draft,9dc697c64808,2124490,SILENT HILL 2,random,0,1,0,0,slow paced story,2026-12-02T00:00:00Z
+CLAUDE-draft,78092b947607,1086940,Baldur's Gate 3,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,57a8b812acb5,990080,Hogwarts Legacy,story_seed,1,0,0,0,"WEAK quest markers not showing, offered as a flaw",2026-12-02T00:00:00Z
+CLAUDE-draft,94a2c4951389,1091500,Cyberpunk 2077,random,0,1,0,0,"too many characters to care about, world feels plastic",2026-12-02T00:00:00Z
+CLAUDE-draft,9c4007e0f0fe,2344520,Diablo® IV,random,1,1,0,0,"disconnect rolls back quests + generic world, lacks soul",2026-12-02T00:00:00Z
+CLAUDE-draft,4f8871c760a9,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,"cannot lock FPS, 99% GPU causing latency",2026-12-02T00:00:00Z
+CLAUDE-draft,d31ba5827368,1091500,Cyberpunk 2077,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,92e34ad5868e,990080,Hogwarts Legacy,random,1,0,0,0,"bad optimization, lags caching shaders",2026-12-02T00:00:00Z
+CLAUDE-draft,4dc1363e03c6,1716740,Starfield,random,1,0,0,0,weapons stopped working,2026-12-02T00:00:00Z
+CLAUDE-draft,293242491763,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,HEDGED weakest narrative of the series,2026-12-02T00:00:00Z
+CLAUDE-draft,7feee373b1f6,1086940,Baldur's Gate 3,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,8bf7187c32b2,1086940,Baldur's Gate 3,perf_seed,0,0,0,0,NEGATION runs great no lag or crashes,2026-12-02T00:00:00Z
+CLAUDE-draft,5de2c4395cc4,949230,Cities: Skylines II,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,6a6e9cd4f919,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,1122fd6412a5,1245620,ELDEN RING,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,3ff149f09604,1086940,Baldur's Gate 3,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,611950c1166d,1091500,Cyberpunk 2077,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,dd9974f31809,1086940,Baldur's Gate 3,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,b07b9da166ad,377160,Fallout 4,random,0,0,0,0,"DLC ranking, no narrative evaluation",2026-12-02T00:00:00Z
+CLAUDE-draft,dda8723fe9ca,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,"quests break, unfixable without mods",2026-12-02T00:00:00Z
+CLAUDE-draft,024f412c351b,949230,Cities: Skylines II,story_seed,0,0,0,0,"simulation depth, not perf or narrative",2026-12-02T00:00:00Z
+CLAUDE-draft,bfa454d2f414,949230,Cities: Skylines II,perf_seed,1,0,0,0,occasional lag spikes on a mid-range pc,2026-12-02T00:00:00Z
+CLAUDE-draft,69e280173f66,1091500,Cyberpunk 2077,story_seed,1,0,0,0,fell through the map; functional not cosmetic,2026-12-02T00:00:00Z
+CLAUDE-draft,fc7a1a4787c1,377160,Fallout 4,random,0,0,0,0,"BORDERLINE rant at Bethesda, no specific failure of this build",2026-12-02T00:00:00Z
+CLAUDE-draft,eeab4941dda3,377160,Fallout 4,random,0,1,0,0,"none of my choices matter, generic ending",2026-12-02T00:00:00Z
+CLAUDE-draft,a8bbfd1a6083,377160,Fallout 4,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,68b189078508,1174180,Red Dead Redemption 2,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,0ccc29559f8e,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,"vague ideological jab, no narrative evaluation",2026-12-02T00:00:00Z
+CLAUDE-draft,0b6af33b83fc,1086940,Baldur's Gate 3,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,e2e1fe3f94fb,949230,Cities: Skylines II,perf_seed,1,0,0,0,looks a bit buggy,2026-12-02T00:00:00Z
+CLAUDE-draft,5a45b212db7f,2344520,Diablo® IV,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,0abd0333f620,377160,Fallout 4,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,a104c44d0859,1174180,Red Dead Redemption 2,random,1,0,0,0,"black screen, handshake error, refuses to work",2026-12-02T00:00:00Z
+CLAUDE-draft,56fafcd80a9c,990080,Hogwarts Legacy,random,0,1,0,0,"main storyline nothing special, cliche",2026-12-02T00:00:00Z
+CLAUDE-draft,5cfb2a9e14e9,2344520,Diablo® IV,perf_seed,0,0,0,0,"one bug noted as an aside, not offered as a flaw",2026-12-02T00:00:00Z
+CLAUDE-draft,9a4cdd38b20f,1091500,Cyberpunk 2077,random,1,0,0,0,cannot get past the agreement screen,2026-12-02T00:00:00Z
+CLAUDE-draft,121997cca739,1174180,Red Dead Redemption 2,story_seed,1,1,0,0,"bugs and glitches + abrupt ending, pointless epilogues",2026-12-02T00:00:00Z
+CLAUDE-draft,3df549ac0660,1774580,STAR WARS Jedi: Survivor™,story_seed,0,1,0,0,says outright the narrative is dumb and forced,2026-12-02T00:00:00Z
+CLAUDE-draft,cd13b3a390e6,1091500,Cyberpunk 2077,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,e8665e9d2e7d,1086940,Baldur's Gate 3,story_seed,0,1,0,0,HEDGED act 3 opening boring; perf explicitly denied,2026-12-02T00:00:00Z
+CLAUDE-draft,26abdd806a92,1716740,Starfield,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,0ba27438f0cf,1774580,STAR WARS Jedi: Survivor™,story_seed,1,0,0,0,terrible optimisation,2026-12-02T00:00:00Z
+CLAUDE-draft,f2ed9a9975f7,1716740,Starfield,perf_seed,1,1,0,0,"full of bugs + dull companions, boring fetch quests",2026-12-02T00:00:00Z
+CLAUDE-draft,bc41c3143031,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,character creator visuals,2026-12-02T00:00:00Z
+CLAUDE-draft,094f48b38217,990080,Hogwarts Legacy,perf_seed,1,0,0,0,trial bug breaking progression,2026-12-02T00:00:00Z
+CLAUDE-draft,69540641b103,1716740,Starfield,random,0,1,0,0,HEDGED characters lacklustre,2026-12-02T00:00:00Z
+CLAUDE-draft,fdceecfe42a4,1086940,Baldur's Gate 3,random,0,0,0,0,rant about other players mod habits,2026-12-02T00:00:00Z
+CLAUDE-draft,89c92715afbb,1091500,Cyberpunk 2077,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,1acdfb7b4720,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"NEGATION on perf, explicit; writing and plot savaged",2026-12-02T00:00:00Z
+CLAUDE-draft,dc6c03483a29,377160,Fallout 4,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,faed416b88d1,1086940,Baldur's Gate 3,perf_seed,1,0,0,0,a lotta bugs,2026-12-02T00:00:00Z
+CLAUDE-draft,1f64bb0f0c4c,2344520,Diablo® IV,story_seed,0,1,0,0,uneven storytelling in the last two acts,2026-12-02T00:00:00Z
+CLAUDE-draft,3ada664018f0,1091500,Cyberpunk 2077,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,c46f5c5a89cf,1716740,Starfield,random,1,0,0,0,buggy as hell,2026-12-02T00:00:00Z
+CLAUDE-draft,9bc6f984f225,949230,Cities: Skylines II,random,0,0,0,0,BORDERLINE AI quality; disaster claim unclear,2026-12-02T00:00:00Z
+CLAUDE-draft,ec5c07342d25,990080,Hogwarts Legacy,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,97c873927148,949230,Cities: Skylines II,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,a101d7cc9c84,377160,Fallout 4,random,0,1,0,0,writing is bad; mods breaking is not game instability,2026-12-02T00:00:00Z
+CLAUDE-draft,742705864b1a,1091500,Cyberpunk 2077,random,1,0,0,0,"video driver crashing, completely unplayable",2026-12-02T00:00:00Z
+CLAUDE-draft,8df8503d3115,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,NEGATION denies the optimisation complaints,2026-12-02T00:00:00Z
+CLAUDE-draft,fcd55f46d7b8,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,story and dialogue are poor,2026-12-02T00:00:00Z
+CLAUDE-draft,b23ddf82f0dd,2124490,SILENT HILL 2,story_seed,1,1,0,0,"10+ crashes + flat voices, cheap horror, soulless story",2026-12-02T00:00:00Z
+CLAUDE-draft,4c96a84256dd,990080,Hogwarts Legacy,random,1,0,0,0,constant crashes,2026-12-02T00:00:00Z
+CLAUDE-draft,17e2026841b6,1245620,ELDEN RING,story_seed,0,1,0,0,lazy to non-existent story,2026-12-02T00:00:00Z
+CLAUDE-draft,7b1c87ced016,1716740,Starfield,random,1,0,0,0,crashed five times inside the refund window,2026-12-02T00:00:00Z
+CLAUDE-draft,421aa4b905e0,1091500,Cyberpunk 2077,story_seed,1,1,0,0,cars spawning on top of each other + choices do not matter,2026-12-02T00:00:00Z
+CLAUDE-draft,79273e7953e8,990080,Hogwarts Legacy,random,0,0,0,0,glitch named as visual; mission design otherwise,2026-12-02T00:00:00Z
+CLAUDE-draft,ed8d9b1de452,1845910,Dragon Age™: The Veilguard,perf_seed,0,1,0,0,"writing weak, dialogue bland",2026-12-02T00:00:00Z
+CLAUDE-draft,309cfa800257,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"HEDGED dialogue not the best, writing rushed",2026-12-02T00:00:00Z
+CLAUDE-draft,defdab236de2,1245620,ELDEN RING,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,1adebfe3a882,1091500,Cyberpunk 2077,random,0,0,0,0,"NEGATION 60-70 fps, doesnt lag",2026-12-02T00:00:00Z
+CLAUDE-draft,b6e715e514fa,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,dialog some of the worst encountered,2026-12-02T00:00:00Z
+CLAUDE-draft,fb345e14634a,1086940,Baldur's Gate 3,story_seed,0,1,0,0,"story-rich claim rejected, not interesting",2026-12-02T00:00:00Z
+CLAUDE-draft,92964e022c8e,1086940,Baldur's Gate 3,perf_seed,1,0,0,0,hard lags and crashes in act 2-3; story gripe disclaimed as her partners,2026-12-02T00:00:00Z
+CLAUDE-draft,6bd125329135,1774580,STAR WARS Jedi: Survivor™,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,871ca23a4ab6,990080,Hogwarts Legacy,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,ee6789678df2,1716740,Starfield,perf_seed,1,0,0,0,loading screens and performance still sucks,2026-12-02T00:00:00Z
+CLAUDE-draft,c6d7bc29364b,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,no narrative evaluation,2026-12-02T00:00:00Z
+CLAUDE-draft,f914da2cf441,377160,Fallout 4,perf_seed,1,0,0,0,"freezing, 5 minutes to load an area on vanilla",2026-12-02T00:00:00Z
+CLAUDE-draft,4ce6acd78bb0,1086940,Baldur's Gate 3,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,1a294e6811cb,990080,Hogwarts Legacy,story_seed,0,1,0,0,"shallow, the rest is dull, only one character worthwhile",2026-12-02T00:00:00Z
+CLAUDE-draft,e5d2a543b23c,1174180,Red Dead Redemption 2,random,1,0,0,0,cannot get it running on Linux,2026-12-02T00:00:00Z
+CLAUDE-draft,cb57c131e81d,990080,Hogwarts Legacy,random,0,0,0,0,no narrative evaluation,2026-12-02T00:00:00Z
+CLAUDE-draft,0db86f5c02e9,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,badly written; explicitly says optimized,2026-12-02T00:00:00Z
+CLAUDE-draft,62eb5546f654,377160,Fallout 4,random,1,0,0,0,INDIRECT needs stability mods to be good,2026-12-02T00:00:00Z
+CLAUDE-draft,46e9d5395aff,1774580,STAR WARS Jedi: Survivor™,story_seed,0,1,0,0,"WEAK comparative, Fallen Order had a better story",2026-12-02T00:00:00Z
+CLAUDE-draft,8501cd0243af,949230,Cities: Skylines II,story_seed,1,0,0,0,benchmark as low as 30 fps,2026-12-02T00:00:00Z
+CLAUDE-draft,18d723a8f3aa,2124490,SILENT HILL 2,story_seed,0,1,0,0,"James is not a character, no message, no point",2026-12-02T00:00:00Z
+CLAUDE-draft,8d592cc7ac26,2124490,SILENT HILL 2,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,890708d2895f,1716740,Starfield,perf_seed,1,1,0,0,"certainly has its bugs + story could be improved, immersion broken",2026-12-02T00:00:00Z
+CLAUDE-draft,1ee64f8052d9,1245620,ELDEN RING,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,bd7853b26c86,1716740,Starfield,random,0,1,0,0,"world feels dead, fails to make me care about characters",2026-12-02T00:00:00Z
+CLAUDE-draft,7e33009d6fc5,2124490,SILENT HILL 2,perf_seed,1,0,0,0,performance caused by optimization,2026-12-02T00:00:00Z
+CLAUDE-draft,388cc90be7c8,1091500,Cyberpunk 2077,story_seed,1,0,0,0,"animation bugs, needs optimising",2026-12-02T00:00:00Z
+CLAUDE-draft,43a85e73fbfc,949230,Cities: Skylines II,perf_seed,0,0,0,0,BORDERLINE heavy but no failure reported,2026-12-02T00:00:00Z
+CLAUDE-draft,7417ef70b9c7,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,b07c38b0dcf4,990080,Hogwarts Legacy,story_seed,0,0,0,0,quest and encounter design,2026-12-02T00:00:00Z
+CLAUDE-draft,40fb01bc4c8a,1086940,Baldur's Gate 3,perf_seed,1,0,0,0,WEAK subtitle desync and voice cutting off offered as flaws,2026-12-02T00:00:00Z
+CLAUDE-draft,aed87422692d,1086940,Baldur's Gate 3,story_seed,0,1,0,0,HEDGED some choices should matter more,2026-12-02T00:00:00Z
+CLAUDE-draft,a8a1608f34fa,2124490,SILENT HILL 2,perf_seed,1,0,0,0,stuttering mess,2026-12-02T00:00:00Z
+CLAUDE-draft,e353db29ef95,2344520,Diablo® IV,story_seed,0,0,0,0,balance,2026-12-02T00:00:00Z
+CLAUDE-draft,96a383509f2e,1091500,Cyberpunk 2077,random,0,1,0,0,"dialogue lame, roleplaying lamer",2026-12-02T00:00:00Z
+CLAUDE-draft,97cb954b2734,2344520,Diablo® IV,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,1b98f4170d99,1091500,Cyberpunk 2077,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,b5943868f24e,1086940,Baldur's Gate 3,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,745c4ec660a4,1774580,STAR WARS Jedi: Survivor™,random,0,1,0,0,disney dumbass story mode,2026-12-02T00:00:00Z
+CLAUDE-draft,e9c374210acd,1086940,Baldur's Gate 3,random,0,0,0,0,UI,2026-12-02T00:00:00Z
+CLAUDE-draft,67b37b095e6e,949230,Cities: Skylines II,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,5b0559f5bf77,1774580,STAR WARS Jedi: Survivor™,perf_seed,0,1,0,0,"characters 2/10 no depth, story 3/10",2026-12-02T00:00:00Z
+CLAUDE-draft,bf8881373d38,1174180,Red Dead Redemption 2,perf_seed,1,1,0,0,"poor 1% lows, port rushed + main story timewasting in parts",2026-12-02T00:00:00Z
+CLAUDE-draft,5a7e60402591,990080,Hogwarts Legacy,perf_seed,1,0,0,0,unplayable for switch controller users,2026-12-02T00:00:00Z
+CLAUDE-draft,12d98d5750fd,377160,Fallout 4,perf_seed,1,0,0,0,nothing loads after the update,2026-12-02T00:00:00Z
+CLAUDE-draft,ec92e7cdfc5d,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,still performs terribly,2026-12-02T00:00:00Z
+CLAUDE-draft,818f12413b41,1091500,Cyberpunk 2077,perf_seed,1,1,0,0,"still very buggy + main quest characters toxic, writing criticised",2026-12-02T00:00:00Z
+CLAUDE-draft,9b37a4ebd987,2124490,SILENT HILL 2,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,e12b90981984,949230,Cities: Skylines II,story_seed,0,0,0,0,"BORDERLINE advisory about hardware, no failure reported",2026-12-02T00:00:00Z
+CLAUDE-draft,a67fc149de14,990080,Hogwarts Legacy,perf_seed,1,0,0,0,hitching on lowest settings with a 3060,2026-12-02T00:00:00Z
+CLAUDE-draft,fda0ba801853,949230,Cities: Skylines II,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,31dca253cfbc,990080,Hogwarts Legacy,random,0,0,0,0,encounter design,2026-12-02T00:00:00Z
+CLAUDE-draft,9b58b918cc81,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,terrible performance,2026-12-02T00:00:00Z
+CLAUDE-draft,7ee3b176a39d,1174180,Red Dead Redemption 2,random,1,0,0,0,crashed 3 times in 34 minutes,2026-12-02T00:00:00Z
+CLAUDE-draft,1f65295d552e,949230,Cities: Skylines II,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,410714873460,1086940,Baldur's Gate 3,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,6be4e2251068,377160,Fallout 4,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,4e65b12ae8ae,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,SPANISH tiene sus bugs,2026-12-02T00:00:00Z
+CLAUDE-draft,c89b0c260dd9,1716740,Starfield,random,0,1,0,0,"story and characters flat, story boring",2026-12-02T00:00:00Z
+CLAUDE-draft,68562dffeaa7,2124490,SILENT HILL 2,random,0,0,0,0,preference,2026-12-02T00:00:00Z
+CLAUDE-draft,21b8e1dd5783,1174180,Red Dead Redemption 2,random,0,0,0,0,NEGATION pc port works great; rest is publisher gripe,2026-12-02T00:00:00Z
+CLAUDE-draft,88cdd61a1271,2344520,Diablo® IV,perf_seed,0,0,0,0,low fps attributed to own ageing pc,2026-12-02T00:00:00Z
+CLAUDE-draft,eb3ad67d5f76,377160,Fallout 4,perf_seed,1,0,0,0,"crashes so much, a lot of glitches",2026-12-02T00:00:00Z
+CLAUDE-draft,05ea676de6ec,2124490,SILENT HILL 2,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,0f1ce6991b03,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,8c64bd48c78c,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,dropped the ball in the writing department,2026-12-02T00:00:00Z
+CLAUDE-draft,ba8629e641f8,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,stuttering all over,2026-12-02T00:00:00Z
+CLAUDE-draft,07dcf706a580,949230,Cities: Skylines II,perf_seed,1,0,0,0,unplayable after 100k pop due to bad coding,2026-12-02T00:00:00Z
+CLAUDE-draft,81537194e90f,377160,Fallout 4,random,0,0,0,0,publisher rant,2026-12-02T00:00:00Z
+CLAUDE-draft,5e9868578355,1716740,Starfield,perf_seed,1,1,0,0,"countless loading screens, poor performance + no investment in characters",2026-12-02T00:00:00Z
+CLAUDE-draft,58d8228cae27,990080,Hogwarts Legacy,random,1,0,0,0,bugged doors block 100 percent completion,2026-12-02T00:00:00Z
+CLAUDE-draft,2b005e8349f7,1716740,Starfield,perf_seed,0,0,0,0,NEGATION performance is great,2026-12-02T00:00:00Z
+CLAUDE-draft,73c0c4294f00,1716740,Starfield,random,0,0,0,0,menu and traversal design,2026-12-02T00:00:00Z
+CLAUDE-draft,88a54696bfe3,1091500,Cyberpunk 2077,random,1,0,0,0,crashes every 5 to 10 minutes,2026-12-02T00:00:00Z
+CLAUDE-draft,5debffa86454,2124490,SILENT HILL 2,story_seed,0,0,0,0,BORDERLINE length of the gameplay loop; story explicitly praised,2026-12-02T00:00:00Z
+CLAUDE-draft,a9b3a41f7faa,1716740,Starfield,story_seed,1,0,0,0,"there are bugs and glitches, named as real problems",2026-12-02T00:00:00Z
+CLAUDE-draft,81045dc3b839,1086940,Baldur's Gate 3,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,87499c984c1c,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,3da84e2bf4f9,1245620,ELDEN RING,random,0,0,0,0,PORTUGUESE generic,2026-12-02T00:00:00Z
+CLAUDE-draft,3ff24bb96488,1174180,Red Dead Redemption 2,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,3092d33d6d7f,377160,Fallout 4,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,dd52d26e5e91,1091500,Cyberpunk 2077,random,0,0,0,0,"BORDERLINE joke about laptop fans, no failure asserted",2026-12-02T00:00:00Z
+CLAUDE-draft,68a4b6ef59b5,1086940,Baldur's Gate 3,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,935cae6976e6,1716740,Starfield,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,e67485a91e43,1245620,ELDEN RING,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,e60c050b85bf,949230,Cities: Skylines II,random,0,0,0,0,"missing FSR option, no failure reported",2026-12-02T00:00:00Z
+CLAUDE-draft,30eb30474aec,1716740,Starfield,story_seed,0,1,0,0,"story resolves in ways that make no sense, stilted persuasion",2026-12-02T00:00:00Z
+CLAUDE-draft,38d1aeb724b9,1845910,Dragon Age™: The Veilguard,perf_seed,1,1,0,0,"needs optimization, weird bugs + followers bland and half written",2026-12-02T00:00:00Z
+CLAUDE-draft,030ca65789e6,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,eba16da1ab86,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,abysmal writing and characters,2026-12-02T00:00:00Z
+CLAUDE-draft,7d73423b51a0,377160,Fallout 4,perf_seed,0,0,0,0,"cash-grab rant, no specific failure",2026-12-02T00:00:00Z
+CLAUDE-draft,f3d61df6a086,1174180,Red Dead Redemption 2,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,2f1f752da825,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,HEDGED slow start on the story,2026-12-02T00:00:00Z
+CLAUDE-draft,2fe1805e5501,990080,Hogwarts Legacy,perf_seed,0,0,0,0,third-party mods,2026-12-02T00:00:00Z
+CLAUDE-draft,443c63554470,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,"abysmal performance, ghosting and visual noise",2026-12-02T00:00:00Z
+CLAUDE-draft,c6191a91512a,1174180,Red Dead Redemption 2,story_seed,0,1,0,0,"zero choice, fake survival opera with no flavor",2026-12-02T00:00:00Z
+CLAUDE-draft,6f9426e89fcb,1086940,Baldur's Gate 3,story_seed,0,1,0,0,"story nothing to write home about, characters best ignored",2026-12-02T00:00:00Z
+CLAUDE-draft,9e2e0c0ee4d7,990080,Hogwarts Legacy,perf_seed,1,0,0,0,can be laggy at times,2026-12-02T00:00:00Z
+CLAUDE-draft,3bda52c27231,1716740,Starfield,story_seed,1,1,0,0,"buggy, bad performance + lore breaking",2026-12-02T00:00:00Z
+CLAUDE-draft,ceb13dec9770,1774580,STAR WARS Jedi: Survivor™,perf_seed,0,0,0,0,NEGATION performance excellent; navigation is design,2026-12-02T00:00:00Z
+CLAUDE-draft,be4d97f04d3b,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"skips all dialogue to stay sane, banter unbearable",2026-12-02T00:00:00Z
+CLAUDE-draft,ebdf1998f808,1716740,Starfield,story_seed,0,1,0,0,"main quest abysmal, dlc awful",2026-12-02T00:00:00Z
+CLAUDE-draft,a0e7a28695c4,2124490,SILENT HILL 2,random,0,0,0,0,"BORDERLINE artistic downgrade, no narrative element named",2026-12-02T00:00:00Z
+CLAUDE-draft,c45350d68040,990080,Hogwarts Legacy,random,0,1,0,0,"story is meh, world looks alive without feeling alive",2026-12-02T00:00:00Z
+CLAUDE-draft,466421ff9a88,949230,Cities: Skylines II,perf_seed,1,0,0,0,crashes far too much,2026-12-02T00:00:00Z
+CLAUDE-draft,f3c05e770042,1716740,Starfield,random,0,1,0,0,HEDGED story is a bit light,2026-12-02T00:00:00Z
+CLAUDE-draft,fbab6fafe13d,2344520,Diablo® IV,random,0,0,0,0,monetisation and roadmap,2026-12-02T00:00:00Z
+CLAUDE-draft,4a0ffbceaba5,377160,Fallout 4,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,75bd2dc7391a,1716740,Starfield,story_seed,0,1,0,0,"main, faction and side quests all called bad, no soul",2026-12-02T00:00:00Z
+CLAUDE-draft,9d79447dd51f,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"act 2 scored 4/10, companions uneven",2026-12-02T00:00:00Z
+CLAUDE-draft,9c614ed7b080,1845910,Dragon Age™: The Veilguard,perf_seed,0,1,0,0,"NEGATION on perf, explicit; choices from older games do not matter",2026-12-02T00:00:00Z
+CLAUDE-draft,22393194c662,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,years-old bug physically blocks progression,2026-12-02T00:00:00Z
+CLAUDE-draft,599c3687da5e,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,de2e39bafe92,2124490,SILENT HILL 2,random,0,1,0,0,puzzles make no sense story-wise,2026-12-02T00:00:00Z
+CLAUDE-draft,432fc6ca7c7f,1774580,STAR WARS Jedi: Survivor™,story_seed,1,1,0,0,CPU-heavy garbage + story and characters have no soul,2026-12-02T00:00:00Z
+CLAUDE-draft,baa0e6f2e11b,1245620,ELDEN RING,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,b27597bd3649,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,mechanics frustration,2026-12-02T00:00:00Z
+CLAUDE-draft,279d8acf6c04,1091500,Cyberpunk 2077,perf_seed,0,0,0,0,NEGATION running decently 50-60 fps,2026-12-02T00:00:00Z
+CLAUDE-draft,ce2884e900d3,949230,Cities: Skylines II,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,ba375e7909e1,377160,Fallout 4,random,1,0,0,0,INDIRECT I love playing it when it works,2026-12-02T00:00:00Z
+CLAUDE-draft,392e3abd0253,1086940,Baldur's Gate 3,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,62c644bd4c66,1091500,Cyberpunk 2077,random,1,0,0,0,"still glitchy, now crashes where it did not before",2026-12-02T00:00:00Z
+CLAUDE-draft,c8e1282a8cba,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,92d5dc30600a,1716740,Starfield,perf_seed,1,0,0,0,saves every 5-10 minutes because of crashes,2026-12-02T00:00:00Z
+CLAUDE-draft,538c69f0bf82,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,a46657f95d8f,377160,Fallout 4,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,ac319b8b4abf,2124490,SILENT HILL 2,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,2330acb194c8,1245620,ELDEN RING,story_seed,0,1,0,0,"the weird dialogue, who thought that up",2026-12-02T00:00:00Z
+CLAUDE-draft,44b86e059731,2344520,Diablo® IV,random,0,0,0,0,balance and dlc gating,2026-12-02T00:00:00Z
+CLAUDE-draft,1696b7b5e256,2124490,SILENT HILL 2,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,67471dbc573e,949230,Cities: Skylines II,random,1,0,0,0,runs on the lower side on fine specs,2026-12-02T00:00:00Z
+CLAUDE-draft,523dc39851e9,1716740,Starfield,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,af2520f4ea92,1245620,ELDEN RING,story_seed,0,0,0,0,"sarcastic mock-review of bad players, no real complaint",2026-12-02T00:00:00Z
+CLAUDE-draft,54eb5c4242b2,377160,Fallout 4,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,fe4959f6f68b,1174180,Red Dead Redemption 2,random,0,0,0,0,SPANISH generic grind,2026-12-02T00:00:00Z
+CLAUDE-draft,041df084f4d3,1716740,Starfield,random,0,0,0,0,price rant,2026-12-02T00:00:00Z
+CLAUDE-draft,cf38aacd5b7b,1091500,Cyberpunk 2077,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,182f650d1399,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,fan fiction writers burning through the lore,2026-12-02T00:00:00Z
+CLAUDE-draft,4e2739ac8ebe,2124490,SILENT HILL 2,random,1,0,0,0,"terrible performance, bugs and crashes",2026-12-02T00:00:00Z
+CLAUDE-draft,c230f04cf71a,990080,Hogwarts Legacy,story_seed,0,1,0,0,"story, dialogue and writing boring, characters have no character",2026-12-02T00:00:00Z
+CLAUDE-draft,2e90b4a9ca62,1086940,Baldur's Gate 3,perf_seed,1,0,0,0,WEAK very rare bugs offered as a flaw,2026-12-02T00:00:00Z
+CLAUDE-draft,a9893c82046a,1086940,Baldur's Gate 3,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,838c6f9a8f6f,1086940,Baldur's Gate 3,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,ae79992fa922,1845910,Dragon Age™: The Veilguard,perf_seed,0,0,0,0,perf weakness attributed to own below-spec CPU,2026-12-02T00:00:00Z
+CLAUDE-draft,7ca281cbe82c,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,HEDGED opening a bit slow; jank is polish not stability,2026-12-02T00:00:00Z
+CLAUDE-draft,c4e43f5a41b8,2344520,Diablo® IV,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,d5587136a59b,377160,Fallout 4,perf_seed,0,1,0,0,"illusory dialogue choices, story lacks substance",2026-12-02T00:00:00Z
+CLAUDE-draft,8b8ba89146ff,949230,Cities: Skylines II,random,0,0,0,0,gameplay depth,2026-12-02T00:00:00Z
+CLAUDE-draft,baaf627067f9,2344520,Diablo® IV,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,5b61078b33e8,1086940,Baldur's Gate 3,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,53c04ce2345a,990080,Hogwarts Legacy,story_seed,0,1,0,0,"weird story, writers rushed everything",2026-12-02T00:00:00Z
+CLAUDE-draft,63b044f26e4a,1774580,STAR WARS Jedi: Survivor™,random,0,1,0,0,"WEAK comparative, Fallen Order story is better",2026-12-02T00:00:00Z
+CLAUDE-draft,125f6f79fed5,2344520,Diablo® IV,perf_seed,1,1,0,0,"lag and crashes, sound muting + the story sucks",2026-12-02T00:00:00Z
+CLAUDE-draft,a4b578d79f82,949230,Cities: Skylines II,random,0,0,0,0,did not experience the launch state,2026-12-02T00:00:00Z
+CLAUDE-draft,7cd025d0c695,949230,Cities: Skylines II,perf_seed,1,0,0,0,a bit harsh performance-wise,2026-12-02T00:00:00Z
+CLAUDE-draft,0cc38258fd07,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,only problem was the optimization,2026-12-02T00:00:00Z
+CLAUDE-draft,8181863b5324,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,freezes after loading a save on low settings,2026-12-02T00:00:00Z
+CLAUDE-draft,4d6a3bb308d9,377160,Fallout 4,story_seed,0,1,0,0,"less player freedom, poor story",2026-12-02T00:00:00Z
+CLAUDE-draft,2d630f30330a,1086940,Baldur's Gate 3,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,5ccfeb82e8b1,1716740,Starfield,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,533af83d4327,1774580,STAR WARS Jedi: Survivor™,random,0,1,0,0,NEGATION on bugs; story is the games greatest weakness,2026-12-02T00:00:00Z
+CLAUDE-draft,da3f73187860,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,d70ed6cfea9a,1716740,Starfield,random,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,43fcae4b2ec8,1091500,Cyberpunk 2077,random,1,0,0,0,"crashes loading saves, buggy mess",2026-12-02T00:00:00Z
+CLAUDE-draft,75353dc6e4c2,949230,Cities: Skylines II,perf_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,ae0546ce0c07,2344520,Diablo® IV,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,51f8c32db459,990080,Hogwarts Legacy,perf_seed,1,0,0,0,"awful optimisation, constant graphical issues",2026-12-02T00:00:00Z
+CLAUDE-draft,80534d1a7afe,377160,Fallout 4,random,0,1,0,0,"no story, no memorable characters, no freedom of choice",2026-12-02T00:00:00Z
+CLAUDE-draft,ff9bbe8f3f07,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,generic,2026-12-02T00:00:00Z
+CLAUDE-draft,79679101707b,1174180,Red Dead Redemption 2,perf_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,e4ea162f974d,1086940,Baldur's Gate 3,story_seed,0,1,0,0,"BORDERLINE pacing slow, quests drag",2026-12-02T00:00:00Z
+CLAUDE-draft,185f8222cdeb,949230,Cities: Skylines II,random,1,0,0,0,performance is poor,2026-12-02T00:00:00Z
+CLAUDE-draft,b3448cea6797,1245620,ELDEN RING,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,a4561eb72333,377160,Fallout 4,random,0,0,0,0,companion behaviour annoyance,2026-12-02T00:00:00Z
+CLAUDE-draft,f7c826b577b5,2124490,SILENT HILL 2,story_seed,0,0,0,0,0,2026-12-02T00:00:00Z
+CLAUDE-draft,57ebd538e573,949230,Cities: Skylines II,perf_seed,1,0,0,0,"forced to DLSS Performance to stop stuttering, overheats",2026-12-02T00:00:00Z
+CLAUDE-draft,77da8e98a7fc,1245620,ELDEN RING,random,1,0,0,0,"sluggish, HDR broken, mods required to make it playable",2026-12-02T00:00:00Z
+CLAUDE-draft,246e379949e8,377160,Fallout 4,random,1,0,0,0,bugs not fixed and new ones introduced,2026-12-02T00:00:00Z
+CLAUDE-draft,3e92321a537a,2124490,SILENT HILL 2,story_seed,0,0,0,0,NEGATION performance is alright,2026-12-02T00:00:00Z
+CLAUDE-draft,5190478728ce,949230,Cities: Skylines II,random,1,0,0,0,"errors break the game, 20fps for two years",2026-12-02T00:00:00Z
+CLAUDE-draft,bd0f284a066c,990080,Hogwarts Legacy,random,0,0,0,0,"BORDERLINE quest gating, not writing; rest is not narrative",2026-12-02T00:00:00Z
+CLAUDE-draft,603b72387537,949230,Cities: Skylines II,random,0,0,0,0,NEGATION no stability issues,2026-12-02T00:00:00Z
+CLAUDE-draft,62db70aa4bcb,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,BORDERLINE platforming lock-in jank; narrative praised,2026-12-02T00:00:00Z
+CLAUDE-draft,444dd1d08913,1774580,STAR WARS Jedi: Survivor™,random,1,1,0,0,stuttering returned; also says never as invested in story as Fallen Order,2026-12-02T00:00:00Z
+CLAUDE-draft,53d883edcad4,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,0b6fade17db4,990080,Hogwarts Legacy,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,78496b167876,377160,Fallout 4,perf_seed,1,0,0,0,occasional unexplained crashes losing progress,2026-12-02T00:00:00Z
+CLAUDE-draft,d3eb0e7daa68,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,4f1f39e949cb,1091500,Cyberpunk 2077,story_seed,0,1,0,0,names story and writing as nothing noteworthy,2026-12-02T00:00:00Z
+CLAUDE-draft,c31e559b6089,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,10e4ba45e385,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,"online cheaters, not a technical fault; story mode praised",2026-12-02T00:00:00Z
+CLAUDE-draft,4dae27e0a318,1716740,Starfield,story_seed,1,0,0,0,loading screens named as the downside though excused as no big deal,2026-12-02T00:00:00Z
+CLAUDE-draft,606db103fec6,1174180,Red Dead Redemption 2,random,0,0,0,0,"always-online/DRM sign-in complaint, not a technical fault",2026-12-02T00:00:00Z
+CLAUDE-draft,16a071a6c4cc,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,cannot run properly at any settings on his GPU,2026-12-02T00:00:00Z
+CLAUDE-draft,cd541199e647,949230,Cities: Skylines II,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,e63434a1145e,990080,Hogwarts Legacy,perf_seed,1,0,0,0,whole system shuts down after cutscenes,2026-12-02T00:00:00Z
+CLAUDE-draft,080a0d4acf5e,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"unoptimised, lag and stutter, near unplayable",2026-12-02T00:00:00Z
+CLAUDE-draft,7140e80d74eb,377160,Fallout 4,story_seed,1,0,0,0,"controller/keyboard dead on Deck, cannot enter name, unplayable",2026-12-02T00:00:00Z
+CLAUDE-draft,b7f5966f869b,990080,Hogwarts Legacy,perf_seed,0,1,0,0,dialogue sanitised and personality-free; invisible walls are design not bugs,2026-12-02T00:00:00Z
+CLAUDE-draft,1d96e59dfb19,2344520,Diablo® IV,random,1,0,0,0,"co-op quest system breaks constantly, dialogue does not fire",2026-12-02T00:00:00Z
+CLAUDE-draft,9d7614a9de9a,990080,Hogwarts Legacy,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,f4f7cd53a8e4,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"romance and companion writing shallow, representation criticism; broken bodies are cosmetic",2026-12-02T00:00:00Z
+CLAUDE-draft,65fdbf05642d,1774580,STAR WARS Jedi: Survivor™,perf_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,9f768c87db2c,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,02a52f56046c,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,b1546f8b771c,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"dialogue and story structure iffy, lore discrepancies",2026-12-02T00:00:00Z
+CLAUDE-draft,2a2074260345,1245620,ELDEN RING,random,0,0,0,0,quest design and repeated bosses are design complaints,2026-12-02T00:00:00Z
+CLAUDE-draft,112dec2b77d3,377160,Fallout 4,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,8736ef67ab3c,2124490,SILENT HILL 2,story_seed,0,1,0,0,writing and rewritten scenes at length,2026-12-02T00:00:00Z
+CLAUDE-draft,6f709bdc6210,1091500,Cyberpunk 2077,random,0,0,0,0,"complains about too much cutscene, not about story quality",2026-12-02T00:00:00Z
+CLAUDE-draft,18328bda21e8,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,9855ec6cfe16,2124490,SILENT HILL 2,story_seed,0,1,0,0,says original conveyed the story better,2026-12-02T00:00:00Z
+CLAUDE-draft,810cf5e4b9a6,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,character design ambiguous between art and writing,2026-12-02T00:00:00Z
+CLAUDE-draft,98c6f395db4b,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"shallow companion storylines, lack of mystery, lore over-explained",2026-12-02T00:00:00Z
+CLAUDE-draft,ff77c41153df,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,"poorly optimised, freezes and overheats after 90 min",2026-12-02T00:00:00Z
+CLAUDE-draft,3ba0d7cbad2f,377160,Fallout 4,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,f4e78fde75ed,377160,Fallout 4,random,1,0,0,0,would not even start on ROG Ally,2026-12-02T00:00:00Z
+CLAUDE-draft,6bbbcfea4674,1091500,Cyberpunk 2077,story_seed,0,1,0,0,"dialogue simulator, choices change nothing",2026-12-02T00:00:00Z
+CLAUDE-draft,e39e8e570008,1774580,STAR WARS Jedi: Survivor™,story_seed,1,1,0,0,"technical issues aside asserts them; story linear, tempo all over, ending lackluster",2026-12-02T00:00:00Z
+CLAUDE-draft,fb0b056c4fa7,377160,Fallout 4,perf_seed,1,0,0,0,"buggy mess, excused as charm",2026-12-02T00:00:00Z
+CLAUDE-draft,a5b2010f4934,377160,Fallout 4,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,2f64022ee878,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,28cebe491913,1716740,Starfield,random,1,0,0,0,loading screens,2026-12-02T00:00:00Z
+CLAUDE-draft,eb4d7d1e2856,949230,Cities: Skylines II,random,0,0,0,0,says it runs fine; DLC pricing complaint,2026-12-02T00:00:00Z
+CLAUDE-draft,89b0d0f0496c,2344520,Diablo® IV,story_seed,0,0,0,0,VFX clutter and controller looting are UI complaints; story praised,2026-12-02T00:00:00Z
+CLAUDE-draft,719589ec69e0,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,2b006b6b96d1,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,combat and enemy design; story called good,2026-12-02T00:00:00Z
+CLAUDE-draft,8abe33c79fa4,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,992bcf285235,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,"asks for smoother frame rate, 90 fps should be reachable",2026-12-02T00:00:00Z
+CLAUDE-draft,942b4b54ee58,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,c27dbb653d5f,1845910,Dragon Age™: The Veilguard,perf_seed,1,0,0,0,controller support broken on PC,2026-12-02T00:00:00Z
+CLAUDE-draft,8d3af2ce7d85,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,4bf5a786fe34,1086940,Baldur's Gate 3,perf_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,3e40e0d7d3e2,2124490,SILENT HILL 2,perf_seed,1,0,0,0,occasional traversal stutters break immersion,2026-12-02T00:00:00Z
+CLAUDE-draft,a1341e2b8fc5,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,88eb7c9cc0f4,1716740,Starfield,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,412296b566ed,1245620,ELDEN RING,story_seed,0,0,0,0,"bad boss movesets, difficulty; world and story praised",2026-12-02T00:00:00Z
+CLAUDE-draft,1d8a8229534a,2344520,Diablo® IV,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,19080399cc7b,949230,Cities: Skylines II,story_seed,1,1,0,0,port AI reroutes logistics unfixably; explicitly says there is no story or flavour,2026-12-02T00:00:00Z
+CLAUDE-draft,1f3e2cedbf09,1086940,Baldur's Gate 3,story_seed,1,1,0,0,more bugs than it should have; writing does not always fit the themes,2026-12-02T00:00:00Z
+CLAUDE-draft,8f8a382479aa,1716740,Starfield,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,298e193dc894,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"cliche dialogue, derivative characters, stupid story",2026-12-02T00:00:00Z
+CLAUDE-draft,7ea4308bcdde,1716740,Starfield,story_seed,0,1,0,0,dialogue written for kids or low quality,2026-12-02T00:00:00Z
+CLAUDE-draft,0938562b608e,1174180,Red Dead Redemption 2,random,0,0,0,1,"keyboard mash, not a review",2026-12-02T00:00:00Z
+CLAUDE-draft,246a6ade54b9,1774580,STAR WARS Jedi: Survivor™,perf_seed,0,1,0,0,says perf issues mostly fixed; story never has any flow,2026-12-02T00:00:00Z
+CLAUDE-draft,c56cd2840632,377160,Fallout 4,story_seed,0,1,0,0,"story lost him, blames story structure",2026-12-02T00:00:00Z
+CLAUDE-draft,3386e366349e,1774580,STAR WARS Jedi: Survivor™,story_seed,1,0,0,0,heavily hampered by performance issues,2026-12-02T00:00:00Z
+CLAUDE-draft,bf2a29e13122,377160,Fallout 4,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,de838a9807e3,1845910,Dragon Age™: The Veilguard,random,1,1,0,0,"corrupted saves make the game worthless, marshes bug; cameos ruin beloved characters",2026-12-02T00:00:00Z
+CLAUDE-draft,3d03baf01d1c,1245620,ELDEN RING,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,5c01e88d293c,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,0a219994e675,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,says play 2 or Inquisition instead but names no narrative fault,2026-12-02T00:00:00Z
+CLAUDE-draft,1022c17e5feb,990080,Hogwarts Legacy,random,0,1,0,0,"story thin and predictable, side missions do not connect",2026-12-02T00:00:00Z
+CLAUDE-draft,438d34face0e,1091500,Cyberpunk 2077,story_seed,0,1,0,0,"bad voice acting, hours of nothingness in a story game",2026-12-02T00:00:00Z
+CLAUDE-draft,99f2fd530c25,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,"stutters nonstop on lowest settings, overheats PC",2026-12-02T00:00:00Z
+CLAUDE-draft,8929b2ee332d,377160,Fallout 4,random,1,0,0,0,"not fixed or bug-free, runs decent enough of the time",2026-12-02T00:00:00Z
+CLAUDE-draft,202b42cbbf9f,2124490,SILENT HILL 2,random,1,0,0,0,"performance is bad, lots of stutters",2026-12-02T00:00:00Z
+CLAUDE-draft,53000037e86b,1091500,Cyberpunk 2077,perf_seed,1,1,0,0,"still buggy after six years, car spawning, broken minimap; writing quality outside main story drops",2026-12-02T00:00:00Z
+CLAUDE-draft,ceb5ce810c9f,990080,Hogwarts Legacy,perf_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,18aad29a94e1,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,parodies the dialogue and its inoffensiveness,2026-12-02T00:00:00Z
+CLAUDE-draft,f88f69feecb2,1716740,Starfield,story_seed,0,1,0,0,"mediocre plot, story 5/10; says performance is excellent",2026-12-02T00:00:00Z
+CLAUDE-draft,9fc7c84bdf2e,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,"sarcasm about shimmy corridors and cutscene placement, not story quality",2026-12-02T00:00:00Z
+CLAUDE-draft,e93b4e163e36,1716740,Starfield,perf_seed,0,0,0,0,shallow exploration and boring quests read as activity design,2026-12-02T00:00:00Z
+CLAUDE-draft,cbdc0343e609,949230,Cities: Skylines II,random,0,0,0,0,some issues too vague to call technical; says it runs fine,2026-12-02T00:00:00Z
+CLAUDE-draft,4fbeadf8037f,990080,Hogwarts Legacy,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,cc41fd3bda5a,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,controls and tutorial pacing; story called good,2026-12-02T00:00:00Z
+CLAUDE-draft,b3ce9defd4f0,2344520,Diablo® IV,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,ea0e42c1e8fd,2124490,SILENT HILL 2,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,4e643b7de7ea,1716740,Starfield,perf_seed,1,1,0,0,"crashed and quests broken, unfinished; Sarah and Barrett irritating characters",2026-12-02T00:00:00Z
+CLAUDE-draft,537d0be796ad,1086940,Baldur's Gate 3,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,6da7f7a65a69,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,5bd0925243a3,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"story is cringe, marked it down for the story",2026-12-02T00:00:00Z
+CLAUDE-draft,3e43c6c4156e,1086940,Baldur's Gate 3,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,54aa761f0bdf,2124490,SILENT HILL 2,random,0,1,0,0,"pacing bad, line delivery changed in important scenes",2026-12-02T00:00:00Z
+CLAUDE-draft,93d66c6bb0bc,1091500,Cyberpunk 2077,perf_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,c94f927ab043,1245620,ELDEN RING,perf_seed,1,0,0,0,lagged until he optimised settings,2026-12-02T00:00:00Z
+CLAUDE-draft,b81494fa09d2,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,fd88922ae673,1716740,Starfield,random,0,0,0,0,companion blocks the way; generic worse-than-Fallout,2026-12-02T00:00:00Z
+CLAUDE-draft,f89e32951ffe,949230,Cities: Skylines II,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,4a216cdf191c,1245620,ELDEN RING,perf_seed,1,0,0,0,server lag makes multiplayer unplayable,2026-12-02T00:00:00Z
+CLAUDE-draft,4e3a1e593cbf,2344520,Diablo® IV,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,3e7d559de6b7,2124490,SILENT HILL 2,random,0,0,0,0,preorder-exclusive cosmetics and pricing,2026-12-02T00:00:00Z
+CLAUDE-draft,1b2f0a288471,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,35ed301462ec,2344520,Diablo® IV,random,1,0,0,0,"loses connection every minute, 10 min server sync waits",2026-12-02T00:00:00Z
+CLAUDE-draft,40de1c623d3c,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,backtracking and collectible bloat are design; story praised,2026-12-02T00:00:00Z
+CLAUDE-draft,348bd007f0b6,377160,Fallout 4,perf_seed,1,0,0,0,"occasional crashes, quest bugs, frame-rate dips, excused as rough edges",2026-12-02T00:00:00Z
+CLAUDE-draft,ed8f2d8b4011,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"characters talk like children, preachy dialogue",2026-12-02T00:00:00Z
+CLAUDE-draft,a8d20ab1a7c3,2124490,SILENT HILL 2,random,1,0,0,0,crashes make it unplayable,2026-12-02T00:00:00Z
+CLAUDE-draft,0c6a033f38d6,1091500,Cyberpunk 2077,story_seed,0,1,0,0,did not enjoy the characters or writing,2026-12-02T00:00:00Z
+CLAUDE-draft,6502eda77e22,949230,Cities: Skylines II,story_seed,1,0,0,0,"bugs unfixed while DLC ships, not finished or optimised",2026-12-02T00:00:00Z
+CLAUDE-draft,7cdd9559b31f,2344520,Diablo® IV,random,1,0,0,0,"kicked out on any net hiccup, NPCs freeze until the game catches up",2026-12-02T00:00:00Z
+CLAUDE-draft,64e34cdcee3f,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,relationships very lacklustre against past games,2026-12-02T00:00:00Z
+CLAUDE-draft,245555a68e2e,1774580,STAR WARS Jedi: Survivor™,story_seed,0,0,0,0,"force tears too hard, difficulty only",2026-12-02T00:00:00Z
+CLAUDE-draft,720a36447a09,949230,Cities: Skylines II,random,0,0,0,0,infrastructure usability complaint,2026-12-02T00:00:00Z
+CLAUDE-draft,b7f5833f77bf,949230,Cities: Skylines II,perf_seed,1,0,0,0,"FPS drops badly past 150-200K population, sim demanding",2026-12-02T00:00:00Z
+CLAUDE-draft,dc8aa8e37d9d,2344520,Diablo® IV,perf_seed,1,0,0,0,laggy single player,2026-12-02T00:00:00Z
+CLAUDE-draft,1864de2ba79e,377160,Fallout 4,random,0,1,0,0,"voiced protagonist made the story linear, bad pacing, radiant quest filler, lore retcons",2026-12-02T00:00:00Z
+CLAUDE-draft,ffd2e0aeac35,949230,Cities: Skylines II,perf_seed,1,0,0,0,freezes and kicks him out mid-game,2026-12-02T00:00:00Z
+CLAUDE-draft,d7396bac5781,1774580,STAR WARS Jedi: Survivor™,story_seed,1,0,0,0,"calls it a terribly optimised mess of a port that crashes, though one setting fixes it",2026-12-02T00:00:00Z
+CLAUDE-draft,16c754659607,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,8bd18c12a82b,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,"bad glitches, bolt shots not piercing walls",2026-12-02T00:00:00Z
+CLAUDE-draft,935a462c22c3,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,b70947f25e6b,377160,Fallout 4,perf_seed,1,0,0,0,"creation mode unusable, vertibird will not spawn, creations fail to load",2026-12-02T00:00:00Z
+CLAUDE-draft,6fab56916a0c,1245620,ELDEN RING,random,0,0,0,0,"backhanded praise, no actual complaint",2026-12-02T00:00:00Z
+CLAUDE-draft,74afac294725,1245620,ELDEN RING,perf_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,5c18a866f54e,990080,Hogwarts Legacy,story_seed,0,1,0,0,"bland story, uninteresting characters, choices with no impact",2026-12-02T00:00:00Z
+CLAUDE-draft,7ebe532863c7,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"terrible prologue against best final sequence, narrative sequences compared",2026-12-02T00:00:00Z
+CLAUDE-draft,1d805735a473,1091500,Cyberpunk 2077,random,1,0,0,0,"keeps crashing, unable to play past first death",2026-12-02T00:00:00Z
+CLAUDE-draft,b14c4f9a0b69,1716740,Starfield,random,1,0,0,0,glitchy mess; voice acting alone not treated as story,2026-12-02T00:00:00Z
+CLAUDE-draft,22d1e12458f9,2124490,SILENT HILL 2,story_seed,1,0,0,0,"frame rate in the low teens, slideshow in encounters, lowest settings still drop",2026-12-02T00:00:00Z
+CLAUDE-draft,95a22d42ec34,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,"map and graphics fail to load, crashes too often",2026-12-02T00:00:00Z
+CLAUDE-draft,1e342b16fa04,1774580,STAR WARS Jedi: Survivor™,story_seed,1,0,0,0,"repeated crashes at cutscenes and boss fight, no thought to optimisation",2026-12-02T00:00:00Z
+CLAUDE-draft,307dbb1b58ad,949230,Cities: Skylines II,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,eaffb91b8fdb,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"randomly crashes during cutscenes, DRM bogs performance down",2026-12-02T00:00:00Z
+CLAUDE-draft,63be480f6621,949230,Cities: Skylines II,perf_seed,0,0,0,0,"crashes traced to XeSS and resolved, no negative evaluation of performance now",2026-12-02T00:00:00Z
+CLAUDE-draft,f96f506a3bb5,2124490,SILENT HILL 2,random,0,0,0,0,says performance excellent after his own tweaks,2026-12-02T00:00:00Z
+CLAUDE-draft,39fcddf0d59b,1774580,STAR WARS Jedi: Survivor™,story_seed,1,1,0,0,"still stutters years on; horrendous story, deus ex machina, flat new characters",2026-12-02T00:00:00Z
+CLAUDE-draft,9750b0ca4f76,990080,Hogwarts Legacy,perf_seed,0,0,0,0,"Epic copy no longer launching, nothing asserted about this version",2026-12-02T00:00:00Z
+CLAUDE-draft,6a8db7fbdc31,949230,Cities: Skylines II,perf_seed,1,0,0,0,"badly optimised, lags and stutters, 30 fps accepted",2026-12-02T00:00:00Z
+CLAUDE-draft,b22c3354fd0f,2344520,Diablo® IV,perf_seed,0,0,0,0,"reports a vram setting that solved stutter, no complaint asserted",2026-12-02T00:00:00Z
+CLAUDE-draft,b58020a88e92,949230,Cities: Skylines II,perf_seed,1,0,0,0,"8-21 fps on lowest, impossible to play",2026-12-02T00:00:00Z
+CLAUDE-draft,bab8709ba6df,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,f93d6721ca37,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"characters never get to the point, scenes do not connect, no conflict between companions",2026-12-02T00:00:00Z
+CLAUDE-draft,c4b0be299b87,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,stutter and large frame drops above recommended specs,2026-12-02T00:00:00Z
+CLAUDE-draft,3ad0ec9fd3da,1716740,Starfield,perf_seed,1,1,0,0,"companions stuck floating, quest scripts bug out, items vanish; main storyline underwhelming, universes identical",2026-12-02T00:00:00Z
+CLAUDE-draft,109064268280,377160,Fallout 4,perf_seed,1,0,0,0,very buggy and unstable,2026-12-02T00:00:00Z
+CLAUDE-draft,174cdc48a4c4,1716740,Starfield,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,dd6448cbd479,377160,Fallout 4,story_seed,1,0,0,0,"buggy and crashed a lot, modded for stability",2026-12-02T00:00:00Z
+CLAUDE-draft,631136d25d2c,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,9d1500185240,1716740,Starfield,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,356e52eff3c0,1716740,Starfield,random,0,0,0,0,"bland and cargo limits, no narrative element named",2026-12-02T00:00:00Z
+CLAUDE-draft,8c8e2928fb88,1091500,Cyberpunk 2077,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,ad7982a3a892,990080,Hogwarts Legacy,perf_seed,1,0,0,0,"constant fps drops, borderline unplayable, poorly optimised; says story is fine",2026-12-02T00:00:00Z
+CLAUDE-draft,910470a7ac53,1245620,ELDEN RING,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,a20179f1bf9b,2124490,SILENT HILL 2,story_seed,0,1,0,0,"writing vague, characters bland, story delivery dull",2026-12-02T00:00:00Z
+CLAUDE-draft,e9e45c190634,2344520,Diablo® IV,random,0,0,0,0,"DLC paywall and long updates, not a performance fault",2026-12-02T00:00:00Z
+CLAUDE-draft,1773a2953714,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"shallow companions, no romance epilogue, forced dialogue, wants adult storytelling",2026-12-02T00:00:00Z
+CLAUDE-draft,4a07030b4432,2124490,SILENT HILL 2,random,1,0,0,0,"UE5 micro stutters, says optimisation is the only thing holding it back",2026-12-02T00:00:00Z
+CLAUDE-draft,7a4774e9e211,990080,Hogwarts Legacy,story_seed,0,1,0,0,"plain story, characters and quests, wanted better storytelling",2026-12-02T00:00:00Z
+CLAUDE-draft,425ec1c712c5,990080,Hogwarts Legacy,perf_seed,1,0,0,0,"runs awful, stutter fest at any settings",2026-12-02T00:00:00Z
+CLAUDE-draft,989f50171d7c,990080,Hogwarts Legacy,story_seed,1,0,0,0,"crashes every 5-10 minutes, impossible to progress",2026-12-02T00:00:00Z
+CLAUDE-draft,3c905517d73f,1716740,Starfield,random,1,0,0,0,"broken in many ways, game-breaking bugs over 131 hours",2026-12-02T00:00:00Z
+CLAUDE-draft,fd4a8943176a,1091500,Cyberpunk 2077,story_seed,1,1,0,0,"DLC bricked the install, cannot launch; side quest lines left unresolved, never liked the writing",2026-12-02T00:00:00Z
+CLAUDE-draft,a85eb2007e35,377160,Fallout 4,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,c9257a834087,377160,Fallout 4,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,3eb9a424880b,1091500,Cyberpunk 2077,story_seed,0,1,0,0,story not easy to follow,2026-12-02T00:00:00Z
+CLAUDE-draft,911e35ee6f98,1245620,ELDEN RING,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,d0a77b03557b,2124490,SILENT HILL 2,story_seed,0,1,0,0,"story boring, boss designs disappointing",2026-12-02T00:00:00Z
+CLAUDE-draft,7d94a563780e,990080,Hogwarts Legacy,random,1,1,0,0,buggy doors and endless loading screens; all choices lead to the same ending,2026-12-02T00:00:00Z
+CLAUDE-draft,fe83d2f43c42,1716740,Starfield,random,0,0,0,0,"long winded NG plus loop, hedged",2026-12-02T00:00:00Z
+CLAUDE-draft,563dc197d0e4,2124490,SILENT HILL 2,random,1,0,0,0,"bad optimisation and stutters, excused",2026-12-02T00:00:00Z
+CLAUDE-draft,defdb18e30b9,377160,Fallout 4,random,0,1,0,0,"story lacks against New Vegas, invent your own",2026-12-02T00:00:00Z
+CLAUDE-draft,9eb2d3eaf2b7,990080,Hogwarts Legacy,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,bb9f724cce79,1716740,Starfield,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,6957215ff7cb,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,"forced TAA artifacts, many bugs in three hours, runs badly at 1080p medium",2026-12-02T00:00:00Z
+CLAUDE-draft,6ba5ae1a95d8,1086940,Baldur's Gate 3,perf_seed,1,0,0,0,"slightly buggy, excused by project size",2026-12-02T00:00:00Z
+CLAUDE-draft,6343fbb06ae0,949230,Cities: Skylines II,story_seed,1,0,0,0,stutters every few minutes listed under cons,2026-12-02T00:00:00Z
+CLAUDE-draft,a161b17daf80,949230,Cities: Skylines II,random,1,0,0,0,"garbled, reads as the game cooking his PC; low confidence",2026-12-02T00:00:00Z
+CLAUDE-draft,151229eb3690,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,"controller-only design, not a technical fault",2026-12-02T00:00:00Z
+CLAUDE-draft,cb3dab88467b,949230,Cities: Skylines II,random,1,0,0,0,started lagging after an update,2026-12-02T00:00:00Z
+CLAUDE-draft,73b25e1a6c95,2124490,SILENT HILL 2,perf_seed,1,0,0,0,"optimisation terrible, waiting for a future PC",2026-12-02T00:00:00Z
+CLAUDE-draft,da8f2e4f21bd,377160,Fallout 4,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,415a4777c850,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,e4245e97193b,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,867cc8ddede3,1716740,Starfield,perf_seed,1,1,0,0,"progression-stopping bugs, buggy AI and animations; main and side stories meh, inconsistent worldbuilding",2026-12-02T00:00:00Z
+CLAUDE-draft,38e6a583812b,949230,Cities: Skylines II,random,0,0,0,0,"traffic simulation design, not performance",2026-12-02T00:00:00Z
+CLAUDE-draft,2c9c912f6ce0,1245620,ELDEN RING,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,809b472bf771,990080,Hogwarts Legacy,random,0,0,0,0,wants to skip the intro on replays,2026-12-02T00:00:00Z
+CLAUDE-draft,454dd39946a7,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"had to buy a new PC to play it, called the only issue",2026-12-02T00:00:00Z
+CLAUDE-draft,0a37245e3eeb,2124490,SILENT HILL 2,random,0,0,0,0,"too long and a chore, no narrative element named",2026-12-02T00:00:00Z
+CLAUDE-draft,77fcb78337e3,2344520,Diablo® IV,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,ab1d6f5fdba6,377160,Fallout 4,story_seed,0,1,0,0,"story and rpg depth below New Vegas, hedged; mod-breaking updates not counted as perf",2026-12-02T00:00:00Z
+CLAUDE-draft,9b7f9ee91b60,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,415d77ab9ab6,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,078cf601b92b,1245620,ELDEN RING,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,db991332b72f,1245620,ELDEN RING,random,0,0,0,0,"crafting, stone farming, dead space, clumsy multiplayer, all design",2026-12-02T00:00:00Z
+CLAUDE-draft,56130aea4ba3,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"repetitive dialogues, aimed at a younger audience",2026-12-02T00:00:00Z
+CLAUDE-draft,782594f771d3,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,f270110703a5,1245620,ELDEN RING,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,f3bc9192c6f0,990080,Hogwarts Legacy,perf_seed,1,0,0,0,"crashes on occasion on PC, never on PlayStation",2026-12-02T00:00:00Z
+CLAUDE-draft,bb3693ebcabb,990080,Hogwarts Legacy,story_seed,0,1,0,0,"plot disconnected and not meaningful, side quest lines meaningless",2026-12-02T00:00:00Z
+CLAUDE-draft,86f64cf65b04,990080,Hogwarts Legacy,story_seed,0,0,0,0,"quest design frustrating to progress, not narrative content",2026-12-02T00:00:00Z
+CLAUDE-draft,2bc6a15ad2ec,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,68dd16c498e6,2124490,SILENT HILL 2,random,0,0,0,0,gameplay repetition,2026-12-02T00:00:00Z
+CLAUDE-draft,07a46a15a59d,949230,Cities: Skylines II,story_seed,1,0,0,0,lags whenever he moves the camera,2026-12-02T00:00:00Z
+CLAUDE-draft,211991f8c5a8,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"Taash identity storyline called forced and adding nothing, side quests and banter annoying",2026-12-02T00:00:00Z
+CLAUDE-draft,b08ca155d44f,2124490,SILENT HILL 2,random,1,0,0,0,"trash optimisation, frames fall the longer you play",2026-12-02T00:00:00Z
+CLAUDE-draft,5d35b39ae063,1716740,Starfield,perf_seed,1,0,0,0,way too many bugs; the anti-America claim is too vague to call a story complaint,2026-12-02T00:00:00Z
+CLAUDE-draft,361370369164,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"would not function past the opening cutscene, 1 fps",2026-12-02T00:00:00Z
+CLAUDE-draft,94a74296f75a,2344520,Diablo® IV,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,2d747d9ce601,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,4fc7e0458db5,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"cringy dialogue, no stakes or shades of grey, lore damaged, old characters absent",2026-12-02T00:00:00Z
+CLAUDE-draft,6b842a2a767c,1091500,Cyberpunk 2077,random,0,1,0,0,"spanish, story slow and monotonous, 10-20 minute conversations",2026-12-02T00:00:00Z
+CLAUDE-draft,6e3c2791c0d4,2124490,SILENT HILL 2,perf_seed,1,0,0,0,"constant stutter, 30 fps pre-rendered cutscenes",2026-12-02T00:00:00Z
+CLAUDE-draft,060ee103beea,1086940,Baldur's Gate 3,perf_seed,1,0,0,0,"portuguese, CPU problems in act 3 and DLSS artifacts, hedged",2026-12-02T00:00:00Z
+CLAUDE-draft,6a1ffef64b4c,2344520,Diablo® IV,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,054892928677,2124490,SILENT HILL 2,random,1,0,0,0,"calls frame drops his one problem, improved by a dx11 launch flag",2026-12-02T00:00:00Z
+CLAUDE-draft,829638b45823,2344520,Diablo® IV,perf_seed,1,0,0,0,crashes randomly after 20 minutes to a few hours,2026-12-02T00:00:00Z
+CLAUDE-draft,aca55cbc617f,377160,Fallout 4,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,99283eb6c23f,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,811161b5d29a,1091500,Cyberpunk 2077,random,0,0,0,0,"launcher, account and DRM complaint, refunded unplayed",2026-12-02T00:00:00Z
+CLAUDE-draft,92e6a34b68f4,949230,Cities: Skylines II,random,0,0,0,0,lacks depth and difficulty,2026-12-02T00:00:00Z
+CLAUDE-draft,8a9fb8b58f88,2344520,Diablo® IV,perf_seed,1,0,0,0,"memory leak, RAM at 90 percent within half an hour",2026-12-02T00:00:00Z
+CLAUDE-draft,5f8395b146a8,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,does get laggy,2026-12-02T00:00:00Z
+CLAUDE-draft,a01bb071f0b9,2124490,SILENT HILL 2,random,1,0,0,0,45 fps at mid settings dropping to 15,2026-12-02T00:00:00Z
+CLAUDE-draft,5437984256d6,990080,Hogwarts Legacy,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,8734149253bb,990080,Hogwarts Legacy,random,0,0,0,0,"Merlin trials, gameplay",2026-12-02T00:00:00Z
+CLAUDE-draft,db6464bcf2ab,1716740,Starfield,random,1,0,0,0,"randomly freezes for two seconds, companion blocks movement",2026-12-02T00:00:00Z
+CLAUDE-draft,7d9c779055e2,2344520,Diablo® IV,story_seed,0,0,0,0,"DLC gating of progression, monetisation",2026-12-02T00:00:00Z
+CLAUDE-draft,aa881887d306,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,10159fcef17a,1091500,Cyberpunk 2077,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,28645c11feb5,1091500,Cyberpunk 2077,perf_seed,0,0,0,0,"explicit negation, never a crash or non-visual bug in 400 hours",2026-12-02T00:00:00Z
+CLAUDE-draft,1359a2b5f976,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,72b77951359b,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"pacing a bit off and no epilogue, hedged",2026-12-02T00:00:00Z
+CLAUDE-draft,49b9d23a3dec,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,1,0,0,"confirmed bug withholding the tears trophy; too much dull talking, Bode story unrealistic and boring",2026-12-02T00:00:00Z
+CLAUDE-draft,c306931d188d,1716740,Starfield,story_seed,0,1,0,0,uniquely uninteresting story and rpg elements,2026-12-02T00:00:00Z
+CLAUDE-draft,bcaaf39aab14,1845910,Dragon Age™: The Veilguard,perf_seed,0,0,0,0,calls it polished and optimised; the faults are left unnamed,2026-12-02T00:00:00Z
+CLAUDE-draft,f09e9b2d2639,990080,Hogwarts Legacy,random,0,0,0,0,"the story he found unimpressive is the books, not the game",2026-12-02T00:00:00Z
+CLAUDE-draft,f47315209d75,949230,Cities: Skylines II,perf_seed,1,0,0,0,"serious bugs, freezes, stutters, flickering screen at medium",2026-12-02T00:00:00Z
+CLAUDE-draft,c798882c27e7,1086940,Baldur's Gate 3,random,0,0,0,0,difficulty only,2026-12-02T00:00:00Z
+CLAUDE-draft,a61af373bd16,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"dialogue jumps mid-conversation, past decisions do not carry over",2026-12-02T00:00:00Z
+CLAUDE-draft,91425dcfb17c,1845910,Dragon Age™: The Veilguard,perf_seed,0,1,0,0,"companions written to tick boxes, minor plot holes",2026-12-02T00:00:00Z
+CLAUDE-draft,50eb5b4cbe87,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,Adam Smasher crash still present,2026-12-02T00:00:00Z
+CLAUDE-draft,1e0df2849a4d,1774580,STAR WARS Jedi: Survivor™,story_seed,1,1,0,0,performance still awful; story a huge step down from Fallen Order,2026-12-02T00:00:00Z
+CLAUDE-draft,857168fbf4d5,377160,Fallout 4,perf_seed,1,0,0,0,cannot leave the start area without the audio breaking,2026-12-02T00:00:00Z
+CLAUDE-draft,80d7e5c09d45,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,whoever wrote the dialogue and story should be fired,2026-12-02T00:00:00Z
+CLAUDE-draft,c1ae15f894d1,949230,Cities: Skylines II,random,1,0,0,0,PC struggles with no mods or DLC,2026-12-02T00:00:00Z
+CLAUDE-draft,3dcfd19d58f1,949230,Cities: Skylines II,story_seed,1,0,0,0,"needs a decent PC for good fps, crashes a lot with mods",2026-12-02T00:00:00Z
+CLAUDE-draft,653c1438a4b9,1091500,Cyberpunk 2077,perf_seed,0,0,0,0,says it runs very well now with few bugs,2026-12-02T00:00:00Z
+CLAUDE-draft,ba265f8b4403,1091500,Cyberpunk 2077,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,970db1bf763f,2124490,SILENT HILL 2,perf_seed,1,0,0,0,"fps drops to unplayable levels, freezing and crashing",2026-12-02T00:00:00Z
+CLAUDE-draft,e2673c601919,990080,Hogwarts Legacy,story_seed,0,0,0,0,"misses the magical school feeling, atmosphere not narrative; story praised",2026-12-02T00:00:00Z
+CLAUDE-draft,254014eefaf3,377160,Fallout 4,perf_seed,1,0,0,0,as usual it has bugs and issues,2026-12-02T00:00:00Z
+CLAUDE-draft,6c5a70cb885b,1174180,Red Dead Redemption 2,story_seed,1,0,0,0,"horribly optimised, 20 fps; calls the story interesting, complaint is player freedom",2026-12-02T00:00:00Z
+CLAUDE-draft,13e33ef66203,2344520,Diablo® IV,perf_seed,1,0,0,0,"constantly crashing, sometimes at startup",2026-12-02T00:00:00Z
+CLAUDE-draft,96ba4b4bf259,1245620,ELDEN RING,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,96ddde7774de,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,d2e30270d78d,2124490,SILENT HILL 2,random,0,0,0,0,"dislikes puzzle and narrative gameplay, no story-quality complaint",2026-12-02T00:00:00Z
+CLAUDE-draft,f5d227acc18a,1086940,Baldur's Gate 3,story_seed,0,0,0,0,"act 3 less fun than acts 1 and 2, too weak to count",2026-12-02T00:00:00Z
+CLAUDE-draft,66f13caa385e,1086940,Baldur's Gate 3,story_seed,0,1,0,0,boring bland story and dull characters,2026-12-02T00:00:00Z
+CLAUDE-draft,10d8c3bf3410,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,7cfd74f2a4a5,2344520,Diablo® IV,random,0,0,0,0,"KBM input design and in-game shop; says it runs on anything, story 8/10",2026-12-02T00:00:00Z
+CLAUDE-draft,26d09879924e,990080,Hogwarts Legacy,perf_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,a5b40153651a,1845910,Dragon Age™: The Veilguard,story_seed,0,0,0,0,"wants more skin tone options, character creator",2026-12-02T00:00:00Z
+CLAUDE-draft,3360ced41092,1174180,Red Dead Redemption 2,random,0,0,0,0,KBM controls and save system; bare janky too weak for perf,2026-12-02T00:00:00Z
+CLAUDE-draft,4a8f5249ead4,377160,Fallout 4,perf_seed,1,0,0,0,"so buggy he cannot open or close the game, infinite walk-to interactions",2026-12-02T00:00:00Z
+CLAUDE-draft,f130b38ad34c,377160,Fallout 4,perf_seed,1,1,0,0,mods a must just for performance; main quest called ass,2026-12-02T00:00:00Z
+CLAUDE-draft,92c6c0c583d9,949230,Cities: Skylines II,perf_seed,0,0,0,0,"unplayable spells were at launch and are fixed, happy at 25 fps; DLC pricing",2026-12-02T00:00:00Z
+CLAUDE-draft,971f8224a56e,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,b62d77541802,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,6578fd708e38,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,"far from the first in gameplay and story reads as different, not worse",2026-12-02T00:00:00Z
+CLAUDE-draft,9fda1c9ff897,377160,Fallout 4,story_seed,0,1,0,0,"radiant generated quests and boring story missions, no good quests",2026-12-02T00:00:00Z
+CLAUDE-draft,89e2b1e4c742,1245620,ELDEN RING,perf_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,10a8c4ca35c4,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,"janky and buggy, NPCs through objects, cars falling from the sky",2026-12-02T00:00:00Z
+CLAUDE-draft,6796600857a8,949230,Cities: Skylines II,perf_seed,0,0,0,0,learning curve,2026-12-02T00:00:00Z
+CLAUDE-draft,1d81dba436d9,1716740,Starfield,perf_seed,1,0,0,0,"occasional bug or crash, awful ship building UI",2026-12-02T00:00:00Z
+CLAUDE-draft,4779175d5fb0,377160,Fallout 4,perf_seed,1,0,0,0,"always crashes, unplayable, screen zoomed in",2026-12-02T00:00:00Z
+CLAUDE-draft,07f19112b493,1091500,Cyberpunk 2077,random,1,0,0,0,"still runs badly after six years, crashes a lot",2026-12-02T00:00:00Z
+CLAUDE-draft,6512a5088e56,1174180,Red Dead Redemption 2,story_seed,0,1,0,0,his one complaint is how short chapter 5 was,2026-12-02T00:00:00Z
+CLAUDE-draft,b3d433be4a65,1716740,Starfield,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,72e040052baa,949230,Cities: Skylines II,perf_seed,1,0,0,0,annoying amount of bugs and bad optimisation,2026-12-02T00:00:00Z
+CLAUDE-draft,0b29f7619b1a,1716740,Starfield,random,0,1,0,0,"first 15 hours a painful slog, forgettable side quests, lore feels non-existent",2026-12-02T00:00:00Z
+CLAUDE-draft,993e1fafb087,990080,Hogwarts Legacy,story_seed,0,1,0,0,"character depth and NPC interactions underdeveloped, fetch quests",2026-12-02T00:00:00Z
+CLAUDE-draft,7524c9474cac,1091500,Cyberpunk 2077,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,6bd8999ae8c2,1174180,Red Dead Redemption 2,random,0,0,0,0,"horse emoji, vacuous but about the game",2026-12-02T00:00:00Z
+CLAUDE-draft,150cab7c8d02,2344520,Diablo® IV,story_seed,0,0,0,0,repetitive endgame and gear grind,2026-12-02T00:00:00Z
+CLAUDE-draft,acbcb0202a95,1174180,Red Dead Redemption 2,perf_seed,0,0,0,0,praises optimisation,2026-12-02T00:00:00Z
+CLAUDE-draft,e8da97e90876,1716740,Starfield,random,0,0,0,0,says it runs great; paid mods complaint,2026-12-02T00:00:00Z
+CLAUDE-draft,14531bc544bb,377160,Fallout 4,perf_seed,1,0,0,0,"some bugs here and there, excused",2026-12-02T00:00:00Z
+CLAUDE-draft,e4d48e471c7f,1174180,Red Dead Redemption 2,story_seed,1,0,0,0,"constant connection errors, cannot play an hour without losing connection",2026-12-02T00:00:00Z
+CLAUDE-draft,98695a2fd6b4,2124490,SILENT HILL 2,perf_seed,1,0,0,0,"game-breaking bug withholds a required sword after 30 hours, still unfixed",2026-12-02T00:00:00Z
+CLAUDE-draft,2a07297db6c4,949230,Cities: Skylines II,random,1,0,0,0,"garbled, reads as the game no longer launching",2026-12-02T00:00:00Z
+CLAUDE-draft,f6123fa24793,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,c4730ae37e50,1086940,Baldur's Gate 3,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,343d846aee2d,1086940,Baldur's Gate 3,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,60cc04a78489,1716740,Starfield,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,77fec2b05043,1245620,ELDEN RING,perf_seed,1,0,0,0,"rare crashes at startup and one bad fps drop, hedged within an otherwise fine report",2026-12-02T00:00:00Z
+CLAUDE-draft,d4eee16ef7bd,377160,Fallout 4,random,0,0,0,0,"HUD, UI and animation presentation plus mod conflicts",2026-12-02T00:00:00Z
+CLAUDE-draft,ba8f2c4bb4f8,1091500,Cyberpunk 2077,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,6aad9aef924a,1774580,STAR WARS Jedi: Survivor™,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,b06ced81a056,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"romance shallow and flat, storyline static, choices do not branch",2026-12-02T00:00:00Z
+CLAUDE-draft,685a7655b1ff,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,"boring loot and mediocre combat, no narrative element",2026-12-02T00:00:00Z
+CLAUDE-draft,c821b8f7138e,2344520,Diablo® IV,story_seed,1,0,0,0,"no true fullscreen, forced FSR and VRR problems, frame pacing",2026-12-02T00:00:00Z
+CLAUDE-draft,b3f45c3dbaab,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,"ideological complaint, no plot, character or writing fault named",2026-12-02T00:00:00Z
+CLAUDE-draft,8a6a8b3738c3,1245620,ELDEN RING,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,84340355c802,990080,Hogwarts Legacy,perf_seed,1,0,0,0,"huge stutters, 144 fps dropping to 30-40",2026-12-02T00:00:00Z
+CLAUDE-draft,c495bbf9fd35,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,2473402573df,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"engine and performance out of control, constant stutter, enemies glitched into floors",2026-12-02T00:00:00Z
+CLAUDE-draft,829527372d3b,377160,Fallout 4,random,0,0,0,0,calls it bottom two Fallout but names nothing,2026-12-02T00:00:00Z
+CLAUDE-draft,52b6449f4a63,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"dialogue questionable, romances deserved better",2026-12-02T00:00:00Z
+CLAUDE-draft,e6f06292559e,2344520,Diablo® IV,story_seed,0,1,0,0,"story garbage, protagonist dumb, voice acting terrible",2026-12-02T00:00:00Z
+CLAUDE-draft,e366df6125a3,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"worst optimised port he has seen, unplayable by hour four",2026-12-02T00:00:00Z
+CLAUDE-draft,7b22ead98c7f,949230,Cities: Skylines II,random,1,0,0,0,needs hardware beyond 90 percent of Steam users for 30 fps,2026-12-02T00:00:00Z
+CLAUDE-draft,67fb19a2c340,2344520,Diablo® IV,perf_seed,1,0,0,0,a lot of stuttering on AMD hardware,2026-12-02T00:00:00Z
+CLAUDE-draft,95199b748a0e,990080,Hogwarts Legacy,random,0,0,0,0,formulaic on-rails gameplay,2026-12-02T00:00:00Z
+CLAUDE-draft,cd59d0625594,1174180,Red Dead Redemption 2,random,0,0,0,0,"complains it is a linear movie, not that the story is bad",2026-12-02T00:00:00Z
+CLAUDE-draft,04a90dd73c9b,1091500,Cyberpunk 2077,random,1,0,0,0,"russian, insane number of bugs after six years; praises the plot and dialogue staging",2026-12-02T00:00:00Z
+CLAUDE-draft,ee6c843102ad,2124490,SILENT HILL 2,story_seed,1,0,0,0,"atrocious performance, drops to 20 fps on a 5080",2026-12-02T00:00:00Z
+CLAUDE-draft,70dc1d488b4e,990080,Hogwarts Legacy,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,c71f158371f2,2124490,SILENT HILL 2,perf_seed,1,0,0,0,"horribly optimised, depends on frame generation; story called amazing",2026-12-02T00:00:00Z
+CLAUDE-draft,aa1b8e6cc923,949230,Cities: Skylines II,perf_seed,1,0,0,0,lower fps than the first game,2026-12-02T00:00:00Z
+CLAUDE-draft,15ab6a03313b,2344520,Diablo® IV,perf_seed,1,1,0,0,"seasons shipped with many unfixed bugs, continuous Steam Deck crashes; the story became someone else's",2026-12-02T00:00:00Z
+CLAUDE-draft,185311287811,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,4264c006ebc4,2344520,Diablo® IV,random,0,1,0,0,says there is no real story or anything meaningful,2026-12-02T00:00:00Z
+CLAUDE-draft,06afa7607a06,377160,Fallout 4,story_seed,0,0,0,0,weakest Fallout but nothing named; breakage is hedged hearsay,2026-12-02T00:00:00Z
+CLAUDE-draft,f12706d1c427,1716740,Starfield,random,1,1,0,0,"a few annoying bugs; shallow characters, story nothing special",2026-12-02T00:00:00Z
+CLAUDE-draft,367540752a66,1245620,ELDEN RING,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,80bdebad56cb,949230,Cities: Skylines II,story_seed,0,0,0,0,defends the performance as better than its reputation,2026-12-02T00:00:00Z
+CLAUDE-draft,8f7597539c6c,1716740,Starfield,random,1,0,0,0,"calls it janky with NPC pathing examples, affectionately; writing called serviceable",2026-12-02T00:00:00Z
+CLAUDE-draft,4057a52e1f55,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,bb535071c6d7,1091500,Cyberpunk 2077,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,f76d54e4be43,377160,Fallout 4,perf_seed,0,0,0,0,"updates break mods, same precedent as the other mod-breakage reviews",2026-12-02T00:00:00Z
+CLAUDE-draft,68d9983a7eff,2344520,Diablo® IV,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,b365206216e1,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,d9d5275b92a2,1091500,Cyberpunk 2077,perf_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,38f1efa98a97,1091500,Cyberpunk 2077,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,d7143fa1f84c,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,d88daf790bbf,377160,Fallout 4,random,0,0,0,0,"paid mods, monetisation",2026-12-02T00:00:00Z
+CLAUDE-draft,82a8decaf3f1,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,8a0facc3ea43,377160,Fallout 4,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,50c90ab79f00,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,5c0fcd4d6034,1716740,Starfield,random,0,0,0,0,"generic, defers to other reviews",2026-12-02T00:00:00Z
+CLAUDE-draft,b51d94096b64,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,his only real problem is the game crashing regularly,2026-12-02T00:00:00Z
+CLAUDE-draft,1fb2ae80bb94,377160,Fallout 4,story_seed,0,1,0,0,"bland characters without personality, barely memorable against Fallout 3",2026-12-02T00:00:00Z
+CLAUDE-draft,67219dfd1ffc,949230,Cities: Skylines II,random,0,0,0,0,"rough first two years, now recommendable, resolved",2026-12-02T00:00:00Z
+CLAUDE-draft,b65b5a9ef051,1086940,Baldur's Gate 3,random,0,0,0,0,overwhelming but framed as the point,2026-12-02T00:00:00Z
+CLAUDE-draft,0b6da3025768,990080,Hogwarts Legacy,random,0,0,0,0,"bored start to end, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,bc3f73cca078,2344520,Diablo® IV,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,6d8df958896f,1845910,Dragon Age™: The Veilguard,perf_seed,1,1,0,0,"a few crashes every few hours; story predictable and telegraphed, character writing awful",2026-12-02T00:00:00Z
+CLAUDE-draft,9de8b092b157,377160,Fallout 4,perf_seed,0,0,0,0,says it played fine on older hardware,2026-12-02T00:00:00Z
+CLAUDE-draft,e1136f2d90e0,2124490,SILENT HILL 2,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,c37a03e8faa1,377160,Fallout 4,random,1,0,0,0,half his playtime spent on loading screens,2026-12-02T00:00:00Z
+CLAUDE-draft,9a4ad7692fd1,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,cannot progress because of constant crashing on a high-end system,2026-12-02T00:00:00Z
+CLAUDE-draft,18ac7b21d63c,2124490,SILENT HILL 2,perf_seed,1,1,0,0,"never knew when it would crash; too long, scenes do not live up to the original",2026-12-02T00:00:00Z
+CLAUDE-draft,998201fbb4cc,2344520,Diablo® IV,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,2d03e9e9db85,990080,Hogwarts Legacy,story_seed,0,1,0,0,says it runs good; story and characters forgettable,2026-12-02T00:00:00Z
+CLAUDE-draft,66242685579b,377160,Fallout 4,random,0,0,0,0,Vortex modding mess and mod-blocked achievements,2026-12-02T00:00:00Z
+CLAUDE-draft,1a0313e6a387,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,ff20a94d20ec,949230,Cities: Skylines II,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,1607e9b91a4e,1716740,Starfield,story_seed,1,1,0,0,"stuck on terrain constantly, absurd loading screens; dialogue makes him dread talking to NPCs",2026-12-02T00:00:00Z
+CLAUDE-draft,1d5ed8e92ed6,1086940,Baldur's Gate 3,story_seed,0,0,0,0,"autosave interval design, not a bug; calls the story fantastic",2026-12-02T00:00:00Z
+CLAUDE-draft,a8c1b2c4fa0e,990080,Hogwarts Legacy,random,0,1,0,0,"plot childish and simple, ending obvious within hours",2026-12-02T00:00:00Z
+CLAUDE-draft,c23a1bc57e35,949230,Cities: Skylines II,story_seed,1,0,0,0,"performance only acceptable, asks for more optimisation",2026-12-02T00:00:00Z
+CLAUDE-draft,87023848e835,949230,Cities: Skylines II,perf_seed,1,0,0,0,"crashed inside two hours, framerate setting has no effect, zoning grid broken",2026-12-02T00:00:00Z
+CLAUDE-draft,9f853da1b221,2344520,Diablo® IV,random,1,0,0,0,lost his save to the always-online requirement,2026-12-02T00:00:00Z
+CLAUDE-draft,603552393ed1,1245620,ELDEN RING,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,ddc47d926580,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,crashed four times and froze his PC,2026-12-02T00:00:00Z
+CLAUDE-draft,b20a1c2d38ba,2124490,SILENT HILL 2,random,0,1,0,0,"names the portrayal of specific characters, James included, not only ideology",2026-12-02T00:00:00Z
+CLAUDE-draft,f6e5a52a347e,1245620,ELDEN RING,perf_seed,1,0,0,0,"stuttering issues at points, very annoying in a combat-heavy game",2026-12-02T00:00:00Z
+CLAUDE-draft,ca1d21a7dece,2124490,SILENT HILL 2,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,7e6c01e48c6a,2124490,SILENT HILL 2,perf_seed,1,1,0,0,"stuttered a lot, performance not good; remake pacing too long, scenes weaker than the original",2026-12-02T00:00:00Z
+CLAUDE-draft,a1c1b55349a1,1174180,Red Dead Redemption 2,random,0,0,0,0,"chore to play, step down, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,ead6eb82b012,1245620,ELDEN RING,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,41476d48d1ea,377160,Fallout 4,random,1,1,0,0,bugs and bad AI; story not its greatest strength,2026-12-02T00:00:00Z
+CLAUDE-draft,483ef2fa8eac,377160,Fallout 4,story_seed,0,1,0,0,"dialogue uninspiring and bland, generic NPCs, pasted dialogue",2026-12-02T00:00:00Z
+CLAUDE-draft,a7b931ca11ca,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,"microstutters, 30 fps on the ship map, terrible TAA; story loved",2026-12-02T00:00:00Z
+CLAUDE-draft,fdc736f1938a,2124490,SILENT HILL 2,perf_seed,1,0,0,0,performance is not that great,2026-12-02T00:00:00Z
+CLAUDE-draft,7d1db2d5ac28,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,crash every five minutes for four hours,2026-12-02T00:00:00Z
+CLAUDE-draft,5804cd942aa8,949230,Cities: Skylines II,random,1,0,0,0,20 fps at 5k population on performance settings,2026-12-02T00:00:00Z
+CLAUDE-draft,90c3b83fabd8,1091500,Cyberpunk 2077,random,0,0,0,0,"characters not meeting your eyes is an animation fault, cosmetic",2026-12-02T00:00:00Z
+CLAUDE-draft,3f1249954500,949230,Cities: Skylines II,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,27272701bdab,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,worthy sequel despite some technical issues,2026-12-02T00:00:00Z
+CLAUDE-draft,aa82a0bd4d74,1774580,STAR WARS Jedi: Survivor™,story_seed,0,0,0,0,platforming and repeated bosses are design; calls the story really good,2026-12-02T00:00:00Z
+CLAUDE-draft,c311bc521c0c,949230,Cities: Skylines II,random,1,0,0,0,very laggy and kept showing errors above minimum specs,2026-12-02T00:00:00Z
+CLAUDE-draft,e347222dc31e,377160,Fallout 4,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,fc49b2ae8ebc,2344520,Diablo® IV,perf_seed,0,0,0,0,calls visuals and optimisation perfect,2026-12-02T00:00:00Z
+CLAUDE-draft,42d2f02d4cf5,990080,Hogwarts Legacy,random,0,0,0,0,"mods make it incredible, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,c09442d26339,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,online a little buggy,2026-12-02T00:00:00Z
+CLAUDE-draft,6b6534d984f2,2344520,Diablo® IV,story_seed,0,1,0,0,"skipped every dialogue, insufferable to listen to, no soul",2026-12-02T00:00:00Z
+CLAUDE-draft,fde8b0b71585,1086940,Baldur's Gate 3,story_seed,0,0,0,0,"camera and inventory management, UI",2026-12-02T00:00:00Z
+CLAUDE-draft,9e73f50b5547,949230,Cities: Skylines II,story_seed,0,0,0,0,"features missing against the first game, simulation depth",2026-12-02T00:00:00Z
+CLAUDE-draft,4e2c3e185551,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,runs alright now though it could have been better,2026-12-02T00:00:00Z
+CLAUDE-draft,a697807e6d65,1091500,Cyberpunk 2077,random,1,0,0,0,claims it fried his PS5 controller via haptics,2026-12-02T00:00:00Z
+CLAUDE-draft,185d70b6a614,1091500,Cyberpunk 2077,random,0,0,0,0,wants an endgame,2026-12-02T00:00:00Z
+CLAUDE-draft,80d84ea5c232,1174180,Red Dead Redemption 2,perf_seed,0,0,0,0,"a struggle on a laptop until he changed settings, then runs fine",2026-12-02T00:00:00Z
+CLAUDE-draft,18419405a874,949230,Cities: Skylines II,random,0,0,0,0,joke about restarting his city,2026-12-02T00:00:00Z
+CLAUDE-draft,a82b518116a0,377160,Fallout 4,story_seed,1,1,0,0,"poor performance and constant technical issues; boring story, copy-paste characters",2026-12-02T00:00:00Z
+CLAUDE-draft,1bfe0350c2e4,1091500,Cyberpunk 2077,story_seed,0,0,0,0,calls it pretty much bug-free with impressive optimisation,2026-12-02T00:00:00Z
+CLAUDE-draft,3f37e66da2dd,377160,Fallout 4,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,fc4e5fb75950,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,b36c8b5bb614,2344520,Diablo® IV,story_seed,1,0,0,0,"forever to load, constant lag, stuttering, freezing, lost connection",2026-12-02T00:00:00Z
+CLAUDE-draft,98e64f255082,1845910,Dragon Age™: The Veilguard,perf_seed,0,1,0,0,writing in places rushed and poor against Origins and Inquisition; no crashes at all,2026-12-02T00:00:00Z
+CLAUDE-draft,1c31b59a21ba,2344520,Diablo® IV,story_seed,1,0,0,0,story scripts bug out and the server drops mid-cutscene; says the story is alright,2026-12-02T00:00:00Z
+CLAUDE-draft,045395c2a53f,2124490,SILENT HILL 2,story_seed,1,0,0,0,"performance not great, 80 fps at 4K with DLSS and frame generation",2026-12-02T00:00:00Z
+CLAUDE-draft,017af3996883,2344520,Diablo® IV,random,1,0,0,0,error code 300008 every time he plays co-op,2026-12-02T00:00:00Z
+CLAUDE-draft,066ea621fdde,2344520,Diablo® IV,story_seed,1,0,0,0,"Data Error on every portal and cutscene, five minute verifies, cannot finish the story",2026-12-02T00:00:00Z
+CLAUDE-draft,b647832c64ff,377160,Fallout 4,random,1,0,0,0,loading screen simulator,2026-12-02T00:00:00Z
+CLAUDE-draft,080c7908affa,377160,Fallout 4,story_seed,0,1,0,0,"lacks a good story, hedged",2026-12-02T00:00:00Z
+CLAUDE-draft,c95030ac0f44,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,d17ae5d76fa1,1716740,Starfield,perf_seed,1,0,0,0,a couple of glitches mainly with NPCs,2026-12-02T00:00:00Z
+CLAUDE-draft,094159a1f5f4,2344520,Diablo® IV,story_seed,0,1,0,0,"trash story, Diablo absent from it, agenda-driven plot",2026-12-02T00:00:00Z
+CLAUDE-draft,649c5efa56fb,1774580,STAR WARS Jedi: Survivor™,story_seed,0,0,0,0,overused platforming; praises story and performance,2026-12-02T00:00:00Z
+CLAUDE-draft,68b9ab198d8d,1774580,STAR WARS Jedi: Survivor™,story_seed,0,1,0,0,story is meh,2026-12-02T00:00:00Z
+CLAUDE-draft,5f8998486c6c,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,escort driving missions still buggy,2026-12-02T00:00:00Z
+CLAUDE-draft,44495c110eaa,1716740,Starfield,random,0,0,0,0,"key bindings and missing movement options, input design",2026-12-02T00:00:00Z
+CLAUDE-draft,b31739689285,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,"crash after crash, the crash reporter crashed too",2026-12-02T00:00:00Z
+CLAUDE-draft,154e346dc191,377160,Fallout 4,story_seed,0,1,0,0,dialogue wheel only an illusion of choice,2026-12-02T00:00:00Z
+CLAUDE-draft,99b2d89d9eae,949230,Cities: Skylines II,story_seed,0,0,0,0,pricing and DLC,2026-12-02T00:00:00Z
+CLAUDE-draft,182edcf7f07b,1091500,Cyberpunk 2077,story_seed,1,0,0,0,"cannot save in The Pickup, crashes on reload",2026-12-02T00:00:00Z
+CLAUDE-draft,5f137affae0c,1086940,Baldur's Gate 3,random,0,0,0,0,"body horror taste, mechanics and camera controls",2026-12-02T00:00:00Z
+CLAUDE-draft,3f1c7042ee15,377160,Fallout 4,random,0,0,0,0,"boring, slow sprint, resource shortage, gameplay",2026-12-02T00:00:00Z
+CLAUDE-draft,c83f4e8d3195,1091500,Cyberpunk 2077,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,3da06cae13f3,1774580,STAR WARS Jedi: Survivor™,story_seed,1,0,0,0,"crashes without a CPU priority workaround, frames never stable; story seems fine",2026-12-02T00:00:00Z
+CLAUDE-draft,ac3ba46c3651,2344520,Diablo® IV,perf_seed,0,0,0,0,says the stuttering was finally fixed this season,2026-12-02T00:00:00Z
+CLAUDE-draft,5bf961559266,1091500,Cyberpunk 2077,random,0,0,0,0,"advisory about specs, not a complaint",2026-12-02T00:00:00Z
+CLAUDE-draft,f6a3e4b02f51,1245620,ELDEN RING,story_seed,0,0,0,0,"copypasta love letter to Malenia, about the game but no content",2026-12-02T00:00:00Z
+CLAUDE-draft,713ac6fe6857,1716740,Starfield,story_seed,1,1,0,0,"too jank to overlook, cutscene actors run into walls; main story kinda eh",2026-12-02T00:00:00Z
+CLAUDE-draft,d255f56958ba,949230,Cities: Skylines II,perf_seed,1,0,0,0,"years waiting for it to be playable, calls it broken",2026-12-02T00:00:00Z
+CLAUDE-draft,c0a115e4a9bc,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,ffee8e0462a0,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,parkour simulator jab,2026-12-02T00:00:00Z
+CLAUDE-draft,8078a0d76ea5,990080,Hogwarts Legacy,perf_seed,1,0,0,0,"biome-change glitches blow out the screen, sluggish frame rates while loading",2026-12-02T00:00:00Z
+CLAUDE-draft,284134243e43,1091500,Cyberpunk 2077,random,1,0,0,0,"still broken, quests need save reloads or are lost for good",2026-12-02T00:00:00Z
+CLAUDE-draft,1f394a07e216,1716740,Starfield,perf_seed,0,0,0,0,"says he hit only minor bugs, reassurance not complaint",2026-12-02T00:00:00Z
+CLAUDE-draft,951117a258c7,990080,Hogwarts Legacy,perf_seed,1,0,0,0,some stuttering issues,2026-12-02T00:00:00Z
+CLAUDE-draft,485e8698ae5b,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,still a few bugs here and there,2026-12-02T00:00:00Z
+CLAUDE-draft,fbdfbec62861,990080,Hogwarts Legacy,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,07b5eaab61f2,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,476a57dd0516,1774580,STAR WARS Jedi: Survivor™,story_seed,0,0,0,0,"garbled praise, story called good",2026-12-02T00:00:00Z
+CLAUDE-draft,099081577668,1245620,ELDEN RING,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,348266868daa,1086940,Baldur's Gate 3,random,0,0,0,0,learning curve,2026-12-02T00:00:00Z
+CLAUDE-draft,150faf522bac,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"existing characters stripped of their personalities, story bad",2026-12-02T00:00:00Z
+CLAUDE-draft,992f07020152,377160,Fallout 4,perf_seed,1,0,0,0,"loading takes ages, unoptimised on low-end, t-posing and ragdoll bugs",2026-12-02T00:00:00Z
+CLAUDE-draft,8cd2fed44ff3,377160,Fallout 4,random,1,0,0,0,Anniversary Edition load times far too long,2026-12-02T00:00:00Z
+CLAUDE-draft,d790777ddd59,949230,Cities: Skylines II,random,0,0,0,0,"terrible performance at launch, performing better now",2026-12-02T00:00:00Z
+CLAUDE-draft,12038cce1757,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,c3940a01dceb,990080,Hogwarts Legacy,random,1,0,0,0,runs badly and very poorly optimised against lighter demands,2026-12-02T00:00:00Z
+CLAUDE-draft,70edeb2a1f13,2344520,Diablo® IV,perf_seed,0,0,0,0,"70 GB patch size, distribution not performance",2026-12-02T00:00:00Z
+CLAUDE-draft,790e6ec0b3a8,949230,Cities: Skylines II,perf_seed,1,0,0,0,performs horribly and crashes often past 500k population,2026-12-02T00:00:00Z
+CLAUDE-draft,4751d41df7cc,1245620,ELDEN RING,story_seed,0,1,0,0,his only complaint is the obtuse story and quests needing a guide,2026-12-02T00:00:00Z
+CLAUDE-draft,ce09f9515662,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,4674bc18df22,2344520,Diablo® IV,perf_seed,1,0,0,0,disconnects and force-crashes to desktop whenever the Deck sleeps,2026-12-02T00:00:00Z
+CLAUDE-draft,cd395884739b,1716740,Starfield,story_seed,0,0,0,0,"skips the main story on repeat runs, no complaint asserted",2026-12-02T00:00:00Z
+CLAUDE-draft,2ddb27089700,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,a88d1fc9a5b4,2124490,SILENT HILL 2,perf_seed,1,0,0,0,never played a game with such poor optimisation,2026-12-02T00:00:00Z
+CLAUDE-draft,b925c01a4fca,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"the story leans too heavily on having played Inquisition, side quests misplaced",2026-12-02T00:00:00Z
+CLAUDE-draft,64ee5e088021,377160,Fallout 4,perf_seed,0,1,0,0,worse dialogue and moral choices than Fallout 3,2026-12-02T00:00:00Z
+CLAUDE-draft,d65725b8d8e1,1774580,STAR WARS Jedi: Survivor™,story_seed,1,0,0,0,"horrid optimisation, major bugs and stretched geometry in NG+; story entertaining",2026-12-02T00:00:00Z
+CLAUDE-draft,3d9f2760c59d,1716740,Starfield,random,0,0,0,0,"defends it, mission quality varies",2026-12-02T00:00:00Z
+CLAUDE-draft,05244809dec1,1245620,ELDEN RING,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,0659c2a9b3aa,990080,Hogwarts Legacy,random,0,1,0,0,"very bad writing, story uninteresting",2026-12-02T00:00:00Z
+CLAUDE-draft,b8704dfc9b78,1245620,ELDEN RING,story_seed,0,0,0,0,"melee combat feels like a chore, gameplay",2026-12-02T00:00:00Z
+CLAUDE-draft,ae744ca1cdd5,990080,Hogwarts Legacy,random,1,0,0,0,"trash optimisation, 30-40 fps with DLSS, has to delete shaders to launch",2026-12-02T00:00:00Z
+CLAUDE-draft,5f95e3b849df,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,033619776f46,1245620,ELDEN RING,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,0bc1e953b027,2344520,Diablo® IV,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,5aaf7b09ab18,990080,Hogwarts Legacy,random,0,0,0,0,repetitive and bad flight controls,2026-12-02T00:00:00Z
+CLAUDE-draft,d7854401a0a2,1174180,Red Dead Redemption 2,perf_seed,0,0,0,0,"auto-actions and horse controls, design not technical",2026-12-02T00:00:00Z
+CLAUDE-draft,cdc87edb2f86,1091500,Cyberpunk 2077,random,1,0,0,0,so many bugs,2026-12-02T00:00:00Z
+CLAUDE-draft,66027f21bdae,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,confusing puzzles and hard traversal chains,2026-12-02T00:00:00Z
+CLAUDE-draft,bcd92a806f91,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,fa6ee7d10e35,1845910,Dragon Age™: The Veilguard,story_seed,1,0,0,0,"constant load errors, cities not loading, soft-locked quests, appearance resets",2026-12-02T00:00:00Z
+CLAUDE-draft,037eb69c413b,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,de2ac978ba38,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"cloud save sync error cost him hours, crashes often",2026-12-02T00:00:00Z
+CLAUDE-draft,6e604a1bce9b,377160,Fallout 4,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,96bad97d8137,949230,Cities: Skylines II,random,1,0,0,0,"unplayable from bugs, desynced traffic lights wreck traffic flow",2026-12-02T00:00:00Z
+CLAUDE-draft,8cff211f9c0c,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,better to watch than play; calls the story great,2026-12-02T00:00:00Z
+CLAUDE-draft,4dc48137847f,1091500,Cyberpunk 2077,random,1,0,0,0,"does not run, cannot reach the start menu",2026-12-02T00:00:00Z
+CLAUDE-draft,46d67c1af5e8,990080,Hogwarts Legacy,perf_seed,1,1,0,0,"game-breaking bugs, falling through the map, soft-locked puzzle; story dry, characters one-dimensional",2026-12-02T00:00:00Z
+CLAUDE-draft,927f549534e1,1716740,Starfield,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,ec2ad6cf88d9,990080,Hogwarts Legacy,random,1,1,0,0,"bugs everywhere including save-breaking; characters forgettable, choices meaningless",2026-12-02T00:00:00Z
+CLAUDE-draft,159a0e5d3afb,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,43ded9967636,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,ea74c6543e2c,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,376d47de801e,1716740,Starfield,random,0,0,0,0,"so many problems, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,6730260b355a,990080,Hogwarts Legacy,story_seed,0,0,0,0,boring side quests and collectible gating; says the writing is not bad,2026-12-02T00:00:00Z
+CLAUDE-draft,c71b08f609f5,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,7ad0f14007e4,2124490,SILENT HILL 2,story_seed,0,0,0,0,some puzzles too much; story and acting praised,2026-12-02T00:00:00Z
+CLAUDE-draft,3763007bdff6,1716740,Starfield,story_seed,0,1,0,0,worst writing he has seen in any medium,2026-12-02T00:00:00Z
+CLAUDE-draft,df92d43c5340,1174180,Red Dead Redemption 2,random,1,0,0,0,online DRM ruins it on an unstable connection,2026-12-02T00:00:00Z
+CLAUDE-draft,ecc8d743225e,1245620,ELDEN RING,perf_seed,1,0,0,0,still cannot uncap the frame rate,2026-12-02T00:00:00Z
+CLAUDE-draft,b98df0b6cd14,2344520,Diablo® IV,random,1,0,0,0,stopped working after the last update,2026-12-02T00:00:00Z
+CLAUDE-draft,eb7ae90a03f6,2124490,SILENT HILL 2,random,0,1,0,0,"most cutscenes agonising to watch, cheesy and goofy",2026-12-02T00:00:00Z
+CLAUDE-draft,9c6ecd737a41,1174180,Red Dead Redemption 2,random,0,0,0,0,"immersion breaks at the edges of the scripting, design",2026-12-02T00:00:00Z
+CLAUDE-draft,df5576023749,949230,Cities: Skylines II,story_seed,1,0,0,0,"crashes while bulldozing roads cost him 76k population, a mod only reduces it",2026-12-02T00:00:00Z
+CLAUDE-draft,3424efa27ed3,2124490,SILENT HILL 2,random,1,0,0,0,"crashes every single launch, the dx11 workaround looks terrible and lags",2026-12-02T00:00:00Z
+CLAUDE-draft,c58f583980b8,2124490,SILENT HILL 2,random,0,0,0,0,"combat, enemy variety and slog sections; James story called interesting",2026-12-02T00:00:00Z
+CLAUDE-draft,9f47e82ace9f,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,7885d9325de4,1716740,Starfield,perf_seed,1,0,0,0,"no true fullscreen, keybinding scroll bar hitbox bug, unresolvable keybind conflict",2026-12-02T00:00:00Z
+CLAUDE-draft,a4c277985786,2344520,Diablo® IV,random,0,0,0,0,"live service, always-online and forced talent resets, design",2026-12-02T00:00:00Z
+CLAUDE-draft,994fca639734,949230,Cities: Skylines II,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,4e91878400d7,949230,Cities: Skylines II,random,0,0,0,0,"boring, no core gameplay loop",2026-12-02T00:00:00Z
+CLAUDE-draft,bf41bfd31ba5,2124490,SILENT HILL 2,perf_seed,1,0,0,0,"worst optimised game he has played, constant stutter, drops to 2 fps",2026-12-02T00:00:00Z
+CLAUDE-draft,8e7577a82f5b,2344520,Diablo® IV,random,0,0,0,0,free trial class lockout and monetisation,2026-12-02T00:00:00Z
+CLAUDE-draft,cded24d0f95b,1716740,Starfield,random,0,0,0,0,shortcomings left unnamed,2026-12-02T00:00:00Z
+CLAUDE-draft,cc1126ab4563,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,could use more optimisation,2026-12-02T00:00:00Z
+CLAUDE-draft,6855b12cf901,990080,Hogwarts Legacy,perf_seed,1,0,0,0,"average optimisation, memory issue crashes it after 4-5 hours",2026-12-02T00:00:00Z
+CLAUDE-draft,ad6a205db1d6,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,"some flaws unnamed, story called interesting",2026-12-02T00:00:00Z
+CLAUDE-draft,fdbeb4f046ee,1716740,Starfield,random,0,1,0,0,dialogue terrible,2026-12-02T00:00:00Z
+CLAUDE-draft,6112d31b6092,2124490,SILENT HILL 2,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,ad7ddfdba30b,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,constant crashes killed it; writing and atmosphere glorious,2026-12-02T00:00:00Z
+CLAUDE-draft,f9d7c29264a1,377160,Fallout 4,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,0cd2bb68091e,2344520,Diablo® IV,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,08faa682dd05,1091500,Cyberpunk 2077,perf_seed,0,0,0,0,"police spawn mechanic and enemy tankiness, balance not performance",2026-12-02T00:00:00Z
+CLAUDE-draft,8dcf4b9d1214,1086940,Baldur's Gate 3,perf_seed,0,0,0,0,"runs flawless, crashes were him trying to break it",2026-12-02T00:00:00Z
+CLAUDE-draft,f81805d90107,377160,Fallout 4,perf_seed,1,1,0,0,"buggy spaghetti code barely holding together; writing atrocious, worldbuilding lackluster",2026-12-02T00:00:00Z
+CLAUDE-draft,638812a03d74,1091500,Cyberpunk 2077,random,0,1,0,0,"writing a mixed bag, V incapacitated nonsensically, side stories blend together",2026-12-02T00:00:00Z
+CLAUDE-draft,356cdfa06f8c,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"the story ruins the franchise worldbuilding and lore, worst companions",2026-12-02T00:00:00Z
+CLAUDE-draft,e184df73b2f1,1086940,Baldur's Gate 3,story_seed,0,0,0,0,"camera and button load, UI; story called ok",2026-12-02T00:00:00Z
+CLAUDE-draft,c9b7d8c19999,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,"bugs, driving and police system need improvement",2026-12-02T00:00:00Z
+CLAUDE-draft,ed53c357bcdf,1174180,Red Dead Redemption 2,random,0,0,0,0,cheaters and griefers in lobbies,2026-12-02T00:00:00Z
+CLAUDE-draft,babaa754e1c6,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"overexplained dialogue, curated companions, lore revealed without weight",2026-12-02T00:00:00Z
+CLAUDE-draft,15cccac85f1c,949230,Cities: Skylines II,perf_seed,1,0,0,0,"atrocious performance, no stable 60 fps at 10k population, lots of bugs",2026-12-02T00:00:00Z
+CLAUDE-draft,b8f7d74ac96a,990080,Hogwarts Legacy,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,91296f9b75ee,990080,Hogwarts Legacy,random,0,1,0,0,"no morality consequence, wants a good and evil version with real consequences",2026-12-02T00:00:00Z
+CLAUDE-draft,fb32214a0f7e,1091500,Cyberpunk 2077,story_seed,0,0,0,0,"too much talking and slow paced, same precedent as the other movie-not-game reviews",2026-12-02T00:00:00Z
+CLAUDE-draft,bd23aa5e9699,990080,Hogwarts Legacy,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,ceae0e61278c,990080,Hogwarts Legacy,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,cc3bdc52ba7f,949230,Cities: Skylines II,story_seed,1,0,0,0,"70 fps at tiny town, citizen AI drives nonsense routes",2026-12-02T00:00:00Z
+CLAUDE-draft,16bd86536177,377160,Fallout 4,perf_seed,1,1,0,0,"buggy, bad loading times, stability problems; dialogue options thin, quest decisions do not matter",2026-12-02T00:00:00Z
+CLAUDE-draft,78c03bd9cbea,1091500,Cyberpunk 2077,random,0,0,0,0,"braindead civilian AI is simulation quality, not performance",2026-12-02T00:00:00Z
+CLAUDE-draft,cab024fa6df1,1716740,Starfield,random,0,1,0,0,the story gives him no incentive to push through,2026-12-02T00:00:00Z
+CLAUDE-draft,3596183cc517,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,ad097ba26a94,990080,Hogwarts Legacy,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,6edb8bdefa8d,1716740,Starfield,story_seed,0,0,0,0,console-first UI and empty worlds; quests and dialogue praised,2026-12-02T00:00:00Z
+CLAUDE-draft,73cb353e3bfc,1174180,Red Dead Redemption 2,random,1,0,0,0,"launcher fails on his AMD card, the game will not launch at all",2026-12-02T00:00:00Z
+CLAUDE-draft,65a2ab03f9a4,2124490,SILENT HILL 2,story_seed,1,0,0,0,"runs unbelievably poorly, enemies clip through geometry; story compelling",2026-12-02T00:00:00Z
+CLAUDE-draft,7bc8ca1ed018,1245620,ELDEN RING,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,8db8e960f8c2,1174180,Red Dead Redemption 2,random,1,0,0,0,launcher times out so he cannot play offline single player,2026-12-02T00:00:00Z
+CLAUDE-draft,8eeaf4ba34fd,2344520,Diablo® IV,perf_seed,1,0,0,0,server-side lag so bad it is unplayable,2026-12-02T00:00:00Z
+CLAUDE-draft,2dbf998423bd,1845910,Dragon Age™: The Veilguard,perf_seed,1,1,0,0,"audio crackling, dungeon triggers failing to spawn enemies; every character and choice sanitised",2026-12-02T00:00:00Z
+CLAUDE-draft,3da0a6f83f22,1174180,Red Dead Redemption 2,random,0,0,0,0,"two-hour tutorial and refund window, launcher",2026-12-02T00:00:00Z
+CLAUDE-draft,0b4a6226d550,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,e40190d8154d,1716740,Starfield,random,0,0,0,0,"failed at being Mass Effect and Skyrim, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,8054b6ec3f56,1716740,Starfield,perf_seed,1,0,0,0,"can lag or freeze, worse on older hardware; quests called lame but unspecific",2026-12-02T00:00:00Z
+CLAUDE-draft,5d816a000bf5,949230,Cities: Skylines II,random,0,0,0,0,launcher and telemetry,2026-12-02T00:00:00Z
+CLAUDE-draft,9d2fe23028a7,949230,Cities: Skylines II,random,0,0,0,0,"worst in genre, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,260a9aa6af7d,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,cbeb58f05b21,2344520,Diablo® IV,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,087c8f23374b,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,"not optimised at all, unplayable",2026-12-02T00:00:00Z
+CLAUDE-draft,d839f84bb785,1245620,ELDEN RING,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,43104b257b7c,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"older characters mischaracterised, cannot disagree with anyone, too cheerful for an apocalypse",2026-12-02T00:00:00Z
+CLAUDE-draft,d9f90eb5447e,990080,Hogwarts Legacy,perf_seed,1,0,0,0,terrible traversal stutter that shader tools do not fix,2026-12-02T00:00:00Z
+CLAUDE-draft,2132e2afd6bf,1245620,ELDEN RING,perf_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,943004e67d51,1091500,Cyberpunk 2077,random,0,0,0,0,"abysmal at launch, delivers now",2026-12-02T00:00:00Z
+CLAUDE-draft,b57858dfecfc,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,18df302664c7,1245620,ELDEN RING,random,0,0,0,0,"jumping puzzles, aerial movement and no map markers, design",2026-12-02T00:00:00Z
+CLAUDE-draft,ccbe65605aab,1174180,Red Dead Redemption 2,perf_seed,0,0,0,0,"needs FOV and camera smoothing mods, comfort not performance",2026-12-02T00:00:00Z
+CLAUDE-draft,5f1b9794a609,949230,Cities: Skylines II,perf_seed,1,0,0,0,freezes on autosave and lost two hours of progress,2026-12-02T00:00:00Z
+CLAUDE-draft,aa2560357b0b,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,0e4c29c0ab6b,949230,Cities: Skylines II,perf_seed,1,0,0,0,cannot get an hour without crashing,2026-12-02T00:00:00Z
+CLAUDE-draft,0d109a8d9c8c,1091500,Cyberpunk 2077,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,b885209528fa,2124490,SILENT HILL 2,story_seed,1,1,0,0,"runs badly while heavier games do not; absurdly long to the point of boredom, quit from fatigue",2026-12-02T00:00:00Z
+CLAUDE-draft,0e8a947d44b6,2344520,Diablo® IV,random,0,0,0,0,pricing,2026-12-02T00:00:00Z
+CLAUDE-draft,3221198c3e8c,1086940,Baldur's Gate 3,perf_seed,0,0,0,0,act 3 difficulty scaling; says the story is good,2026-12-02T00:00:00Z
+CLAUDE-draft,e6842639f982,990080,Hogwarts Legacy,random,0,1,0,0,"uninteresting story, repetitive quests",2026-12-02T00:00:00Z
+CLAUDE-draft,814e82b30b0e,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,"not as good as the other three, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,9c735ac37441,990080,Hogwarts Legacy,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,8b171061b192,1845910,Dragon Age™: The Veilguard,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,6bdb3d3985b4,1716740,Starfield,random,1,0,0,0,"awful loading screens, more time loading than flying",2026-12-02T00:00:00Z
+CLAUDE-draft,86e937d5dc11,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,bb3caec3112d,1091500,Cyberpunk 2077,random,1,0,0,0,endless glitches on Mac,2026-12-02T00:00:00Z
+CLAUDE-draft,e0dc5c84b3a3,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"cartoonish antagonists, everything too drawn out",2026-12-02T00:00:00Z
+CLAUDE-draft,841796feec24,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,poor optimisation forces 1080p lowest settings,2026-12-02T00:00:00Z
+CLAUDE-draft,b904d987d904,1086940,Baldur's Gate 3,story_seed,1,0,0,0,closes after almost every turn in the final battle so he cannot finish,2026-12-02T00:00:00Z
+CLAUDE-draft,a8c96fc8f447,1245620,ELDEN RING,random,0,0,0,0,lyrics joke about rolling,2026-12-02T00:00:00Z
+CLAUDE-draft,e1473b0fc754,1716740,Starfield,random,0,1,0,0,"boring characters, repetitive quests, copy-paste dungeons",2026-12-02T00:00:00Z
+CLAUDE-draft,de29bd658dbf,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,103ca9ee2e0d,1086940,Baldur's Gate 3,random,0,0,0,0,"turn-based pace, genre not performance",2026-12-02T00:00:00Z
+CLAUDE-draft,3ca015ebe618,1091500,Cyberpunk 2077,random,0,0,0,1,portuguese joke about reviewing a game he does not own,2026-12-02T00:00:00Z
+CLAUDE-draft,26711c1c993c,990080,Hogwarts Legacy,random,0,0,0,0,"meh gameplay and a casting objection, no narrative element",2026-12-02T00:00:00Z
+CLAUDE-draft,051bcecb45a5,990080,Hogwarts Legacy,perf_seed,1,0,0,0,"big bugs blocking progression, December update broke mods",2026-12-02T00:00:00Z
+CLAUDE-draft,ff24123f41b8,1845910,Dragon Age™: The Veilguard,perf_seed,1,1,0,0,"glitches make missions uncompletable; bad dialogue, endings barely change with choices",2026-12-02T00:00:00Z
+CLAUDE-draft,dd1e8e15d5f6,1091500,Cyberpunk 2077,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,3d955d9fbd3e,1174180,Red Dead Redemption 2,random,0,0,0,0,"locked out of his launcher account, support issue",2026-12-02T00:00:00Z
+CLAUDE-draft,b9a4dc274749,377160,Fallout 4,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,4575982a4f84,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,crashes before the Respawn logo after every fix he tried,2026-12-02T00:00:00Z
+CLAUDE-draft,f18a7bb7f16f,990080,Hogwarts Legacy,perf_seed,1,0,0,0,"unplayable on PC, framerate drops and stuttering",2026-12-02T00:00:00Z
+CLAUDE-draft,e946b8135d86,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"worst optimisation he has seen, stop-motion in open areas, many bugs; story has its moments",2026-12-02T00:00:00Z
+CLAUDE-draft,9f4032619285,2344520,Diablo® IV,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,a7c200b4b2b8,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,crashes at any graphics setting,2026-12-02T00:00:00Z
+CLAUDE-draft,a21408211f63,377160,Fallout 4,story_seed,0,1,0,0,role play system suffers because of the dialogue options,2026-12-02T00:00:00Z
+CLAUDE-draft,d449079fdeb3,1716740,Starfield,story_seed,1,0,0,0,constant reloads from broken quests and getting stuck in railings,2026-12-02T00:00:00Z
+CLAUDE-draft,463928b5618e,1774580,STAR WARS Jedi: Survivor™,story_seed,0,0,0,0,collectible padding and camera-fighting platforming; story called stronger than Fallen Order,2026-12-02T00:00:00Z
+CLAUDE-draft,7ecae8f0747f,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,insane pop-in when turning quickly in detailed areas,2026-12-02T00:00:00Z
+CLAUDE-draft,2bbd68bb3424,377160,Fallout 4,random,0,0,0,0,"cannot create a Creation Club account, service issue",2026-12-02T00:00:00Z
+CLAUDE-draft,effa480bda0a,949230,Cities: Skylines II,perf_seed,1,0,0,0,"poor optimisation, spikes even for him, needs mods to run fine",2026-12-02T00:00:00Z
+CLAUDE-draft,791604ec00c7,1174180,Red Dead Redemption 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,e9c01d8f0544,2344520,Diablo® IV,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,8811937bbff9,1091500,Cyberpunk 2077,story_seed,1,0,0,0,"some technical problems may still occur, hedged",2026-12-02T00:00:00Z
+CLAUDE-draft,44bbba764ff6,949230,Cities: Skylines II,perf_seed,1,0,0,0,"sarcastic, his PC crashes whenever he destroys a road",2026-12-02T00:00:00Z
+CLAUDE-draft,58c4bafda96a,2344520,Diablo® IV,story_seed,1,0,0,0,sound disappears after a while and needs resetting in settings,2026-12-02T00:00:00Z
+CLAUDE-draft,7675a76ce425,949230,Cities: Skylines II,random,1,0,0,0,"never able to play it, ran badly with forced frame generation",2026-12-02T00:00:00Z
+CLAUDE-draft,a4daa98b7646,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,eba5a50c9f66,2124490,SILENT HILL 2,random,1,0,0,0,"struggles on 16GB, a little taxing on systems",2026-12-02T00:00:00Z
+CLAUDE-draft,a7cbbf02c9c0,2124490,SILENT HILL 2,perf_seed,1,0,0,0,runs terribly and unplayable on Linux Mint,2026-12-02T00:00:00Z
+CLAUDE-draft,6ccbad790bd7,1845910,Dragon Age™: The Veilguard,perf_seed,1,1,0,0,"sub-par optimisation; writing not as good as the previous games, story less strong",2026-12-02T00:00:00Z
+CLAUDE-draft,acfbe331b26b,1774580,STAR WARS Jedi: Survivor™,story_seed,0,0,0,0,inconsistent difficulty and puzzle design,2026-12-02T00:00:00Z
+CLAUDE-draft,9ae3ae5c176d,1174180,Red Dead Redemption 2,random,0,0,0,0,"slow, heavy, bad shooting and movement, locked-down missions",2026-12-02T00:00:00Z
+CLAUDE-draft,a7a9ae05153a,949230,Cities: Skylines II,random,0,0,0,0,DLC support moved back to CS1,2026-12-02T00:00:00Z
+CLAUDE-draft,2329a0c628bd,1091500,Cyberpunk 2077,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,dbb4367f8faf,949230,Cities: Skylines II,random,1,0,0,0,"broken beyond playable, runs poorly, dumb AI",2026-12-02T00:00:00Z
+CLAUDE-draft,1e14ee0b4b8c,1716740,Starfield,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,6cd862510e78,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"floating after kill animations, fell through the sand and had to restart",2026-12-02T00:00:00Z
+CLAUDE-draft,cb776ce90dff,1245620,ELDEN RING,perf_seed,1,0,0,0,some areas really laggy on a good PC; hard questlines are form not narrative,2026-12-02T00:00:00Z
+CLAUDE-draft,ba9843ae3ea1,990080,Hogwarts Legacy,random,0,0,0,0,some trials repetitive,2026-12-02T00:00:00Z
+CLAUDE-draft,4d9c23363e92,1091500,Cyberpunk 2077,random,0,0,0,0,"bugs and launch failures were at release, calls it a different game now",2026-12-02T00:00:00Z
+CLAUDE-draft,17c6d34d93f6,1091500,Cyberpunk 2077,random,1,0,0,0,"constant crashes, done troubleshooting",2026-12-02T00:00:00Z
+CLAUDE-draft,3bd5aa732799,2344520,Diablo® IV,random,1,1,0,0,"disappointed with performance and with the story, gameplay fun",2026-12-02T00:00:00Z
+CLAUDE-draft,75abed3227e9,1716740,Starfield,story_seed,1,0,0,0,tedious loading screens and repetitive planets; Entangled faulted as tedium not writing,2026-12-02T00:00:00Z
+CLAUDE-draft,1a74d380faf6,377160,Fallout 4,story_seed,0,1,0,0,"story not that good, wishes it had been better",2026-12-02T00:00:00Z
+CLAUDE-draft,680a140c07c4,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,"buggy mess, cars underground, roads not rendering, mission checks not registering",2026-12-02T00:00:00Z
+CLAUDE-draft,549d762eaeab,2344520,Diablo® IV,random,1,0,0,0,bugged seasonal content and horrible rubberbanding in the open world,2026-12-02T00:00:00Z
+CLAUDE-draft,2be5ff5ffcd5,1091500,Cyberpunk 2077,story_seed,1,0,0,0,"city will not load, minute-long texture hitches, black screens, crawls to a stop",2026-12-02T00:00:00Z
+CLAUDE-draft,16053f6cc3fd,1245620,ELDEN RING,random,0,0,0,0,"hitboxes and one enemy, combat design",2026-12-02T00:00:00Z
+CLAUDE-draft,9ff77e16c10f,1845910,Dragon Age™: The Veilguard,perf_seed,0,0,0,0,demanding but calls it well optimised for a mid-range GPU,2026-12-02T00:00:00Z
+CLAUDE-draft,c26a264a7e2c,1091500,Cyberpunk 2077,random,1,0,0,0,"calls it a buggy glitchy mess, excused, no claim that it is fixed",2026-12-02T00:00:00Z
+CLAUDE-draft,b4fdf3a4d7c5,2124490,SILENT HILL 2,random,0,1,0,0,lacks a real story,2026-12-02T00:00:00Z
+CLAUDE-draft,ae2e266f52de,1091500,Cyberpunk 2077,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,67dc77e5fcab,1091500,Cyberpunk 2077,perf_seed,0,0,0,0,joke calling the police response a bug,2026-12-02T00:00:00Z
+CLAUDE-draft,048ca7be097d,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,dialogue a little shoehorned but says he has no complaints at all,2026-12-02T00:00:00Z
+CLAUDE-draft,fca30d0998c0,990080,Hogwarts Legacy,random,0,0,0,0,"pointless puzzles and loot clutter, open-world design",2026-12-02T00:00:00Z
+CLAUDE-draft,ceb5f5dc7f26,2124490,SILENT HILL 2,random,1,1,0,0,"regular frame drops; little story, no narrative tension, flat protagonist",2026-12-02T00:00:00Z
+CLAUDE-draft,25434da085c4,949230,Cities: Skylines II,perf_seed,0,0,0,0,not one crash even with mods,2026-12-02T00:00:00Z
+CLAUDE-draft,d897e5dee863,2124490,SILENT HILL 2,random,0,0,0,0,"finished it twice and decided he dislikes it, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,9ee2f5b4056d,377160,Fallout 4,story_seed,1,0,0,0,crashes entering the Institute so no ending can be reached,2026-12-02T00:00:00Z
+CLAUDE-draft,68b242fb3f68,1091500,Cyberpunk 2077,story_seed,1,0,0,0,100 percent crash-to-desktop rate; storyline called solid,2026-12-02T00:00:00Z
+CLAUDE-draft,b3d6878fb1c6,1716740,Starfield,random,0,0,0,0,"the same hang ups, unnamed",2026-12-02T00:00:00Z
+CLAUDE-draft,2954340e42ca,1086940,Baldur's Gate 3,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,cdb9f4035ab2,2124490,SILENT HILL 2,random,1,0,0,0,"worst optimisation he has seen, completely unplayable",2026-12-02T00:00:00Z
+CLAUDE-draft,70edcdca0012,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,f2d62d64882a,377160,Fallout 4,random,0,0,0,0,"updates breaking mods, same precedent",2026-12-02T00:00:00Z
+CLAUDE-draft,52f878fc1e4e,1174180,Red Dead Redemption 2,random,0,0,0,0,"advises against HDR, otherwise 10/10",2026-12-02T00:00:00Z
+CLAUDE-draft,480226c86795,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"dialogue options gone, story linear with no real choices",2026-12-02T00:00:00Z
+CLAUDE-draft,eb671a7466a6,1845910,Dragon Age™: The Veilguard,perf_seed,1,0,0,0,"unplayable, freezes repeatedly even on medium",2026-12-02T00:00:00Z
+CLAUDE-draft,b2f612461ca7,2344520,Diablo® IV,story_seed,1,0,0,0,"black screen then crash loading his character, login queues",2026-12-02T00:00:00Z
+CLAUDE-draft,80cee803435e,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"writing disappointing, characters plain and shallow; calls it technically the best in the series",2026-12-02T00:00:00Z
+CLAUDE-draft,6c4ae39c428a,2124490,SILENT HILL 2,random,1,0,0,0,"crashes on startup, a known issue two years on",2026-12-02T00:00:00Z
+CLAUDE-draft,ccd030843bf4,1091500,Cyberpunk 2077,story_seed,1,0,0,0,"glitches blocked two gigs, NPCs floating",2026-12-02T00:00:00Z
+CLAUDE-draft,5b91dbd81339,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,dc2bf673471f,2124490,SILENT HILL 2,perf_seed,1,0,0,0,freezes every few seconds even at good fps,2026-12-02T00:00:00Z
+CLAUDE-draft,a14ef1328f4f,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,52133739d2ef,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"writing overly safe, cheesy one-liners, choices without weight",2026-12-02T00:00:00Z
+CLAUDE-draft,b7d2b0b96330,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,story writing could be better,2026-12-02T00:00:00Z
+CLAUDE-draft,09b31da2be68,377160,Fallout 4,random,1,0,0,0,"near-infinite loading screens, graphics degrade, split-screen rendering glitch",2026-12-02T00:00:00Z
+CLAUDE-draft,5f8a322e5438,1845910,Dragon Age™: The Veilguard,story_seed,1,1,0,0,his PC could not run it so he finished on console; ignoring previous choices hurts the narrative,2026-12-02T00:00:00Z
+CLAUDE-draft,c12ceff5102a,990080,Hogwarts Legacy,story_seed,0,1,0,0,"setting does not feel like its period, bland quests and jarring voice acting",2026-12-02T00:00:00Z
+CLAUDE-draft,71e6277bab63,2124490,SILENT HILL 2,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,95cfd404cf55,1091500,Cyberpunk 2077,random,0,0,0,0,"updates diluted the skill tree and clothing, balance",2026-12-02T00:00:00Z
+CLAUDE-draft,50ae0f188d67,1716740,Starfield,random,0,0,0,0,,2026-12-02T00:00:00Z
+CLAUDE-draft,a81b5045e112,2124490,SILENT HILL 2,random,0,0,0,0,prefers Silent Hill 1,2026-12-02T00:00:00Z
+CLAUDE-draft,7f5db5b3f25f,990080,Hogwarts Legacy,random,0,0,0,0,"classes not engaging, school simulation not narrative",2026-12-02T00:00:00Z
+CLAUDE-draft,0c977187c9b4,949230,Cities: Skylines II,perf_seed,0,0,0,0,"defends it, runs well even through Crossover on a Mac",2026-12-02T00:00:00Z
+CLAUDE-draft,23da76f456c4,990080,Hogwarts Legacy,random,0,0,0,0,Denuvo online check on a single player game,2026-12-02T00:00:00Z
+CLAUDE-draft,633491ebc5a0,1716740,Starfield,story_seed,1,1,0,0,"forced himself through boring main story + doesnt run well, buggy, softlock",2026-12-02T00:00:00Z
+CLAUDE-draft,832d2ead4a89,1245620,ELDEN RING,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,256facd63ab2,1245620,ELDEN RING,random,0,0,0,0,joke review,2026-12-02T00:00:00Z
+CLAUDE-draft,1a0c9d55e64c,377160,Fallout 4,perf_seed,1,0,0,0,some obvious bugs; weaker RPG elements is gameplay not narrative,2026-12-02T00:00:00Z
+CLAUDE-draft,8fb5e636c75f,1086940,Baldur's Gate 3,perf_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,bd0f5621c10e,2124490,SILENT HILL 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,25616f281572,1174180,Red Dead Redemption 2,random,0,0,0,0,spanish praise,2026-12-02T00:00:00Z
+CLAUDE-draft,63dc733c6568,1091500,Cyberpunk 2077,perf_seed,1,1,0,0,"main story way too short, wasted plotlines; still suffers from some bugs",2026-12-02T00:00:00Z
+CLAUDE-draft,76591998b332,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,"stutters, drops to 30fps; story enjoyable",2026-12-02T00:00:00Z
+CLAUDE-draft,c917ca5fc738,1245620,ELDEN RING,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,14421b2b16d7,990080,Hogwarts Legacy,random,0,0,0,0,"no school feel is missing content/design, not narrative quality",2026-12-02T00:00:00Z
+CLAUDE-draft,21e2774b9618,1845910,Dragon Age™: The Veilguard,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,256daa7565d7,1845910,Dragon Age™: The Veilguard,story_seed,1,1,0,0,"20min shader verify + awful graphics on deck; story super weak, cringe characters",2026-12-02T00:00:00Z
+CLAUDE-draft,8a9121f49a0a,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,"textures broken, unplayable",2026-12-02T00:00:00Z
+CLAUDE-draft,e4b57a9f078c,1845910,Dragon Age™: The Veilguard,perf_seed,0,0,0,0,"defends the game, rebuts the common critiques",2026-12-02T00:00:00Z
+CLAUDE-draft,390a8da7c3e1,1716740,Starfield,random,0,0,0,0,"empty repetitive planets = world design, no narrative fault named",2026-12-02T00:00:00Z
+CLAUDE-draft,8ba5da1acb68,1845910,Dragon Age™: The Veilguard,random,1,1,0,0,"strobing glitch made it unplayable, angry judgement despite later workaround; tell-not-show dialogue, phoned-in plot",2026-12-02T00:00:00Z
+CLAUDE-draft,174a395ff32f,1716740,Starfield,story_seed,0,1,0,0,cons: main story bland and boring,2026-12-02T00:00:00Z
+CLAUDE-draft,f698804e6afe,1716740,Starfield,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,fe51553aed8e,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,"disabling win key makes the pc lag horrendously, input delayed seconds",2026-12-02T00:00:00Z
+CLAUDE-draft,de2617592d29,990080,Hogwarts Legacy,perf_seed,1,0,0,0,"a bit buggy on pc, port is mid",2026-12-02T00:00:00Z
+CLAUDE-draft,9a39557def72,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,"poorly optimized on AMD, constant crashes; writing praised",2026-12-02T00:00:00Z
+CLAUDE-draft,343b0dc03c99,949230,Cities: Skylines II,perf_seed,1,0,0,0,crashes the whole pc in 5-10 min,2026-12-02T00:00:00Z
+CLAUDE-draft,2587e4d731ca,2344520,Diablo® IV,perf_seed,1,0,0,0,constant freezes moving and using tps,2026-12-02T00:00:00Z
+CLAUDE-draft,e19129db5b15,377160,Fallout 4,story_seed,0,1,0,0,the story is lacking (hedged by DLC improving it),2026-12-02T00:00:00Z
+CLAUDE-draft,c7bc08774dbe,2124490,SILENT HILL 2,perf_seed,0,0,0,0,no issues crashes or bugs encountered,2026-12-02T00:00:00Z
+CLAUDE-draft,ac26c4bedd3a,1174180,Red Dead Redemption 2,random,0,0,0,0,"launcher complaint only, praises visuals and narrative",2026-12-02T00:00:00Z
+CLAUDE-draft,e5c8b6449c8b,2124490,SILENT HILL 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,2cb3f5e7927b,377160,Fallout 4,story_seed,0,1,0,0,"main quest so meh he modded it out, story on rails",2026-12-02T00:00:00Z
+CLAUDE-draft,70d0d878ec80,2124490,SILENT HILL 2,perf_seed,1,1,0,0,"micro-stutters from UE optimization; characters changed badly, unfaithful",2026-12-02T00:00:00Z
+CLAUDE-draft,0ed55d96fe23,2344520,Diablo® IV,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,d8bba8de208b,990080,Hogwarts Legacy,story_seed,0,1,0,0,"no agency, choices meaningless, story incredibly boring, writers 0/10",2026-12-02T00:00:00Z
+CLAUDE-draft,d0fd10a797ee,1091500,Cyberpunk 2077,random,0,0,0,0,"not for me, no element named",2026-12-02T00:00:00Z
+CLAUDE-draft,6afd6ffa1225,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,left a lot more loose ends from previous games than i would have liked,2026-12-02T00:00:00Z
+CLAUDE-draft,2d753e7ae93a,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,4323894015bf,1845910,Dragon Age™: The Veilguard,perf_seed,0,1,0,0,"companion writing so bad, talentless hacks; says optimization is really good",2026-12-02T00:00:00Z
+CLAUDE-draft,88661cf8263c,2344520,Diablo® IV,random,0,0,0,0,generic trash rant,2026-12-02T00:00:00Z
+CLAUDE-draft,b928ee6b2b02,1091500,Cyberpunk 2077,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,294d0f106cf9,1716740,Starfield,story_seed,0,0,0,0,"monetization rant, lost the plot is idiom",2026-12-02T00:00:00Z
+CLAUDE-draft,e2edc3a7ad0d,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"ending rushed, stakes never matter, companions underwhelming",2026-12-02T00:00:00Z
+CLAUDE-draft,12a7ff4a0663,2124490,SILENT HILL 2,perf_seed,0,0,0,0,"checkbox template, bugs never heard of, story praised",2026-12-02T00:00:00Z
+CLAUDE-draft,82394561103a,1174180,Red Dead Redemption 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,6df890c507ef,2344520,Diablo® IV,random,0,0,0,0,"class balance and grind, gameplay",2026-12-02T00:00:00Z
+CLAUDE-draft,be86f54f7ec6,949230,Cities: Skylines II,random,0,0,0,0,"nothing beats the original, generic",2026-12-02T00:00:00Z
+CLAUDE-draft,e83ccb28ac4a,949230,Cities: Skylines II,perf_seed,1,0,0,0,crashes repeatedly past 1M population,2026-12-02T00:00:00Z
+CLAUDE-draft,811894125c6a,2124490,SILENT HILL 2,random,0,1,0,0,"shit story, shit characters",2026-12-02T00:00:00Z
+CLAUDE-draft,3670a0701830,1845910,Dragon Age™: The Veilguard,random,1,0,0,0,"poorly optimized, sound kept breaking up; no-agency tunnel is design not writing",2026-12-02T00:00:00Z
+CLAUDE-draft,4ea0965c8c02,1091500,Cyberpunk 2077,random,0,0,0,0,"BORDERLINE still has issues here and there, no technical claim named",2026-12-02T00:00:00Z
+CLAUDE-draft,f38bcbc0438a,990080,Hogwarts Legacy,random,0,0,0,0,"little substance, played this before; no narrative element named",2026-12-02T00:00:00Z
+CLAUDE-draft,594c9933ee79,990080,Hogwarts Legacy,random,0,0,0,0,price and politics,2026-12-02T00:00:00Z
+CLAUDE-draft,1c117f764166,990080,Hogwarts Legacy,perf_seed,0,0,0,0,"controls hard at first, design",2026-12-02T00:00:00Z
+CLAUDE-draft,58d19b62a138,2344520,Diablo® IV,perf_seed,0,0,0,0,"patch solved his error issues, playable now",2026-12-02T00:00:00Z
+CLAUDE-draft,ef634e682441,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,0a31b2485421,949230,Cities: Skylines II,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,159ac17e5625,1245620,ELDEN RING,random,0,0,0,0,"franchise commodified, sold out; not a narrative fault",2026-12-02T00:00:00Z
+CLAUDE-draft,8cf100983e50,1245620,ELDEN RING,random,0,0,0,0,prefers elden ring for story,2026-12-02T00:00:00Z
+CLAUDE-draft,1e7d2410a0d6,2124490,SILENT HILL 2,random,0,0,0,0,overhyped but must buy,2026-12-02T00:00:00Z
+CLAUDE-draft,5f69c9e8f064,2344520,Diablo® IV,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,b1cf437344a7,2124490,SILENT HILL 2,random,1,0,0,0,"refuses to launch, optimization sucks",2026-12-02T00:00:00Z
+CLAUDE-draft,93c4acee28e1,949230,Cities: Skylines II,random,1,0,0,0,"electricity mechanic broken, calls it a bug in basic mechanics",2026-12-02T00:00:00Z
+CLAUDE-draft,87a7d001cf6c,1174180,Red Dead Redemption 2,random,0,0,0,0,"BORDERLINE rockstar account reset and support failure, not the game running badly",2026-12-02T00:00:00Z
+CLAUDE-draft,70b313acd887,1086940,Baldur's Gate 3,story_seed,0,0,0,0,"dislikes turn-based combat, says story is good",2026-12-02T00:00:00Z
+CLAUDE-draft,a0863d28ba4a,949230,Cities: Skylines II,perf_seed,1,0,0,0,"bad performance and optimization, frequent crashes",2026-12-02T00:00:00Z
+CLAUDE-draft,0f4ed5b2ce76,1716740,Starfield,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,e1f50f009376,990080,Hogwarts Legacy,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,ee051d9cb939,2124490,SILENT HILL 2,perf_seed,1,0,0,0,optimization is bad; late puzzles hurting pacing is gameplay,2026-12-02T00:00:00Z
+CLAUDE-draft,54f0ccaa497d,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,stuttering and VRAM leak crashes on PC,2026-12-02T00:00:00Z
+CLAUDE-draft,658f980c501d,990080,Hogwarts Legacy,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,b4026ab0a46f,1091500,Cyberpunk 2077,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,626c12c875a0,949230,Cities: Skylines II,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,91207524720c,949230,Cities: Skylines II,perf_seed,1,0,0,0,terrible performance even with dedicated GPU,2026-12-02T00:00:00Z
+CLAUDE-draft,90067ee09df7,2124490,SILENT HILL 2,perf_seed,1,0,0,0,performance is really bad,2026-12-02T00:00:00Z
+CLAUDE-draft,54fdcf95cd06,1245620,ELDEN RING,perf_seed,0,0,0,0,"crash out is slang for meltdown, not a crash",2026-12-02T00:00:00Z
+CLAUDE-draft,0c02321faf2e,1845910,Dragon Age™: The Veilguard,perf_seed,1,0,0,0,it keeps crashing,2026-12-02T00:00:00Z
+CLAUDE-draft,a946d658ebad,949230,Cities: Skylines II,story_seed,1,0,0,0,"autosave stutters a lot more, chirper completely broken",2026-12-02T00:00:00Z
+CLAUDE-draft,e7ed36ead9de,2344520,Diablo® IV,random,0,0,0,0,"BORDERLINE unreadable spell VFX called not playable, an options gap not a technical fault",2026-12-02T00:00:00Z
+CLAUDE-draft,7e45b9588da3,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"story mostly horrible, companions an afterthought, inquisitor a cameo",2026-12-02T00:00:00Z
+CLAUDE-draft,560fb2ec14c6,1174180,Red Dead Redemption 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,6e27a242d488,1716740,Starfield,random,0,0,0,0,"accents broke immersion, casting not writing",2026-12-02T00:00:00Z
+CLAUDE-draft,7b07608d0971,2344520,Diablo® IV,perf_seed,0,1,0,0,"so little main story, campaign sucks, wasted opportunity; no perf claim",2026-12-02T00:00:00Z
+CLAUDE-draft,51ebfcc009d8,949230,Cities: Skylines II,story_seed,1,0,0,0,"stutters then a freeze that leaves the map visually frozen, unplayable",2026-12-02T00:00:00Z
+CLAUDE-draft,7dd9b25b3431,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"stupid plot, stupid characters",2026-12-02T00:00:00Z
+CLAUDE-draft,26247e0520b9,949230,Cities: Skylines II,random,1,0,0,0,shouldnt run 30fps even on a high end pc,2026-12-02T00:00:00Z
+CLAUDE-draft,12b8fffe10c3,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,sarcastic mockery of the quirky wholesome dialogue and characters; camera is design,2026-12-02T00:00:00Z
+CLAUDE-draft,347f488fd236,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,7e45d1c05b02,949230,Cities: Skylines II,story_seed,1,0,0,0,"had to upgrade GPU to play it, says it was never optimized for mid-tier PCs",2026-12-02T00:00:00Z
+CLAUDE-draft,7e9ce4aa9e0f,1716740,Starfield,story_seed,0,0,0,0,"just have patience with its quirks, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,d0989ebb4ef4,1716740,Starfield,perf_seed,1,0,0,0,naturally it has its bugs (accepting but asserted); main story pretty cool,2026-12-02T00:00:00Z
+CLAUDE-draft,ec7b407099a8,990080,Hogwarts Legacy,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,4be93ca05e2a,990080,Hogwarts Legacy,random,0,0,0,1,"only rowling hate, says nothing about the game",2026-12-02T00:00:00Z
+CLAUDE-draft,b29f03006322,1086940,Baldur's Gate 3,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,23a2362b31a3,2344520,Diablo® IV,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,79e16313e369,2344520,Diablo® IV,random,1,0,0,0,"the game hangs in the diablo room three times, blames optimization",2026-12-02T00:00:00Z
+CLAUDE-draft,94cb82c028f1,1716740,Starfield,random,1,0,0,0,loading screens for every action,2026-12-02T00:00:00Z
+CLAUDE-draft,447f2889774f,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,5ee75b968bca,377160,Fallout 4,random,1,0,0,0,anniversary edition made loading screens unbearably slow,2026-12-02T00:00:00Z
+CLAUDE-draft,5a437cfeb969,1174180,Red Dead Redemption 2,perf_seed,0,0,0,0,"BORDERLINE conditional tip for others with freezing, does not claim it himself",2026-12-02T00:00:00Z
+CLAUDE-draft,f2d4c83ccb13,377160,Fallout 4,story_seed,0,1,0,0,"storys mid (hedged, still a shortcoming asserted)",2026-12-02T00:00:00Z
+CLAUDE-draft,ca0aa21df085,377160,Fallout 4,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,f0430bbc9b13,2124490,SILENT HILL 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,c7b8c3b25fbc,990080,Hogwarts Legacy,random,1,0,0,0,"all his playtime spent trying to get it stutterfree, worst port",2026-12-02T00:00:00Z
+CLAUDE-draft,8cddc08beaa3,377160,Fallout 4,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,622c42631d20,1091500,Cyberpunk 2077,random,1,0,0,0,"portuguese: badly optimized, full of bugs, fps drops, quest unfinishable",2026-12-02T00:00:00Z
+CLAUDE-draft,7ea0ee77ac1f,990080,Hogwarts Legacy,random,0,1,0,0,"conversations feel forced and unhuman, disappointing ending with no interaction",2026-12-02T00:00:00Z
+CLAUDE-draft,d24ca362bc04,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,5af454e6e274,2344520,Diablo® IV,random,0,0,0,0,"interruptions and microtransactions block his focus, not narrative quality",2026-12-02T00:00:00Z
+CLAUDE-draft,8c7fd5bf5435,2344520,Diablo® IV,story_seed,0,1,0,0,"main story boring, no mystery, walking sim visual novel, hates it more as it goes",2026-12-02T00:00:00Z
+CLAUDE-draft,2301501925d1,1086940,Baldur's Gate 3,random,0,0,0,0,"BORDERLINE moves slow reads as turn-based pacing, plus refund gripe",2026-12-02T00:00:00Z
+CLAUDE-draft,cf7cbed68af2,2344520,Diablo® IV,perf_seed,1,0,0,0,crashes after 1 min on steam os handheld,2026-12-02T00:00:00Z
+CLAUDE-draft,31c5942e46ec,1086940,Baldur's Gate 3,random,0,0,0,0,french joke about GOTY vs fifa,2026-12-02T00:00:00Z
+CLAUDE-draft,bb9ded2deec6,949230,Cities: Skylines II,perf_seed,0,0,0,0,"BORDERLINE nonstop perf issues last year, says the game runs now, remaining gripes are logic",2026-12-02T00:00:00Z
+CLAUDE-draft,5218c9d0dd5c,1091500,Cyberpunk 2077,random,1,0,0,0,softlocked a 30 hour save,2026-12-02T00:00:00Z
+CLAUDE-draft,a65c26a9b35a,1716740,Starfield,story_seed,0,0,0,0,"no tutorial, unclear interface, UX design",2026-12-02T00:00:00Z
+CLAUDE-draft,0b6710ff6d64,1716740,Starfield,random,0,1,0,0,"story could have been better, nothing in it drew him in",2026-12-02T00:00:00Z
+CLAUDE-draft,fbe663116c55,1091500,Cyberpunk 2077,random,0,0,0,0,"prefers third person, taste",2026-12-02T00:00:00Z
+CLAUDE-draft,389219623223,1091500,Cyberpunk 2077,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,3984a089dec9,1091500,Cyberpunk 2077,story_seed,1,0,0,0,"still game breaking bugs, side quest only finishable via mods or save editing",2026-12-02T00:00:00Z
+CLAUDE-draft,b871a8f12b59,1774580,STAR WARS Jedi: Survivor™,random,0,1,0,0,"the story as a whole is just not good, doesnt make him care",2026-12-02T00:00:00Z
+CLAUDE-draft,481083527106,1716740,Starfield,perf_seed,1,1,0,0,"incommensurable loading times; bland dialogue, sanitized uninteresting companions",2026-12-02T00:00:00Z
+CLAUDE-draft,c4621df37294,2344520,Diablo® IV,random,0,1,0,0,abandoned and the story aint even done,2026-12-02T00:00:00Z
+CLAUDE-draft,b77aa54971e5,990080,Hogwarts Legacy,random,0,0,0,0,"generic ubisoft open world with a HP skin, no narrative element named",2026-12-02T00:00:00Z
+CLAUDE-draft,6f61a52b2dfc,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"memory leak crashes on entering areas, lost his save; likes the story",2026-12-02T00:00:00Z
+CLAUDE-draft,85615f2ac4e4,377160,Fallout 4,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,9d6746e3d300,1086940,Baldur's Gate 3,random,0,1,0,0,a ridiculous amount of complaints character and story wise,2026-12-02T00:00:00Z
+CLAUDE-draft,3e171309858e,377160,Fallout 4,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,508c1bee198b,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,"wildly unstable, crashes and disconnects common",2026-12-02T00:00:00Z
+CLAUDE-draft,adcc9f12e3fe,949230,Cities: Skylines II,perf_seed,1,0,0,0,crashes a lot,2026-12-02T00:00:00Z
+CLAUDE-draft,20e0064d11fb,377160,Fallout 4,random,0,0,0,0,"worthless without mods, generic",2026-12-02T00:00:00Z
+CLAUDE-draft,07ea95f3928c,1245620,ELDEN RING,random,0,0,0,0,"verbatim in-game quote, no evaluation",2026-12-02T00:00:00Z
+CLAUDE-draft,f4d818540ade,990080,Hogwarts Legacy,story_seed,0,0,0,0,mod platform and data politics,2026-12-02T00:00:00Z
+CLAUDE-draft,ad861080d436,1845910,Dragon Age™: The Veilguard,perf_seed,1,1,0,0,"locks up and crashes with a directX error; cringe dialogue, doesnt feel like the same world",2026-12-02T00:00:00Z
+CLAUDE-draft,7e6caf3fcec3,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"narrative game without good writing, saccharine dialogue; says the engine runs super well",2026-12-02T00:00:00Z
+CLAUDE-draft,331978e2dfcb,377160,Fallout 4,random,0,0,0,0,joke about a missing romance option,2026-12-02T00:00:00Z
+CLAUDE-draft,0b69d332a3ea,377160,Fallout 4,random,1,0,0,0,refuses to display at all despite reinstalls,2026-12-02T00:00:00Z
+CLAUDE-draft,3aa0e790d548,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,ade74c19b6b7,1716740,Starfield,random,0,0,0,0,"praise, only gripe is the learning curve",2026-12-02T00:00:00Z
+CLAUDE-draft,bc7b50da4c33,1091500,Cyberpunk 2077,random,0,1,0,0,main story pretty short and lame; dumb NPC AI is not perf,2026-12-02T00:00:00Z
+CLAUDE-draft,33f9dffa216d,990080,Hogwarts Legacy,random,0,0,0,0,"has its issues but vague, mostly enthusiasm",2026-12-02T00:00:00Z
+CLAUDE-draft,f487ee37bc79,949230,Cities: Skylines II,story_seed,1,0,0,0,"2024 save loads with checkered block cars, forced to start over",2026-12-02T00:00:00Z
+CLAUDE-draft,0c20321e929f,2344520,Diablo® IV,story_seed,0,0,0,0,battle.net double purchase and dislikes seasons,2026-12-02T00:00:00Z
+CLAUDE-draft,98d017e0805e,1086940,Baldur's Gate 3,perf_seed,1,0,0,0,tiny logic bugs unfixed since launch,2026-12-02T00:00:00Z
+CLAUDE-draft,f1b57017a7b8,377160,Fallout 4,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,d7ce674abc5a,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,749d65a4d44f,1716740,Starfield,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,1422501eadbd,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,"most horribly optimized, slideshow",2026-12-02T00:00:00Z
+CLAUDE-draft,3f6b6c74187b,990080,Hogwarts Legacy,random,0,0,0,0,"wanted a school sim, expectation mismatch not narrative fault",2026-12-02T00:00:00Z
+CLAUDE-draft,2895e739cd9c,377160,Fallout 4,story_seed,1,1,0,0,"bad optimization, needs mods to run well; terrible story",2026-12-02T00:00:00Z
+CLAUDE-draft,449776b2b56d,1845910,Dragon Age™: The Veilguard,perf_seed,0,0,0,0,"no crashes and one minor bug on linux, story praised",2026-12-02T00:00:00Z
+CLAUDE-draft,c4bce33ef7ce,949230,Cities: Skylines II,random,1,0,0,0,"poorly optimized, runs like trash",2026-12-02T00:00:00Z
+CLAUDE-draft,be1628824592,2344520,Diablo® IV,random,0,0,0,0,DLC-locked abilities and cosmetics paywall; praises art and writing,2026-12-02T00:00:00Z
+CLAUDE-draft,c830880df430,1245620,ELDEN RING,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,635b54f197a9,1716740,Starfield,random,0,0,0,0,"modlist makes it a dream game, no explicit complaint",2026-12-02T00:00:00Z
+CLAUDE-draft,45a53a41a996,2124490,SILENT HILL 2,story_seed,0,0,0,0,"clunky combat and slow pace are gameplay, story called impactful",2026-12-02T00:00:00Z
+CLAUDE-draft,75f5f10309f0,2124490,SILENT HILL 2,perf_seed,1,0,0,0,weird occasional stuttering and freezing; story quite good,2026-12-02T00:00:00Z
+CLAUDE-draft,61dd683fc177,1774580,STAR WARS Jedi: Survivor™,perf_seed,0,0,0,0,not as buggy on my end as some people say,2026-12-02T00:00:00Z
+CLAUDE-draft,18a663fa0756,2344520,Diablo® IV,random,0,0,0,0,"monotonous once the skill set stops changing, gameplay",2026-12-02T00:00:00Z
+CLAUDE-draft,2c8ffb8fd4e3,1716740,Starfield,random,0,0,0,0,"runs smoother than any beths game, none of FO4 bugginess; UI and outposts are design",2026-12-02T00:00:00Z
+CLAUDE-draft,0e004ff9d343,990080,Hogwarts Legacy,perf_seed,0,0,0,0,"warns that mods may bug quests, not the game itself",2026-12-02T00:00:00Z
+CLAUDE-draft,c75c14a50464,1091500,Cyberpunk 2077,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,212bc4876ea1,2344520,Diablo® IV,story_seed,0,1,0,0,"plot rarely engaging, immersed 2-3 times in 20 hours",2026-12-02T00:00:00Z
+CLAUDE-draft,97895f88e92d,1716740,Starfield,random,0,0,0,0,"reloaded a save to clear a quest issue, reports it as fine now",2026-12-02T00:00:00Z
+CLAUDE-draft,a9a5929e1f48,949230,Cities: Skylines II,perf_seed,1,0,0,0,"gave up in the tutorial, they managed to make it buggy",2026-12-02T00:00:00Z
+CLAUDE-draft,449efb11f872,2344520,Diablo® IV,perf_seed,1,0,0,0,"many crashes and heavy lagging after loadscreens, patch resets progress",2026-12-02T00:00:00Z
+CLAUDE-draft,e2fb36951283,949230,Cities: Skylines II,perf_seed,0,0,0,0,"road building visual glitches are cosmetic, says performance isnt much of an issue",2026-12-02T00:00:00Z
+CLAUDE-draft,dc4c8c2e5867,1091500,Cyberpunk 2077,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,00bb5c9f20c7,1245620,ELDEN RING,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,19db8385c962,2124490,SILENT HILL 2,random,1,0,0,0,"pervasive traversal stutter remains, rumble defunct",2026-12-02T00:00:00Z
+CLAUDE-draft,fd2295e21b85,1174180,Red Dead Redemption 2,random,0,0,0,0,"launcher plus generic boring and railroaded, no narrative element named",2026-12-02T00:00:00Z
+CLAUDE-draft,e4098e5e1c03,1091500,Cyberpunk 2077,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,c7743a988e7d,949230,Cities: Skylines II,story_seed,0,0,0,0,"BORDERLINE paradox launcher and steam updates called horrible, not the game running badly",2026-12-02T00:00:00Z
+CLAUDE-draft,445c7fba03be,1091500,Cyberpunk 2077,random,0,0,0,0,"joke plot summary, 10/10",2026-12-02T00:00:00Z
+CLAUDE-draft,ee6fc7bd74f2,949230,Cities: Skylines II,story_seed,0,0,0,0,"flaws very slight, stability has been perfect",2026-12-02T00:00:00Z
+CLAUDE-draft,a0c0ee10fc05,377160,Fallout 4,story_seed,0,1,0,0,"main questline becomes boring, side quests more interesting than the main story",2026-12-02T00:00:00Z
+CLAUDE-draft,836ee81ec10c,1086940,Baldur's Gate 3,perf_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,4c209d1fed77,1845910,Dragon Age™: The Veilguard,perf_seed,0,1,0,0,"story forgettable, 0/10 story; reads his 10/10 bugs line as bug-free when he played",2026-12-02T00:00:00Z
+CLAUDE-draft,6f6f5dffe175,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,"blames corporate and crunch, calls it a bad game without naming an element",2026-12-02T00:00:00Z
+CLAUDE-draft,98aa08d12321,949230,Cities: Skylines II,random,0,0,0,0,"praise, only a learning curve caveat",2026-12-02T00:00:00Z
+CLAUDE-draft,bef8207b8382,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"writing bad, reads like cheap young adult fiction",2026-12-02T00:00:00Z
+CLAUDE-draft,fbffb66d279d,1774580,STAR WARS Jedi: Survivor™,story_seed,1,0,0,0,"needs an nvidia profile edit to pass 30fps, lots of graphical glitches, VRAM heavy",2026-12-02T00:00:00Z
+CLAUDE-draft,df7fd26c305f,1091500,Cyberpunk 2077,random,1,0,0,0,"texture flickering with FSR4, ray tracing runs worse than Control",2026-12-02T00:00:00Z
+CLAUDE-draft,a099a4f3e108,1091500,Cyberpunk 2077,random,0,0,0,0,joke,2026-12-02T00:00:00Z
+CLAUDE-draft,0c7ae4ed553f,2344520,Diablo® IV,random,1,1,0,0,"multiple game-breaking bugs forced replays, immune bosses, portal never spawned; story terrible",2026-12-02T00:00:00Z
+CLAUDE-draft,53acd6fbeb11,1174180,Red Dead Redemption 2,random,0,0,0,0,"lost social club credentials and support failure, the game itself is not faulted",2026-12-02T00:00:00Z
+CLAUDE-draft,1a267dac24a0,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"spanish: narrative threads from earlier games dropped, retcons, story quite simple",2026-12-02T00:00:00Z
+CLAUDE-draft,38957a27724b,949230,Cities: Skylines II,perf_seed,0,0,0,0,"doesnt get the performance complaints, 45-50fps at 120k population",2026-12-02T00:00:00Z
+CLAUDE-draft,be027a817fee,2124490,SILENT HILL 2,random,0,0,0,0,"BORDERLINE faults tone, combat and added exploration, not the narrative content",2026-12-02T00:00:00Z
+CLAUDE-draft,fd5488652b18,2344520,Diablo® IV,random,0,0,0,0,"skipped most of the story, no criticism of it",2026-12-02T00:00:00Z
+CLAUDE-draft,f0072e29676b,1716740,Starfield,perf_seed,1,0,0,0,bugs basically the same as FO4; bland fly-A-to-B missions is quest form,2026-12-02T00:00:00Z
+CLAUDE-draft,f27349d1fedc,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,calls the Taash companion quest line political propaganda,2026-12-02T00:00:00Z
+CLAUDE-draft,da214928bff2,949230,Cities: Skylines II,random,0,0,0,0,"utter garbage, generic",2026-12-02T00:00:00Z
+CLAUDE-draft,ba72dd5298f4,1091500,Cyberpunk 2077,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,28c5ad4d410b,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,ad858d0e012f,1086940,Baldur's Gate 3,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,53cb65751b4b,2124490,SILENT HILL 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,7004da362cd5,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"story swings between serious and MCU quirk dialogue, the result sucks",2026-12-02T00:00:00Z
+CLAUDE-draft,474349b852d9,377160,Fallout 4,random,1,0,0,0,"four runs abandoned, quests stuck with no way to progress, stuck in geometry",2026-12-02T00:00:00Z
+CLAUDE-draft,7c797480965e,1174180,Red Dead Redemption 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,2ecf975b8ac7,1174180,Red Dead Redemption 2,random,0,0,0,0,"online hackers, not a technical fault",2026-12-02T00:00:00Z
+CLAUDE-draft,2891484ac0f6,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,575eebc6bfb3,1716740,Starfield,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,adb1d9ba46b9,1716740,Starfield,random,0,0,0,0,"worst AAA game, mechanics unfixable; nothing specific named",2026-12-02T00:00:00Z
+CLAUDE-draft,5a45d86f1ccb,1716740,Starfield,perf_seed,1,1,0,0,his PC struggled a lot even on performance settings; endorses the formulaic story criticism,2026-12-02T00:00:00Z
+CLAUDE-draft,ed8b822811fd,949230,Cities: Skylines II,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,8d7c44842f64,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"butchered storytelling, companions a chore, high school musical writing",2026-12-02T00:00:00Z
+CLAUDE-draft,54146b39c391,2124490,SILENT HILL 2,story_seed,1,0,0,0,"stutter hill, needed tweaking to run fairly smooth; grants the story is good",2026-12-02T00:00:00Z
+CLAUDE-draft,7b0549207cc9,1086940,Baldur's Gate 3,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,7f54d21835c9,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,wishes it was more optimized; plot called good,2026-12-02T00:00:00Z
+CLAUDE-draft,dcea2bf8d9dd,1174180,Red Dead Redemption 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,09f1eb5d0317,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,addc13c508fd,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,1,0,0,"buggiest AAA game he has played, frame drops crashes softlocks; Merrin and Cal romance unnatural and random",2026-12-02T00:00:00Z
+CLAUDE-draft,cbb4d494718b,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,still buggy a decade after release; unskippable cutscenes is delivery not narrative,2026-12-02T00:00:00Z
+CLAUDE-draft,b3f9f5bcc3ec,2344520,Diablo® IV,random,0,0,0,0,"paywalled powers, monetization",2026-12-02T00:00:00Z
+CLAUDE-draft,759b5372dc17,1091500,Cyberpunk 2077,story_seed,0,0,0,0,"thematic one-liner, no complaint",2026-12-02T00:00:00Z
+CLAUDE-draft,7879db4a233d,949230,Cities: Skylines II,random,1,0,0,0,keeps running into bugs,2026-12-02T00:00:00Z
+CLAUDE-draft,b470971c87a0,1174180,Red Dead Redemption 2,random,0,0,0,0,"cheaters online, campaign praised",2026-12-02T00:00:00Z
+CLAUDE-draft,7a8797184731,1845910,Dragon Age™: The Veilguard,perf_seed,1,0,0,0,good lord the performance is bad; bland is generic,2026-12-02T00:00:00Z
+CLAUDE-draft,de35ac0dab73,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"EA launcher refuses to launch the game after hours of fixes, used to work",2026-12-02T00:00:00Z
+CLAUDE-draft,90e0b2859792,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,"horses and wagons stuck between railcars flopping around, broken not just stupid AI",2026-12-02T00:00:00Z
+CLAUDE-draft,198abdcfa476,1774580,STAR WARS Jedi: Survivor™,random,0,1,0,0,russian: plot mostly good but very stretched out in places,2026-12-02T00:00:00Z
+CLAUDE-draft,27ee716240c9,1086940,Baldur's Gate 3,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,307ee6ff6310,2344520,Diablo® IV,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,ba9ac3b43c9c,949230,Cities: Skylines II,perf_seed,1,0,0,0,"performance sucks, lots of lag on lowest settings, very unoptimised",2026-12-02T00:00:00Z
+CLAUDE-draft,fdd8940b17c8,1845910,Dragon Age™: The Veilguard,perf_seed,1,0,0,0,"compiles shaders on every single launch, calls it poor optimization",2026-12-02T00:00:00Z
+CLAUDE-draft,afcbbaaf42ff,1086940,Baldur's Gate 3,story_seed,0,1,0,0,"characters boring, too much boring dialogue",2026-12-02T00:00:00Z
+CLAUDE-draft,02913db909f6,949230,Cities: Skylines II,random,1,0,0,0,"was incredibly buggy, now playable but economy issues still persist",2026-12-02T00:00:00Z
+CLAUDE-draft,276969c2dbe6,2344520,Diablo® IV,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,b120f4ee1ef6,949230,Cities: Skylines II,random,1,0,0,0,"lots of bugs, unpolished",2026-12-02T00:00:00Z
+CLAUDE-draft,63b6c4b86a5f,377160,Fallout 4,story_seed,0,1,0,0,"faction storylines faulted as pointless and boring, institute and railroad missions",2026-12-02T00:00:00Z
+CLAUDE-draft,c0ec2c9a1687,1091500,Cyberpunk 2077,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,49f29bd32f8d,1774580,STAR WARS Jedi: Survivor™,story_seed,1,0,0,0,"massive frame drops, hitching, freezing; story amazing",2026-12-02T00:00:00Z
+CLAUDE-draft,5abfcd4231d9,1174180,Red Dead Redemption 2,random,0,0,0,0,"cannot log in to rockstar with an old 2FA device, account lockout not a game fault",2026-12-02T00:00:00Z
+CLAUDE-draft,91d2140f6e00,1086940,Baldur's Gate 3,perf_seed,1,1,0,0,"weird bugs never patched out; dips in writing quality, half-finished plotlines",2026-12-02T00:00:00Z
+CLAUDE-draft,21e287b57744,2124490,SILENT HILL 2,story_seed,1,0,0,0,"not well optimized, forced mouse smoothing and major stuttering; story praised",2026-12-02T00:00:00Z
+CLAUDE-draft,6dd2708f8220,1086940,Baldur's Gate 3,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,523186ccec63,2344520,Diablo® IV,perf_seed,1,1,0,0,"glitchy as hell, boss phase glitches, quest items dont drop, lost skill points; main story very short",2026-12-02T00:00:00Z
+CLAUDE-draft,7f1e68513051,1174180,Red Dead Redemption 2,random,1,0,0,0,"authentication error on every launch, reinstall did not fix it, game never starts",2026-12-02T00:00:00Z
+CLAUDE-draft,0035b1fb063b,1091500,Cyberpunk 2077,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,fa4869f0f08a,2344520,Diablo® IV,random,1,0,0,0,"used to crash on launch, now endless timeout errors joining a party",2026-12-02T00:00:00Z
+CLAUDE-draft,b7afc8f66332,2344520,Diablo® IV,random,0,0,0,0,"praise for D4, the criticism is of D3",2026-12-02T00:00:00Z
+CLAUDE-draft,0933334826ca,1091500,Cyberpunk 2077,random,0,0,0,0,slow ass pacing is generic plus a racist remark,2026-12-02T00:00:00Z
+CLAUDE-draft,3b59781426c5,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"never felt invested in the story, world-ending threat unengaging, Taash annoying",2026-12-02T00:00:00Z
+CLAUDE-draft,e5b953f610b1,2124490,SILENT HILL 2,random,1,0,0,0,"performance can be slightly spotchy, points at performance mods",2026-12-02T00:00:00Z
+CLAUDE-draft,9ca1f0c20b81,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,"BORDERLINE no Keep import and choices dont matter, treated as agency design",2026-12-02T00:00:00Z
+CLAUDE-draft,e1ac385c17a3,1174180,Red Dead Redemption 2,random,1,0,0,0,"cannot create the required rockstar account at all, blocked from playing",2026-12-02T00:00:00Z
+CLAUDE-draft,6ee630e274c3,377160,Fallout 4,perf_seed,1,0,0,0,voice out of sync bug and updates breaking his install every patch,2026-12-02T00:00:00Z
+CLAUDE-draft,8d1d0cb8e641,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,"nice game, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,54756258af18,377160,Fallout 4,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,dea728946f8c,990080,Hogwarts Legacy,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,07710216ef4e,1245620,ELDEN RING,perf_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,796ae461ac6e,990080,Hogwarts Legacy,perf_seed,1,0,0,0,unplayable on lowest settings with a 4060 ti,2026-12-02T00:00:00Z
+CLAUDE-draft,e84dd302d96d,1716740,Starfield,perf_seed,1,1,0,0,"way too many bugs console commands cant fix; storyline uninteresting, characters bland",2026-12-02T00:00:00Z
+CLAUDE-draft,dbcf515d7926,1091500,Cyberpunk 2077,random,0,0,0,0,"linear and clunky, gameplay on rails",2026-12-02T00:00:00Z
+CLAUDE-draft,9400e0001826,1086940,Baldur's Gate 3,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,988a315dfdf9,2124490,SILENT HILL 2,random,0,0,0,0,praise by joke,2026-12-02T00:00:00Z
+CLAUDE-draft,5e78f35a6e3f,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,"40fps on Coruscant without upscaling, calls it demanding; story 10/10",2026-12-02T00:00:00Z
+CLAUDE-draft,32a94dae8565,1086940,Baldur's Gate 3,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,733245fe8e8e,990080,Hogwarts Legacy,perf_seed,1,0,0,0,crashes every 20 min,2026-12-02T00:00:00Z
+CLAUDE-draft,02632d43d643,1716740,Starfield,story_seed,1,0,0,0,a few technical stumbles here and there (hedged but asserted),2026-12-02T00:00:00Z
+CLAUDE-draft,bdd066474fdd,990080,Hogwarts Legacy,random,0,0,0,0,joke about missing jelly beans,2026-12-02T00:00:00Z
+CLAUDE-draft,8527d36c57ec,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,except a few performance issues,2026-12-02T00:00:00Z
+CLAUDE-draft,c10e2a744b38,1845910,Dragon Age™: The Veilguard,perf_seed,1,1,0,0,"riddled with bugs, two reinstalls, corrupted saves, texture rendering issues; writing forced, dialogue robotic",2026-12-02T00:00:00Z
+CLAUDE-draft,70ab9a0fab86,1716740,Starfield,story_seed,0,0,0,0,"quests that were blocked by bugs now work, reported neutrally",2026-12-02T00:00:00Z
+CLAUDE-draft,5e106575a917,2344520,Diablo® IV,random,0,0,0,0,"trivial difficulty loop, gameplay; story called decent",2026-12-02T00:00:00Z
+CLAUDE-draft,bf0c80087a57,2124490,SILENT HILL 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,c838b30ce14a,2344520,Diablo® IV,random,0,0,0,0,zero issues,2026-12-02T00:00:00Z
+CLAUDE-draft,2dbb4887570e,377160,Fallout 4,perf_seed,1,1,0,0,"crashes constantly, filled with bugs; writing sloppy and unnatural, factions forget the setting",2026-12-02T00:00:00Z
+CLAUDE-draft,2e01eff237fd,990080,Hogwarts Legacy,random,1,0,0,0,"screen flickering persists at every setting, his whole complaint",2026-12-02T00:00:00Z
+CLAUDE-draft,d634f1d0985e,2124490,SILENT HILL 2,random,0,0,0,0,"boring fetch structure, gameplay",2026-12-02T00:00:00Z
+CLAUDE-draft,8f8fb71449d1,2344520,Diablo® IV,random,0,0,0,0,progression locked behind DLC,2026-12-02T00:00:00Z
+CLAUDE-draft,a26bb9fd16e7,2344520,Diablo® IV,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,8014b7bbb7c6,1845910,Dragon Age™: The Veilguard,random,0,1,0,0,"story lacks depth, lackluster story and characters",2026-12-02T00:00:00Z
+CLAUDE-draft,12a0302adbdd,990080,Hogwarts Legacy,random,0,1,0,0,the characters and the writing are so bad,2026-12-02T00:00:00Z
+CLAUDE-draft,f76a8e8e15d9,990080,Hogwarts Legacy,random,0,0,0,1,"says nothing about the game, no need for comment",2026-12-02T00:00:00Z
+CLAUDE-draft,a4c406cfc26a,1091500,Cyberpunk 2077,perf_seed,1,1,0,0,kind of buggy; wishes the substories connected to the main storyline,2026-12-02T00:00:00Z
+CLAUDE-draft,f588b48afcc5,1174180,Red Dead Redemption 2,random,0,0,0,0,wishes more effort went into the online mode,2026-12-02T00:00:00Z
+CLAUDE-draft,963e8f627b82,2344520,Diablo® IV,random,0,0,0,0,"comparative one-liner, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,d1ee515778e1,377160,Fallout 4,story_seed,0,1,0,0,"son is a walking plot device, dialogue options all lead to the same outcome",2026-12-02T00:00:00Z
+CLAUDE-draft,ba574f29d31e,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,"praise, online hearsay",2026-12-02T00:00:00Z
+CLAUDE-draft,8035085e439d,2344520,Diablo® IV,perf_seed,1,0,0,0,crash simulator,2026-12-02T00:00:00Z
+CLAUDE-draft,f16a3b602b54,2124490,SILENT HILL 2,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,79c56ba32934,377160,Fallout 4,perf_seed,1,0,0,0,its bugs have become the games charm (excused but asserted),2026-12-02T00:00:00Z
+CLAUDE-draft,80563f172bc0,990080,Hogwarts Legacy,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,f74f2546e215,377160,Fallout 4,random,1,0,0,0,"freezes on the final cutscene every time, a known problem for years",2026-12-02T00:00:00Z
+CLAUDE-draft,b7c3707aacca,1245620,ELDEN RING,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,c015f8f81453,990080,Hogwarts Legacy,story_seed,0,0,0,0,"wishes for quidditch and for decisions to matter, feature wishes",2026-12-02T00:00:00Z
+CLAUDE-draft,0cadc07d6053,1086940,Baldur's Gate 3,random,0,0,0,0,"cannot say why he dislikes it, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,15437d34f58a,1716740,Starfield,story_seed,0,0,0,0,"sparse cities and random buildings, world design",2026-12-02T00:00:00Z
+CLAUDE-draft,46ebc0a03c8e,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,78437a62a4a0,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,occasional crashes and freezing on a top-end PC; dragging side quests are form,2026-12-02T00:00:00Z
+CLAUDE-draft,9737a3ac85a0,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,falls short as a Dragon Age game but praises the storyline and characters,2026-12-02T00:00:00Z
+CLAUDE-draft,b54238da7c66,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,db65a43e58d2,1245620,ELDEN RING,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,0160a469a903,949230,Cities: Skylines II,random,1,0,0,0,"they fixed MOST of the performance issues, so some remain; dumb traffic is AI",2026-12-02T00:00:00Z
+CLAUDE-draft,f1b3af443141,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"doesnt work, wont boot up",2026-12-02T00:00:00Z
+CLAUDE-draft,ca34c8efe20e,1716740,Starfield,story_seed,1,1,0,0,suffers from Bethesdas bugs; main quest drops the ball and gets incredibly boring,2026-12-02T00:00:00Z
+CLAUDE-draft,4a2d03f022ba,1245620,ELDEN RING,perf_seed,1,0,0,0,PvP is a laggy mess most of the time; finnicky quest gating is form,2026-12-02T00:00:00Z
+CLAUDE-draft,1b75bfbd9d5b,1716740,Starfield,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,8f92e75fadc3,1716740,Starfield,random,0,1,0,0,"too corpo to make interesting stories, factions horrible, world lackluster",2026-12-02T00:00:00Z
+CLAUDE-draft,4eb3658002e4,377160,Fallout 4,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,89a4459eb948,949230,Cities: Skylines II,perf_seed,1,0,0,0,still crashes randomly and bricks the whole pc,2026-12-02T00:00:00Z
+CLAUDE-draft,dc8ca577099f,1091500,Cyberpunk 2077,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,61f1e2159d23,1716740,Starfield,random,0,0,0,0,"meh by itself, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,203c55dc1971,377160,Fallout 4,random,1,0,0,0,"unstable with mods, updates break the game again and again",2026-12-02T00:00:00Z
+CLAUDE-draft,c859586ef55f,1845910,Dragon Age™: The Veilguard,perf_seed,0,1,0,0,no game-breaking bugs and well optimized; some dialogue and characters sloppy,2026-12-02T00:00:00Z
+CLAUDE-draft,2dec1f752b2b,1716740,Starfield,perf_seed,0,0,0,0,"defends it, loading under 5 seconds; only gripe is npc dialogue animation",2026-12-02T00:00:00Z
+CLAUDE-draft,8c683cc49d75,1086940,Baldur's Gate 3,random,0,0,0,0,"clumsy controls and misclicks, design",2026-12-02T00:00:00Z
+CLAUDE-draft,bc1d9df60e2d,1716740,Starfield,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,410451bdefe2,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,can have bugs and crash often; story really good,2026-12-02T00:00:00Z
+CLAUDE-draft,b97b2fbb2461,1091500,Cyberpunk 2077,story_seed,0,1,0,0,massive let down of an ending,2026-12-02T00:00:00Z
+CLAUDE-draft,f7f1baf2fc30,2344520,Diablo® IV,random,0,0,0,0,"pay to play, season pass behind DLC",2026-12-02T00:00:00Z
+CLAUDE-draft,f9b8540f7553,1845910,Dragon Age™: The Veilguard,story_seed,0,0,0,0,a little woke but says the story was enjoyable,2026-12-02T00:00:00Z
+CLAUDE-draft,104922723313,2344520,Diablo® IV,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,ab41e3bd9f16,949230,Cities: Skylines II,perf_seed,1,0,0,0,"unstable, crashes out of nowhere, wont start up most of the time",2026-12-02T00:00:00Z
+CLAUDE-draft,a0a8ffb52238,1174180,Red Dead Redemption 2,random,0,1,0,0,"could have been a chapter shorter, doesnt get interesting until chapter 5; black flicker is a cosmetic nitpick",2026-12-02T00:00:00Z
+CLAUDE-draft,cc553cd0a762,2344520,Diablo® IV,perf_seed,1,0,0,0,hates the glitches and bugs,2026-12-02T00:00:00Z
+CLAUDE-draft,3b227d25e6ce,1716740,Starfield,random,1,0,0,0,the usual terrible creation engine physics,2026-12-02T00:00:00Z
+CLAUDE-draft,f44f65918d7a,1845910,Dragon Age™: The Veilguard,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,1f0d62114a4c,2124490,SILENT HILL 2,random,0,0,0,0,"BORDERLINE padded out and subtlety gone, no narrative element named",2026-12-02T00:00:00Z
+CLAUDE-draft,ee71f36edb91,2344520,Diablo® IV,story_seed,1,0,0,0,"unplayable, terrible latency even solo",2026-12-02T00:00:00Z
+CLAUDE-draft,280b44ccbd8c,1174180,Red Dead Redemption 2,random,0,0,0,0,"cutscenes letterboxed on 21:9, an ultrawide support gap",2026-12-02T00:00:00Z
+CLAUDE-draft,7e103cb652a1,1174180,Red Dead Redemption 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,eb1385ce11ea,1174180,Red Dead Redemption 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,fc690025bf2d,1174180,Red Dead Redemption 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,e2af9b37580f,1174180,Red Dead Redemption 2,story_seed,0,1,0,0,"story is a western B-movie held together by nonsensical character decisions, bloated epilogue",2026-12-02T00:00:00Z
+CLAUDE-draft,ba70b5a743a8,377160,Fallout 4,random,0,1,0,0,the story sucks,2026-12-02T00:00:00Z
+CLAUDE-draft,2955cb2d5c47,1245620,ELDEN RING,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,12e89b69fcb3,1086940,Baldur's Gate 3,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,f4d1b641ddca,1174180,Red Dead Redemption 2,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,82d944537d5e,1716740,Starfield,perf_seed,0,0,0,0,"ammo economy, carry weight, 8-second animations; downtime is design, bugs only hypothesised",2026-12-02T00:00:00Z
+CLAUDE-draft,2315bba0effa,2344520,Diablo® IV,random,0,0,0,0,"gameplay not his type, says the story is good",2026-12-02T00:00:00Z
+CLAUDE-draft,effc9b0dfad5,1845910,Dragon Age™: The Veilguard,perf_seed,0,1,0,0,"companion writing lacking and questionable, villain name-dropping; complaints otherwise are combat",2026-12-02T00:00:00Z
+CLAUDE-draft,a1a539b7122b,377160,Fallout 4,perf_seed,1,0,0,0,"2-5 minute loading screens, worse on good hardware",2026-12-02T00:00:00Z
+CLAUDE-draft,4986b75952b1,990080,Hogwarts Legacy,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,d8f85f45d9ba,949230,Cities: Skylines II,random,0,0,0,0,fundamental issues unnamed plus a $44 DLC gripe,2026-12-02T00:00:00Z
+CLAUDE-draft,ca60ea2ca77d,949230,Cities: Skylines II,story_seed,1,0,0,0,"edge scrolling bugs out regularly, unresolved for 3 years, launcher doesnt work right",2026-12-02T00:00:00Z
+CLAUDE-draft,b6aa17763aff,949230,Cities: Skylines II,random,0,0,0,0,"BORDERLINE says you need really good specs, no bad running asserted",2026-12-02T00:00:00Z
+CLAUDE-draft,b2a443bcd303,2344520,Diablo® IV,story_seed,0,1,0,0,"main story a slog, uninteresting characters, poor quality quests",2026-12-02T00:00:00Z
+CLAUDE-draft,a0f811497456,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,"great story, shit glitches",2026-12-02T00:00:00Z
+CLAUDE-draft,139ba54c8494,1174180,Red Dead Redemption 2,perf_seed,0,0,0,0,"cannot log in or reset his password, account lockout not the game malfunctioning",2026-12-02T00:00:00Z
+CLAUDE-draft,e736fb96c255,2124490,SILENT HILL 2,random,0,0,0,0,"worst game ever, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,99fb03c33bb5,990080,Hogwarts Legacy,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,019b2cdd3afe,1086940,Baldur's Gate 3,random,0,0,0,0,"QOL, inventory and camera gripes; calls the storytelling amazing",2026-12-02T00:00:00Z
+CLAUDE-draft,61411f7c016c,949230,Cities: Skylines II,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,f2b9f574b751,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"textures dont load, lost the ability to summon his mount, teleport doesnt work",2026-12-02T00:00:00Z
+CLAUDE-draft,559546e72786,1845910,Dragon Age™: The Veilguard,random,1,0,0,0,"multiple errors, trapped in a room where enemies never spawned, too buggy",2026-12-02T00:00:00Z
+CLAUDE-draft,840561ddc968,2124490,SILENT HILL 2,perf_seed,1,0,0,0,poor graphical optimization and low frame rate,2026-12-02T00:00:00Z
+CLAUDE-draft,992f48616ff3,377160,Fallout 4,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,727affef049d,2124490,SILENT HILL 2,story_seed,0,1,0,0,cutscene payoff falls flat and lacks emotional gravity; explicitly says no performance problems,2026-12-02T00:00:00Z
+CLAUDE-draft,74f439020dbc,1174180,Red Dead Redemption 2,random,0,0,0,0,"mandatory launcher friction and controller steps, game itself not faulted",2026-12-02T00:00:00Z
+CLAUDE-draft,e283eced1251,1245620,ELDEN RING,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,82d520d13938,1091500,Cyberpunk 2077,story_seed,0,0,0,0,"praise, launch problems referred to as past",2026-12-02T00:00:00Z
+CLAUDE-draft,0f0f5ceec18b,2124490,SILENT HILL 2,story_seed,1,0,0,0,minor bugs and some frame rate issues aside,2026-12-02T00:00:00Z
+CLAUDE-draft,b47c44dc81c4,990080,Hogwarts Legacy,story_seed,0,1,0,0,"quests and story not the strongest, main character speaks in an uncanny way",2026-12-02T00:00:00Z
+CLAUDE-draft,00616176f094,1845910,Dragon Age™: The Veilguard,story_seed,0,1,0,0,"companions pretty standard, none of them grabbed me (hedged but asserted)",2026-12-02T00:00:00Z
+CLAUDE-draft,450865127ae3,990080,Hogwarts Legacy,random,0,0,0,0,"BORDERLINE says it isnt the wizarding world and made him uncomfortable, no element named",2026-12-02T00:00:00Z
+CLAUDE-draft,1ab431cbb287,949230,Cities: Skylines II,story_seed,1,0,0,0,still doesnt run well three years after launch,2026-12-02T00:00:00Z
+CLAUDE-draft,5bb4e9fb6a65,1174180,Red Dead Redemption 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,7daeeeb645d5,1086940,Baldur's Gate 3,random,0,0,0,0,"calls it debugged, praise",2026-12-02T00:00:00Z
+CLAUDE-draft,2349d34b8341,949230,Cities: Skylines II,perf_seed,1,0,0,0,still sudden crashes and progress losses years later,2026-12-02T00:00:00Z
+CLAUDE-draft,672ed9713da1,1091500,Cyberpunk 2077,random,1,0,0,0,pop-in and low render resolution on distant objects called trash,2026-12-02T00:00:00Z
+CLAUDE-draft,9455a001fc33,1774580,STAR WARS Jedi: Survivor™,story_seed,1,0,0,0,frequent slowdowns and constant geometry pop-in; story praised,2026-12-02T00:00:00Z
+CLAUDE-draft,bb790707cb22,990080,Hogwarts Legacy,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,3097b65298b3,1174180,Red Dead Redemption 2,perf_seed,0,0,0,0,"online hackers, cheating not a technical fault",2026-12-02T00:00:00Z
+CLAUDE-draft,9a42cf217b5e,2344520,Diablo® IV,perf_seed,1,0,0,0,"maxes 16gb vram and 28gb ram, incredibly demanding",2026-12-02T00:00:00Z
+CLAUDE-draft,09d5b555966d,990080,Hogwarts Legacy,story_seed,0,0,0,0,praise by meme,2026-12-02T00:00:00Z
+CLAUDE-draft,cd9725c780c3,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,1,0,0,"froze once in six hours, performance only slightly better than launch; dialogue terrible 90% of the time",2026-12-02T00:00:00Z
+CLAUDE-draft,777d8c60020b,377160,Fallout 4,perf_seed,0,0,0,0,praise plus a weapon tip,2026-12-02T00:00:00Z
+CLAUDE-draft,6a4bebba08b4,2344520,Diablo® IV,perf_seed,0,0,0,0,"BORDERLINE always feel like a broken game, no technical fault named",2026-12-02T00:00:00Z
+CLAUDE-draft,2cf73dffbff9,1174180,Red Dead Redemption 2,random,1,0,0,0,had to lower audio quality to stop infinite loading screens,2026-12-02T00:00:00Z
+CLAUDE-draft,2f953080dac6,2344520,Diablo® IV,random,0,0,0,0,"dislikes seasonal resets, design",2026-12-02T00:00:00Z
+CLAUDE-draft,190d16f69cae,990080,Hogwarts Legacy,story_seed,0,1,0,0,bland and boring story,2026-12-02T00:00:00Z
+CLAUDE-draft,7236a6fd06fb,377160,Fallout 4,random,0,0,0,0,"praise, the criticism is of New Vegas",2026-12-02T00:00:00Z
+CLAUDE-draft,54cbf1a8086c,1245620,ELDEN RING,perf_seed,0,1,0,0,"the story came short on the deeper themes (hedged, mostly very good)",2026-12-02T00:00:00Z
+CLAUDE-draft,efd304c0bb80,990080,Hogwarts Legacy,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,037dd6a10d61,2344520,Diablo® IV,random,0,0,0,0,DLC paywall and difficulty,2026-12-02T00:00:00Z
+CLAUDE-draft,522003787dc3,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,the bugs still do exist tho,2026-12-02T00:00:00Z
+CLAUDE-draft,d7103c0bf910,377160,Fallout 4,story_seed,0,0,0,0,"BORDERLINE voiced protagonist called the worst decision, a dialogue system choice",2026-12-02T00:00:00Z
+CLAUDE-draft,6d9ff7514efc,990080,Hogwarts Legacy,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,6e6b793fd389,2124490,SILENT HILL 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,13154bfbb5bc,990080,Hogwarts Legacy,random,1,0,0,0,"constant stutters everywhere, textures fail to load, abysmal performance",2026-12-02T00:00:00Z
+CLAUDE-draft,f38eacfeaa2a,1716740,Starfield,perf_seed,1,1,0,0,"unoptimized engine, gpu usage and fps drop; boring story and characters",2026-12-02T00:00:00Z
+CLAUDE-draft,0e12c76380e1,1174180,Red Dead Redemption 2,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,edb2ed5882e6,1245620,ELDEN RING,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,b050bd8cc9e5,2344520,Diablo® IV,random,1,0,0,0,an update broke it for nvidia cards and refresh rates over 60,2026-12-02T00:00:00Z
+CLAUDE-draft,53444fa5f46b,2344520,Diablo® IV,random,0,0,0,0,"campaign as extended tutorial, says the story is good",2026-12-02T00:00:00Z
+CLAUDE-draft,0701bf571c7d,1086940,Baldur's Gate 3,random,0,0,0,0,"holds the player in contempt, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,7f7ca40b869d,1086940,Baldur's Gate 3,perf_seed,1,0,0,0,died more due to bugs than combat,2026-12-02T00:00:00Z
+CLAUDE-draft,4405aadcfea7,1716740,Starfield,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,aa108cf32070,1716740,Starfield,perf_seed,1,1,0,0,slop code needing expensive hardware for semi playable FPS; writers overboard on political tones,2026-12-02T00:00:00Z
+CLAUDE-draft,a330c835fe66,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,"countless bugs and crashes, cutscene crashes, input delay, fps drops; story good",2026-12-02T00:00:00Z
+CLAUDE-draft,c74318eb1ad4,990080,Hogwarts Legacy,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,57c2b040d011,1245620,ELDEN RING,random,0,0,0,0,BORDERLINE joke about an anticlimactic boss cutscene,2026-12-02T00:00:00Z
+CLAUDE-draft,f0820056cd3f,377160,Fallout 4,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,1377ed1b09bc,377160,Fallout 4,random,1,0,0,0,cant get it to run on windows 11,2026-12-02T00:00:00Z
+CLAUDE-draft,836912fcc163,2124490,SILENT HILL 2,perf_seed,1,0,0,0,"stutter fest, poor optimization",2026-12-02T00:00:00Z
+CLAUDE-draft,af2205d0ea82,2124490,SILENT HILL 2,perf_seed,1,0,0,0,"fps slows and drops in cutscenes, some soft locks and getting stuck",2026-12-02T00:00:00Z
+CLAUDE-draft,3a703a85607b,1716740,Starfield,perf_seed,0,1,0,0,"writing feels uninspired in quite a few places; performance improved, runs Ultra fine now",2026-12-02T00:00:00Z
+CLAUDE-draft,b95f09dcfe4e,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,0,0,0,"poor frame timing, stuttery and hitchey even on top hardware",2026-12-02T00:00:00Z
+CLAUDE-draft,b816ebaa32ec,1245620,ELDEN RING,perf_seed,0,0,0,0,"rarely any bugs, praise",2026-12-02T00:00:00Z
+CLAUDE-draft,55597a26407f,1086940,Baldur's Gate 3,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,91bb82a8d372,2344520,Diablo® IV,story_seed,0,0,0,0,"BORDERLINE only gripe is slow patch downloads, not the game running",2026-12-02T00:00:00Z
+CLAUDE-draft,5d4c1afb362d,1716740,Starfield,random,0,0,0,0,"UI click noise with no audio option, design",2026-12-02T00:00:00Z
+CLAUDE-draft,9e5689d48d09,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,"broken rockstar launcher, cant play, no account cause given",2026-12-02T00:00:00Z
+CLAUDE-draft,1fe6eb664de5,1091500,Cyberpunk 2077,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,1e557c42474c,1174180,Red Dead Redemption 2,random,0,0,0,0,"a bit slow sometimes, says the story is good",2026-12-02T00:00:00Z
+CLAUDE-draft,8d8e7851123a,1245620,ELDEN RING,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,f627fe443b52,990080,Hogwarts Legacy,perf_seed,0,0,0,0,"praise, calls it well optimised",2026-12-02T00:00:00Z
+CLAUDE-draft,339cc4ad648d,377160,Fallout 4,random,1,0,0,0,"not even playable, never-ending loading screens, texture pack breaks it further",2026-12-02T00:00:00Z
+CLAUDE-draft,99de339e0a0b,1774580,STAR WARS Jedi: Survivor™,story_seed,0,1,0,0,"strong start and ending padded with unimportant middle, relationships unearned, flat delivery; perf jab is past tense",2026-12-02T00:00:00Z
+CLAUDE-draft,73d8d7f62986,1774580,STAR WARS Jedi: Survivor™,random,1,0,0,0,"softlocks, textures not loading, bodies flung above ground",2026-12-02T00:00:00Z
+CLAUDE-draft,bbd3ce4e4d63,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,his old pc couldnt run the previous game,2026-12-02T00:00:00Z
+CLAUDE-draft,75d89dd81b28,1174180,Red Dead Redemption 2,random,1,0,0,0,horse randomly stops responding and circles,2026-12-02T00:00:00Z
+CLAUDE-draft,05e1527c7ea2,2124490,SILENT HILL 2,perf_seed,1,0,0,0,bug stopping him opening the car trunk,2026-12-02T00:00:00Z
+CLAUDE-draft,e3dda3f7eac5,1716740,Starfield,random,0,1,0,0,"boring main quests among the flaws he waves away, calls it generic and unengaging",2026-12-02T00:00:00Z
+CLAUDE-draft,d3df6ff65f85,1245620,ELDEN RING,perf_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,9d47c253b9b3,2344520,Diablo® IV,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,99a2b62c36c5,2124490,SILENT HILL 2,perf_seed,1,0,0,0,"the optimization is horrendous, worst in the fog",2026-12-02T00:00:00Z
+CLAUDE-draft,53a07cf64515,377160,Fallout 4,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,4fa141b6943c,2344520,Diablo® IV,perf_seed,1,0,0,0,collision rubber-banding and falling through the map,2026-12-02T00:00:00Z
+CLAUDE-draft,600754baf4c2,1174180,Red Dead Redemption 2,perf_seed,1,0,0,0,BORDERLINE praises how well it runs and no crashes; only the launcher is faulted,2026-12-02T00:00:00Z
+CLAUDE-draft,7dc29ac57d8a,1091500,Cyberpunk 2077,story_seed,0,1,0,0,pacing off and the writing is meh; says it seems polished now,2026-12-02T00:00:00Z
+CLAUDE-draft,0ed6702371d1,1774580,STAR WARS Jedi: Survivor™,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,defea85c4585,949230,Cities: Skylines II,random,0,0,0,0,joke on the title,2026-12-02T00:00:00Z
+CLAUDE-draft,0f6b57fe9b43,1086940,Baldur's Gate 3,random,0,0,0,0,joke about barrels,2026-12-02T00:00:00Z
+CLAUDE-draft,effff073ee22,949230,Cities: Skylines II,random,1,0,0,0,"frame rates plummet, stuttering, graphical artifacts, economy riddled with bugs",2026-12-02T00:00:00Z
+CLAUDE-draft,b25d447979d9,1845910,Dragon Age™: The Veilguard,perf_seed,1,1,0,0,"riddled with bugs, models and maps load too slowly, floating heads; bad writing and generic storyline",2026-12-02T00:00:00Z
+CLAUDE-draft,8b96ce7a0dc4,2124490,SILENT HILL 2,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,879678a37753,1845910,Dragon Age™: The Veilguard,perf_seed,0,1,0,0,"forced narrative, cringe dialogue, uninteresting characters",2026-12-02T00:00:00Z
+CLAUDE-draft,80b41edd0d48,1774580,STAR WARS Jedi: Survivor™,perf_seed,1,1,0,0,biggest disappointment was performance in open areas; story moments felt off,2026-12-02T00:00:00Z
+CLAUDE-draft,66ccd8e9b3d6,949230,Cities: Skylines II,perf_seed,0,0,0,0,"40fps at 1440p max, reported as good",2026-12-02T00:00:00Z
+CLAUDE-draft,1853000397a2,1091500,Cyberpunk 2077,perf_seed,1,0,0,0,now crashes the whole system on startup after an update,2026-12-02T00:00:00Z
+CLAUDE-draft,74849a60d72a,1086940,Baldur's Gate 3,perf_seed,1,0,0,0,"the only downside is the amount of bugs, wall clipping on jumps",2026-12-02T00:00:00Z
+CLAUDE-draft,8f3a9f2219cc,1091500,Cyberpunk 2077,random,1,0,0,0,"fps between 0 and 1 in a boss fight, bodies glitching, input unresponsive",2026-12-02T00:00:00Z
+CLAUDE-draft,26ce9531b301,1716740,Starfield,perf_seed,1,0,0,0,too buggy for unadulterated enjoyment; NPC locking is quest design,2026-12-02T00:00:00Z
+CLAUDE-draft,52ad9ae4b9f5,377160,Fallout 4,random,0,0,0,0,"BORDERLINE four dialogue options that all lead to the same thing, agency",2026-12-02T00:00:00Z
+CLAUDE-draft,dcbde7f75959,2344520,Diablo® IV,random,1,0,0,0,"cannot connect to other players, error 30006, old install interfering",2026-12-02T00:00:00Z
+CLAUDE-draft,f665cb235771,949230,Cities: Skylines II,random,0,0,0,0,"confusing at first, learning curve",2026-12-02T00:00:00Z
+CLAUDE-draft,002c9d6c2e02,1245620,ELDEN RING,random,0,0,0,0,"BORDERLINE runs well now, had problems on other pcs over the years",2026-12-02T00:00:00Z
+CLAUDE-draft,490cec7f3796,1245620,ELDEN RING,story_seed,0,0,0,0,praise plus a wish for a Berserk rpg,2026-12-02T00:00:00Z

@@ -1,0 +1,66 @@
+{
+  "chosen": {
+    "perf": "MiniLM",
+    "story": "DistilBERT"
+  },
+  "test": {
+    "name": "per-label best (chosen on OOF) [test]",
+    "n": 200,
+    "thresholds": {
+      "perf": 0.61,
+      "story": 0.81
+    },
+    "macro_f1": 0.7272386380680965,
+    "exact_match_accuracy": 0.73,
+    "per_label": {
+      "perf": {
+        "precision": 0.7543859649122807,
+        "recall": 0.7049180327868853,
+        "f1": 0.7288135593220338,
+        "tp": 43,
+        "fp": 14,
+        "fn": 18,
+        "support": 61,
+        "n": 200
+      },
+      "story": {
+        "precision": 0.7321428571428571,
+        "recall": 0.7192982456140351,
+        "f1": 0.7256637168141592,
+        "tp": 41,
+        "fp": 15,
+        "fn": 16,
+        "support": 57,
+        "n": 200
+      }
+    },
+    "meets_target": false,
+    "random_stratum_only": {
+      "n": 100,
+      "macro_f1": 0.7547425474254742,
+      "exact_match_accuracy": 0.83,
+      "per_label": {
+        "perf": {
+          "precision": 0.8235294117647058,
+          "recall": 0.7368421052631579,
+          "f1": 0.7777777777777778,
+          "tp": 14,
+          "fp": 3,
+          "fn": 5,
+          "support": 19,
+          "n": 100
+        },
+        "story": {
+          "precision": 0.75,
+          "recall": 0.7142857142857143,
+          "f1": 0.7317073170731706,
+          "tp": 15,
+          "fp": 5,
+          "fn": 6,
+          "support": 21,
+          "n": 100
+        }
+      }
+    }
+  }
+}

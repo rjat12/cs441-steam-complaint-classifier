@@ -1,0 +1,132 @@
+[
+  {
+    "setting": "chosen: word 1-2 + char_wb 3-5, C=4, balanced",
+    "macro_f1": 0.5915,
+    "perf_f1": 0.6705,
+    "story_f1": 0.5125,
+    "perf_precision": 0.8136,
+    "story_precision": 0.8071,
+    "delta_vs_chosen": 0.0,
+    "thresholds": {
+      "perf": 0.6,
+      "story": 0.74
+    }
+  },
+  {
+    "setting": "word n-grams only",
+    "macro_f1": 0.5347,
+    "perf_f1": 0.6271,
+    "story_f1": 0.4423,
+    "perf_precision": 0.8069,
+    "story_precision": 0.8,
+    "delta_vs_chosen": -0.0568,
+    "thresholds": {
+      "perf": 0.59,
+      "story": 0.73
+    }
+  },
+  {
+    "setting": "char n-grams only",
+    "macro_f1": 0.5824,
+    "perf_f1": 0.6871,
+    "story_f1": 0.4778,
+    "perf_precision": 0.8037,
+    "story_precision": 0.8095,
+    "delta_vs_chosen": -0.0091,
+    "thresholds": {
+      "perf": 0.58,
+      "story": 0.76
+    }
+  },
+  {
+    "setting": "word unigrams only (no bigrams, no char)",
+    "macro_f1": 0.544,
+    "perf_f1": 0.6186,
+    "story_f1": 0.4695,
+    "perf_precision": 0.8083,
+    "story_precision": 0.8,
+    "delta_vs_chosen": -0.0475,
+    "thresholds": {
+      "perf": 0.63,
+      "story": 0.74
+    }
+  },
+  {
+    "setting": "no sublinear tf",
+    "macro_f1": 0.5622,
+    "perf_f1": 0.6636,
+    "story_f1": 0.4608,
+    "perf_precision": 0.8011,
+    "story_precision": 0.8083,
+    "delta_vs_chosen": -0.0293,
+    "thresholds": {
+      "perf": 0.59,
+      "story": 0.78
+    }
+  },
+  {
+    "setting": "min_df=1 (keep hapax terms)",
+    "macro_f1": 0.587,
+    "perf_f1": 0.6728,
+    "story_f1": 0.5011,
+    "perf_precision": 0.8044,
+    "story_precision": 0.8134,
+    "delta_vs_chosen": -0.0045,
+    "thresholds": {
+      "perf": 0.59,
+      "story": 0.75
+    }
+  },
+  {
+    "setting": "char 2-6 grams instead of 3-5",
+    "macro_f1": 0.5915,
+    "perf_f1": 0.6841,
+    "story_f1": 0.4988,
+    "perf_precision": 0.8027,
+    "story_precision": 0.8182,
+    "delta_vs_chosen": -0.0,
+    "thresholds": {
+      "perf": 0.58,
+      "story": 0.75
+    }
+  },
+  {
+    "setting": "no class weighting",
+    "macro_f1": 0.5614,
+    "perf_f1": 0.6557,
+    "story_f1": 0.467,
+    "perf_precision": 0.8023,
+    "story_precision": 0.8049,
+    "delta_vs_chosen": -0.0301,
+    "thresholds": {
+      "perf": 0.5,
+      "story": 0.57
+    }
+  },
+  {
+    "setting": "C=0.5 (stronger regularisation)",
+    "macro_f1": 0.5313,
+    "perf_f1": 0.6371,
+    "story_f1": 0.4254,
+    "perf_precision": 0.8061,
+    "story_precision": 0.8056,
+    "delta_vs_chosen": -0.0602,
+    "thresholds": {
+      "perf": 0.57,
+      "story": 0.71
+    }
+  },
+  {
+    "setting": "C=16 (weaker regularisation)",
+    "macro_f1": 0.5915,
+    "perf_f1": 0.6705,
+    "story_f1": 0.5125,
+    "perf_precision": 0.8017,
+    "story_precision": 0.8071,
+    "delta_vs_chosen": -0.0,
+    "thresholds": {
+      "perf": 0.62,
+      "story": 0.78
+    }
+  }
+]

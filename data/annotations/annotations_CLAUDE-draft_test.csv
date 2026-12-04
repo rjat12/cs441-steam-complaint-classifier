@@ -1,0 +1,201 @@
+annotator,item_id,appid,game,stratum,perf,story,unsure,offtopic,notes,labeled_at
+CLAUDE-draft,c7733394dd84,1544020,The Callisto Protocol™,perf_seed,0,1,0,0,BORDERLINE says the launch technical disasters have been patched and recommends it; story generic and bland,2026-12-02T00:00:00Z
+CLAUDE-draft,efe20b80f65c,1693980,Dead Space,perf_seed,1,0,0,0,"horrible traversal stutter EA never fixed, a mod removes 90% of it",2026-12-02T00:00:00Z
+CLAUDE-draft,29ead40274ff,1627720,Lies of P,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,cb346e04a941,1544020,The Callisto Protocol™,story_seed,1,1,0,0,"terrible performance years later, never 60fps; story sucks and the ending is stupid",2026-12-02T00:00:00Z
+CLAUDE-draft,35089a545ae7,1627720,Lies of P,story_seed,0,1,0,0,"story so thin its watery, characters straightforward with no arc",2026-12-02T00:00:00Z
+CLAUDE-draft,8b81fef3e9ac,1693980,Dead Space,random,1,0,0,0,"runs like garbage, 3 fps, unoptimized",2026-12-02T00:00:00Z
+CLAUDE-draft,3b70dc479920,1282100,REMNANT II®,random,0,0,0,0,"regrets buying it, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,8aaadc85832c,1627720,Lies of P,random,0,0,0,0,"clunky parrying with no weight, combat design",2026-12-02T00:00:00Z
+CLAUDE-draft,92599d37ccfa,1544020,The Callisto Protocol™,story_seed,1,0,0,0,saves vanished and lost 6 hours; BORDERLINE vapid trite horror faults visuals and voice acting,2026-12-02T00:00:00Z
+CLAUDE-draft,69625933b043,1680880,Forspoken,random,1,1,0,0,"bad optimization, bad writing",2026-12-02T00:00:00Z
+CLAUDE-draft,c840187f393e,1693980,Dead Space,story_seed,1,0,0,0,"controllers unrecognised, keybinds broken, character fires on its own",2026-12-02T00:00:00Z
+CLAUDE-draft,6043a2fff6d3,1680880,Forspoken,random,0,1,0,0,"terrible cut scenes and dialogue, characters you dont care about",2026-12-02T00:00:00Z
+CLAUDE-draft,537a21af75c4,1693980,Dead Space,story_seed,1,1,0,0,terrible performance on a powerful PC; characters insanely dull,2026-12-02T00:00:00Z
+CLAUDE-draft,213a7f2c37f6,1680880,Forspoken,story_seed,0,1,0,0,story is meh so far (hedged by interesting),2026-12-02T00:00:00Z
+CLAUDE-draft,a1950ad0d979,1627720,Lies of P,random,1,1,0,0,very bad stutters after chapter 1; story and dialogue very weak,2026-12-02T00:00:00Z
+CLAUDE-draft,d99b6ba7d925,1496790,Gotham Knights,random,0,0,0,0,no Rocksteady game but good for what it is,2026-12-02T00:00:00Z
+CLAUDE-draft,e7776f180d6b,1693980,Dead Space,perf_seed,1,0,0,0,"performance gets worse every session, traversal stutters",2026-12-02T00:00:00Z
+CLAUDE-draft,5c727ecbdbdd,1496790,Gotham Knights,random,0,1,0,0,"writing is weak, CW vibe",2026-12-02T00:00:00Z
+CLAUDE-draft,abf0d03c9dbe,315210,Suicide Squad: Kill the Justice League,random,0,1,0,0,"writing and dialogue incredibly cringe, annoying characters",2026-12-02T00:00:00Z
+CLAUDE-draft,a0648d8345b3,315210,Suicide Squad: Kill the Justice League,story_seed,0,1,0,0,"story is the biggest issue, no character development, dialogue mid",2026-12-02T00:00:00Z
+CLAUDE-draft,62f8a2ede8ab,1544020,The Callisto Protocol™,perf_seed,0,0,0,0,"BORDERLINE dismissive plot summary and expected more, bland without naming an element",2026-12-02T00:00:00Z
+CLAUDE-draft,15583e6178c9,1496790,Gotham Knights,story_seed,0,0,0,0,"slightly worse Arkham gameplay, says the story is ok",2026-12-02T00:00:00Z
+CLAUDE-draft,36639a666e14,1627720,Lies of P,perf_seed,0,1,0,0,"plot a hollow shell, pushes a deep story but characters have no expression, meaningless endings",2026-12-02T00:00:00Z
+CLAUDE-draft,0fb55fcf23fa,1680880,Forspoken,perf_seed,0,0,0,0,"zero issues, runs great",2026-12-02T00:00:00Z
+CLAUDE-draft,1e1994b630ac,1544020,The Callisto Protocol™,random,1,0,0,0,15 fps in cutscenes on a 4060 Ti,2026-12-02T00:00:00Z
+CLAUDE-draft,91f151648370,1282100,REMNANT II®,story_seed,0,0,0,0,"BORDERLINE main story was alright and DLCs kinda meh, faint praise",2026-12-02T00:00:00Z
+CLAUDE-draft,24dc5987f299,1627720,Lies of P,story_seed,0,1,0,0,thin plot and weak premise; the unreal engine remark names no technical fault,2026-12-02T00:00:00Z
+CLAUDE-draft,687a0ef8057b,1496790,Gotham Knights,story_seed,0,1,0,0,batman killing himself in the first 5 minutes called a disgrace to the character,2026-12-02T00:00:00Z
+CLAUDE-draft,d6490ea4989d,1627720,Lies of P,perf_seed,0,0,0,0,"never crashed or hit a bug, writing 10/10",2026-12-02T00:00:00Z
+CLAUDE-draft,b34653290a53,1282100,REMNANT II®,random,0,1,0,0,"story writing weaker than Remnant 1, skip every cutscene",2026-12-02T00:00:00Z
+CLAUDE-draft,612bb3b77b1a,1496790,Gotham Knights,story_seed,1,0,0,0,"crap optimization, will randomly crash your PC; says the story is ok",2026-12-02T00:00:00Z
+CLAUDE-draft,e02ce5ca3b21,1496790,Gotham Knights,story_seed,0,0,0,0,no Arkham but fun,2026-12-02T00:00:00Z
+CLAUDE-draft,1f56c1314efd,1693980,Dead Space,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,c0d2100331fb,1496790,Gotham Knights,story_seed,0,0,0,0,"two-player campaign co-op cap, design",2026-12-02T00:00:00Z
+CLAUDE-draft,1113518ac51b,1282100,REMNANT II®,story_seed,0,0,0,0,"says the story isnt the focus, no fault asserted",2026-12-02T00:00:00Z
+CLAUDE-draft,639028bea426,1627720,Lies of P,story_seed,0,1,0,0,"story uninteresting and over-explained, Gemini the worst companion",2026-12-02T00:00:00Z
+CLAUDE-draft,6fc7fc8eab1e,1544020,The Callisto Protocol™,random,1,0,0,0,"save gone at the very end, no continue button, cannot load",2026-12-02T00:00:00Z
+CLAUDE-draft,90790f469ff3,1282100,REMNANT II®,perf_seed,1,0,0,0,"still runs like ass, garbage optimization, low gpu use at 40-59fps",2026-12-02T00:00:00Z
+CLAUDE-draft,78bc488a7a59,1282100,REMNANT II®,story_seed,0,1,0,0,"storytelling terrible, NPCs forgettable and badly developed",2026-12-02T00:00:00Z
+CLAUDE-draft,7858f9f5a927,1693980,Dead Space,random,1,0,0,0,"textures never stream properly, audio issues, refunded",2026-12-02T00:00:00Z
+CLAUDE-draft,05e10b02ddf1,1680880,Forspoken,random,0,1,0,0,most characters around the MC arent special (hedged); the issues he names are vague,2026-12-02T00:00:00Z
+CLAUDE-draft,d2d8f8b1457b,1680880,Forspoken,random,1,0,0,0,game wont even boot up now,2026-12-02T00:00:00Z
+CLAUDE-draft,6b1ee9ea2cfa,1627720,Lies of P,perf_seed,1,0,0,0,needs third-party mods for adequate performance,2026-12-02T00:00:00Z
+CLAUDE-draft,fc4bd20ede64,1627720,Lies of P,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,34306b32ee9c,1496790,Gotham Knights,random,0,0,0,0,"crap controls, unsmooth fighting, slow traversal; design not technical",2026-12-02T00:00:00Z
+CLAUDE-draft,c72c39d5f804,315210,Suicide Squad: Kill the Justice League,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,4db1b767c785,1680880,Forspoken,perf_seed,1,0,0,0,got a crash while changing settings,2026-12-02T00:00:00Z
+CLAUDE-draft,a9c6157a0c2e,1544020,The Callisto Protocol™,perf_seed,1,0,0,0,"controls are sometimes buggy, movement sluggish",2026-12-02T00:00:00Z
+CLAUDE-draft,993bd325a75b,1496790,Gotham Knights,random,1,1,0,0,technical issues among the faults; story slow and uninspiring,2026-12-02T00:00:00Z
+CLAUDE-draft,c819f0e15242,315210,Suicide Squad: Kill the Justice League,perf_seed,1,0,0,0,had his fair share of bugs,2026-12-02T00:00:00Z
+CLAUDE-draft,31edd16a5d08,1693980,Dead Space,perf_seed,1,0,0,0,"traversal stutter, needs ReBAR and upscaling to be playable",2026-12-02T00:00:00Z
+CLAUDE-draft,a51f17c38caa,1627720,Lies of P,random,0,0,0,0,in-game quote and a joke,2026-12-02T00:00:00Z
+CLAUDE-draft,a935b18130d1,1627720,Lies of P,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,f6b1ede2d872,1282100,REMNANT II®,random,0,0,0,0,"long start excused as organic growth, story called great",2026-12-02T00:00:00Z
+CLAUDE-draft,c738124a1095,1282100,REMNANT II®,story_seed,0,1,0,0,"main story super bland, easy to ignore or skip",2026-12-02T00:00:00Z
+CLAUDE-draft,0953a4beb55f,315210,Suicide Squad: Kill the Justice League,perf_seed,1,0,0,0,"memory leaks, cutscenes bug out with characters vanishing, keyboard turns off",2026-12-02T00:00:00Z
+CLAUDE-draft,62f7efb3ecb6,1544020,The Callisto Protocol™,random,0,0,0,0,"small game and a rip off, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,1f7894593875,1693980,Dead Space,random,0,0,0,0,"final boss design faulted as balloon popping, gameplay not narrative",2026-12-02T00:00:00Z
+CLAUDE-draft,55c3a45f5c84,1680880,Forspoken,perf_seed,1,0,0,0,there is indeed fps drops (hedged with self-blame),2026-12-02T00:00:00Z
+CLAUDE-draft,beac61599913,1496790,Gotham Knights,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,33e32a15f69e,315210,Suicide Squad: Kill the Justice League,random,0,0,0,1,"keyboard mash, no content",2026-12-02T00:00:00Z
+CLAUDE-draft,be176775c54f,1496790,Gotham Knights,random,0,0,0,0,"4/10 comparative rating, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,a2e995ef8f02,1693980,Dead Space,random,1,0,0,0,stutters a lot; lost immersion and dumb enemies are not perf,2026-12-02T00:00:00Z
+CLAUDE-draft,6e5e4936b640,315210,Suicide Squad: Kill the Justice League,random,0,0,0,0,"repetitive enemies and quests, says the story is good",2026-12-02T00:00:00Z
+CLAUDE-draft,2a478f8db29c,315210,Suicide Squad: Kill the Justice League,random,0,0,0,0,praise with a co-op anecdote,2026-12-02T00:00:00Z
+CLAUDE-draft,1b5ffcd78c11,1282100,REMNANT II®,perf_seed,0,0,0,0,"advises tweaking settings and vsync, no bad running asserted",2026-12-02T00:00:00Z
+CLAUDE-draft,575144458dd4,1544020,The Callisto Protocol™,random,0,0,0,0,"repeated difficulty sections, gameplay; story called great",2026-12-02T00:00:00Z
+CLAUDE-draft,ac35c01d9f99,1544020,The Callisto Protocol™,random,0,0,0,0,"too derivative, says it runs well and looks incredible",2026-12-02T00:00:00Z
+CLAUDE-draft,271055ce172e,1496790,Gotham Knights,perf_seed,0,1,0,0,story very mid then the ending goes straight to cringe,2026-12-02T00:00:00Z
+CLAUDE-draft,928e7e003f37,1680880,Forspoken,perf_seed,1,1,0,0,awful graphics performance; calls the story woke trash,2026-12-02T00:00:00Z
+CLAUDE-draft,2f8578d6d5f4,1496790,Gotham Knights,random,0,0,0,0,"crude one-line dismissal, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,0e370237eb3b,1693980,Dead Space,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,10e944524a0a,1282100,REMNANT II®,story_seed,1,1,0,0,"unplayable framerate on a 3050 at potato preset, refunded once; story meh",2026-12-02T00:00:00Z
+CLAUDE-draft,07df61c85007,1282100,REMNANT II®,random,0,0,0,0,"stiff AI voice lines is delivery; praises the lore answers, confusing navigation is design",2026-12-02T00:00:00Z
+CLAUDE-draft,fa8cbe34fe49,315210,Suicide Squad: Kill the Justice League,random,0,0,0,0,"crude dismissal, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,3e50f80b84fe,1544020,The Callisto Protocol™,perf_seed,1,0,0,0,"framerate toast on an i9 and 3080, unplayable, launch bugs unfixed",2026-12-02T00:00:00Z
+CLAUDE-draft,a7d35ad730c0,315210,Suicide Squad: Kill the Justice League,random,0,0,0,0,"crude dismissal, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,45f2fdccfb61,1627720,Lies of P,random,0,0,0,0,"clunky, badly telegraphed attacks plus a genAI objection",2026-12-02T00:00:00Z
+CLAUDE-draft,9b14a801c787,315210,Suicide Squad: Kill the Justice League,story_seed,0,0,0,0,"calls the dc story nice, repetitive farming is gameplay",2026-12-02T00:00:00Z
+CLAUDE-draft,24608e46ed5f,1544020,The Callisto Protocol™,story_seed,0,0,0,0,dull vent crawling and dragging pacing are gameplay; bobble-head bug called funny; buys it for the story,2026-12-02T00:00:00Z
+CLAUDE-draft,754bf918be44,1544020,The Callisto Protocol™,random,0,0,0,0,"far from good and a Dead Space ripoff, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,bb8be93275de,1544020,The Callisto Protocol™,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,a213062f9530,1627720,Lies of P,random,0,0,0,0,"fable arts, build speed and boss phases, gameplay",2026-12-02T00:00:00Z
+CLAUDE-draft,05e06ac12542,1282100,REMNANT II®,perf_seed,1,0,0,0,"pretty buggy, glitchy and laggy on PC",2026-12-02T00:00:00Z
+CLAUDE-draft,9b314d1da724,1680880,Forspoken,perf_seed,0,0,0,0,"no keyboard walk button, a control gap not a technical fault",2026-12-02T00:00:00Z
+CLAUDE-draft,e4713a51bdb9,1282100,REMNANT II®,random,0,0,0,0,"puzzles, enemy design, item and boss build-locking; technically means strictly speaking here",2026-12-02T00:00:00Z
+CLAUDE-draft,1aa7e8997922,1693980,Dead Space,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,516ab22a426f,315210,Suicide Squad: Kill the Justice League,perf_seed,0,1,0,0,deadshots race retconned by lazy writing; says it runs pretty smoothly,2026-12-02T00:00:00Z
+CLAUDE-draft,dd3c87dbf049,1627720,Lies of P,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,9219abaf0796,1282100,REMNANT II®,random,0,1,0,0,calls the story woke slop while saying gameplay is good,2026-12-02T00:00:00Z
+CLAUDE-draft,a88ee9c29eed,1627720,Lies of P,random,0,0,0,0,"objects to undisclosed AI assets, praises the story",2026-12-02T00:00:00Z
+CLAUDE-draft,8799918d50a7,315210,Suicide Squad: Kill the Justice League,perf_seed,1,1,0,0,filled with bugs including achievement-breaking ones; story cringe and boring,2026-12-02T00:00:00Z
+CLAUDE-draft,6a0de0e66b04,1680880,Forspoken,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,c80b8a501fe3,1282100,REMNANT II®,random,0,0,0,0,"BORDERLINE directional audio only in the left ear, an implementation fault not bad running",2026-12-02T00:00:00Z
+CLAUDE-draft,4c11ce8da2d7,1627720,Lies of P,perf_seed,0,0,0,0,calls PC optimization exceptional,2026-12-02T00:00:00Z
+CLAUDE-draft,b2789fee7ae6,1680880,Forspoken,story_seed,0,1,0,0,"writing a bit off and cringe, story and interactions 3/10",2026-12-02T00:00:00Z
+CLAUDE-draft,7b95652b249d,1544020,The Callisto Protocol™,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,3039eeca8172,315210,Suicide Squad: Kill the Justice League,story_seed,0,0,0,0,"basic short missions and clunky mechanics, gameplay",2026-12-02T00:00:00Z
+CLAUDE-draft,b9985b856b2d,1496790,Gotham Knights,random,0,0,0,0,vague issues here and there; hit or miss voice acting is delivery,2026-12-02T00:00:00Z
+CLAUDE-draft,319b969414ae,1282100,REMNANT II®,random,0,0,0,0,"neutral description, no fault asserted",2026-12-02T00:00:00Z
+CLAUDE-draft,41247fca2d1b,315210,Suicide Squad: Kill the Justice League,story_seed,0,1,0,0,the ending the dlc adds is pointless,2026-12-02T00:00:00Z
+CLAUDE-draft,bb56359ad4ef,1282100,REMNANT II®,story_seed,0,0,0,0,"slow movement, punishing death, unguessable secrets, design",2026-12-02T00:00:00Z
+CLAUDE-draft,a98e9c29a5cb,1496790,Gotham Knights,random,0,0,0,0,"clunky movement, pleasantly surprised otherwise",2026-12-02T00:00:00Z
+CLAUDE-draft,20e03f58608d,1693980,Dead Space,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,fc0254ea32c9,1282100,REMNANT II®,random,0,0,0,0,nonsense joke about the in-game windows,2026-12-02T00:00:00Z
+CLAUDE-draft,f11e021a1d1b,1693980,Dead Space,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,2b063b7e5bb9,315210,Suicide Squad: Kill the Justice League,random,1,0,0,0,"shuts down while signing in to WB services, cannot run it at all",2026-12-02T00:00:00Z
+CLAUDE-draft,0675ed6a0bb9,1680880,Forspoken,story_seed,0,1,0,0,the dialogue is quite terrible,2026-12-02T00:00:00Z
+CLAUDE-draft,b00d9791eee4,1496790,Gotham Knights,perf_seed,1,0,0,0,"terrible optimization, severe frame drops across gotham",2026-12-02T00:00:00Z
+CLAUDE-draft,cb9136d4b6d1,315210,Suicide Squad: Kill the Justice League,story_seed,0,0,0,0,praise including good writing,2026-12-02T00:00:00Z
+CLAUDE-draft,46640dfe5232,1496790,Gotham Knights,random,0,1,0,0,everyone turned into a comic relief character,2026-12-02T00:00:00Z
+CLAUDE-draft,54bb7209a338,1496790,Gotham Knights,perf_seed,0,1,0,0,writing kinda meh sometimes and a disappointing ending; says basically no performance issues,2026-12-02T00:00:00Z
+CLAUDE-draft,bdd8566a2765,1693980,Dead Space,random,1,0,0,0,"stutters nonstop, no setting fixes it",2026-12-02T00:00:00Z
+CLAUDE-draft,f19b11487ae6,1544020,The Callisto Protocol™,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,3f2bc23b7444,1680880,Forspoken,story_seed,1,0,0,0,"menus take forever to load, game breaking at times; exposition lock-ins are delivery",2026-12-02T00:00:00Z
+CLAUDE-draft,7d2c55d38dcc,1627720,Lies of P,random,0,0,0,0,"movement, enemy design and the boss kill mechanic, gameplay",2026-12-02T00:00:00Z
+CLAUDE-draft,1becd2baf0c0,1282100,REMNANT II®,random,0,1,0,0,the story is rather cliche (hedged by good voice acting),2026-12-02T00:00:00Z
+CLAUDE-draft,ef5ea88c76f7,315210,Suicide Squad: Kill the Justice League,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,499f704df09c,1680880,Forspoken,perf_seed,0,1,0,0,"story is a bit short, side quests elongated and poorly executed; says it runs butter smooth",2026-12-02T00:00:00Z
+CLAUDE-draft,41b4c8e578e3,1693980,Dead Space,perf_seed,1,0,0,0,has some performance issues still on PC,2026-12-02T00:00:00Z
+CLAUDE-draft,b132a10d8663,1627720,Lies of P,random,0,1,0,0,"story poorly presented, localisation horrible, dialogue stiff",2026-12-02T00:00:00Z
+CLAUDE-draft,32dc900e4d02,315210,Suicide Squad: Kill the Justice League,random,1,0,0,0,"cross progression is buggy, achievements dont upload",2026-12-02T00:00:00Z
+CLAUDE-draft,f80d2958eb3a,1680880,Forspoken,random,0,1,0,0,"story somewhat good but could have been better, never got invested",2026-12-02T00:00:00Z
+CLAUDE-draft,7332cc7a2338,1627720,Lies of P,perf_seed,0,0,0,0,"BORDERLINE difficulty rant, the 30fps i-frame line is a sarcastic aside",2026-12-02T00:00:00Z
+CLAUDE-draft,e2b338ae27bc,315210,Suicide Squad: Kill the Justice League,story_seed,0,1,0,0,"the story is way too short, missions feel like filler",2026-12-02T00:00:00Z
+CLAUDE-draft,e1288ab46e04,1693980,Dead Space,random,0,0,0,0,"slow and boring walking simulator, generic",2026-12-02T00:00:00Z
+CLAUDE-draft,98eb3e55cfd8,1693980,Dead Space,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,88dd73ac8e44,1693980,Dead Space,perf_seed,1,0,0,0,notoriously bad performance,2026-12-02T00:00:00Z
+CLAUDE-draft,4acd0c4886ac,1282100,REMNANT II®,perf_seed,0,0,0,0,"runs great on both his PCs, story intriguing",2026-12-02T00:00:00Z
+CLAUDE-draft,4ad6d13aa4b4,315210,Suicide Squad: Kill the Justice League,random,1,0,0,0,kicked out with lost connection to server after sleep,2026-12-02T00:00:00Z
+CLAUDE-draft,4729874617c6,1680880,Forspoken,random,0,0,0,0,"repetitive with little enemy variety, gameplay",2026-12-02T00:00:00Z
+CLAUDE-draft,979392bc0476,315210,Suicide Squad: Kill the Justice League,story_seed,0,1,0,0,faults the plot for killing off arkham batman,2026-12-02T00:00:00Z
+CLAUDE-draft,a444bbd4dbbe,1544020,The Callisto Protocol™,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,a24d8c468fe2,1693980,Dead Space,story_seed,0,0,0,0,"too many quarantine encounters and a drawn-out final stretch, encounter design",2026-12-02T00:00:00Z
+CLAUDE-draft,1068e4a5f0f9,315210,Suicide Squad: Kill the Justice League,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,fbe0e0eb59f4,1544020,The Callisto Protocol™,perf_seed,1,0,0,0,still has a few bugs at times; story great,2026-12-02T00:00:00Z
+CLAUDE-draft,704c018bdcc6,315210,Suicide Squad: Kill the Justice League,story_seed,1,0,0,0,terrible performance and memory use,2026-12-02T00:00:00Z
+CLAUDE-draft,c3355e8caabe,1680880,Forspoken,random,0,1,0,0,"lazily written predictable story, cringe dialogue, unlikable main character",2026-12-02T00:00:00Z
+CLAUDE-draft,f95b6478c226,1496790,Gotham Knights,perf_seed,1,0,0,0,"inconsistent performance, frame drops and lag, co-op disconnects; story praised",2026-12-02T00:00:00Z
+CLAUDE-draft,09703dfcc641,1680880,Forspoken,story_seed,0,1,0,0,"new york storyline a slow-burn scripted mess, story has its issues",2026-12-02T00:00:00Z
+CLAUDE-draft,7d3ff6746da6,1693980,Dead Space,random,1,0,0,0,"v-sync isnt working, a broken graphics feature",2026-12-02T00:00:00Z
+CLAUDE-draft,ee92083b1652,1496790,Gotham Knights,random,0,0,0,0,"comparative flop verdict, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,f3505b54fdb8,1627720,Lies of P,story_seed,0,1,0,0,"almost no real story told by characters or gameplay, notes-only storytelling",2026-12-02T00:00:00Z
+CLAUDE-draft,fbbcd785ab57,1627720,Lies of P,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,f7fbb5241828,315210,Suicide Squad: Kill the Justice League,perf_seed,1,1,0,0,"visual bugs forced a deck restart, occasional frame drops; ending a letdown, abrupt deaths",2026-12-02T00:00:00Z
+CLAUDE-draft,84fc054871c2,1693980,Dead Space,story_seed,0,0,0,0,"different acting style noted without fault, NPC scares praised",2026-12-02T00:00:00Z
+CLAUDE-draft,c8a055c75708,1680880,Forspoken,random,1,1,0,0,"truly terrible performance, freezing and crashing; endless unskippable cutscenes and an unengaging story",2026-12-02T00:00:00Z
+CLAUDE-draft,5edffc29fe94,1544020,The Callisto Protocol™,perf_seed,1,0,0,0,has issues with fps still,2026-12-02T00:00:00Z
+CLAUDE-draft,f3e5feb906f9,1282100,REMNANT II®,random,0,0,0,0,BORDERLINE boss grind rant plus a warning you need a high spec pc,2026-12-02T00:00:00Z
+CLAUDE-draft,45b709d13c2a,1627720,Lies of P,story_seed,0,0,0,0,"calls the world and story unique, linearity cuts both ways",2026-12-02T00:00:00Z
+CLAUDE-draft,704580d740bd,1680880,Forspoken,story_seed,0,1,0,0,"the dialog and story writing isnt good at all, fairly poor",2026-12-02T00:00:00Z
+CLAUDE-draft,137a8bd159c0,1282100,REMNANT II®,perf_seed,1,0,0,0,keeps crashing constantly two years after release,2026-12-02T00:00:00Z
+CLAUDE-draft,94b84ca27cb4,315210,Suicide Squad: Kill the Justice League,random,0,1,0,0,the ending felt a bit weak and surprised him by arriving,2026-12-02T00:00:00Z
+CLAUDE-draft,9efb7971bf3b,1496790,Gotham Knights,random,0,0,0,0,"cutscene bug was back at launch, clunky combat and grappling are design",2026-12-02T00:00:00Z
+CLAUDE-draft,4eb174f277cc,1496790,Gotham Knights,perf_seed,0,0,0,0,"snooze fest, traversal put him to sleep",2026-12-02T00:00:00Z
+CLAUDE-draft,400b9f32edcb,1282100,REMNANT II®,random,0,1,0,0,faults how the women soldiers are written in the story,2026-12-02T00:00:00Z
+CLAUDE-draft,45ca0a2a3fd1,1627720,Lies of P,random,0,0,0,0,"praise, only gripe is linearity",2026-12-02T00:00:00Z
+CLAUDE-draft,02a762c3c453,1282100,REMNANT II®,perf_seed,1,0,0,0,"runs like poop, huge stutters and frame drops on lowest settings",2026-12-02T00:00:00Z
+CLAUDE-draft,89935cc66863,1680880,Forspoken,random,0,0,0,0,too many cutscenes but says the story is good,2026-12-02T00:00:00Z
+CLAUDE-draft,d514b47e3129,1544020,The Callisto Protocol™,story_seed,1,0,0,0,"forces upscaling and still looks soft, dodge doesnt always work",2026-12-02T00:00:00Z
+CLAUDE-draft,4e047a448459,1544020,The Callisto Protocol™,perf_seed,1,0,0,0,"full of bugs, stuck on a corpse, constant stuttering",2026-12-02T00:00:00Z
+CLAUDE-draft,1fba1fe59df4,315210,Suicide Squad: Kill the Justice League,random,0,0,0,0,repetitive missions and samey characters; story called entertaining,2026-12-02T00:00:00Z
+CLAUDE-draft,e4e09ae3208a,1282100,REMNANT II®,story_seed,0,0,0,0,reports no bugs or issues in 30 hours,2026-12-02T00:00:00Z
+CLAUDE-draft,6a6cf10d6c69,1680880,Forspoken,random,1,1,0,0,"slow loading notices and black screens between pop-ups; cringe writing, uninteresting commentary",2026-12-02T00:00:00Z
+CLAUDE-draft,741f72eea7a6,1544020,The Callisto Protocol™,story_seed,1,1,0,0,graphics were a bit buggy in parts; story good overall but very predictable,2026-12-02T00:00:00Z
+CLAUDE-draft,ef737a9091dd,1496790,Gotham Knights,story_seed,0,1,0,0,"characters dont act like themselves, grief skipped, no emotional weight",2026-12-02T00:00:00Z
+CLAUDE-draft,c184f742967c,1693980,Dead Space,perf_seed,0,0,0,0,"only one bug in the whole playthrough, told fondly",2026-12-02T00:00:00Z
+CLAUDE-draft,e6c704d8e29f,1496790,Gotham Knights,perf_seed,1,0,0,0,cutscenes freeze and skip on his machine,2026-12-02T00:00:00Z
+CLAUDE-draft,247853feaabc,315210,Suicide Squad: Kill the Justice League,perf_seed,0,0,0,0,says the story is okay and he doesnt care about stories; repetition is gameplay,2026-12-02T00:00:00Z
+CLAUDE-draft,328c25c182d5,1544020,The Callisto Protocol™,random,0,0,0,0,"fun game, couldnt beat the final boss",2026-12-02T00:00:00Z
+CLAUDE-draft,91e8f126420e,1680880,Forspoken,perf_seed,1,0,0,0,"the game is very broken, many mechanics need fixing",2026-12-02T00:00:00Z
+CLAUDE-draft,f9ca4e4a6856,1693980,Dead Space,story_seed,0,1,0,0,"one dimensional cliche characters, weak predictable trite story; BORDERLINE kinesis item behaviour read as design",2026-12-02T00:00:00Z
+CLAUDE-draft,abf4588474b9,1544020,The Callisto Protocol™,random,0,1,0,0,the story had some holes,2026-12-02T00:00:00Z
+CLAUDE-draft,9d72c81f1c32,1544020,The Callisto Protocol™,story_seed,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,f532de78b801,1544020,The Callisto Protocol™,random,0,1,0,0,predictable story,2026-12-02T00:00:00Z
+CLAUDE-draft,61a365e1aa8d,315210,Suicide Squad: Kill the Justice League,random,0,0,0,0,"BORDERLINE faults the shift away from story-driven design, not the narrative itself",2026-12-02T00:00:00Z
+CLAUDE-draft,f7b58c915b16,1544020,The Callisto Protocol™,perf_seed,1,0,0,0,bad optimisation,2026-12-02T00:00:00Z
+CLAUDE-draft,163e3949335f,1680880,Forspoken,perf_seed,1,0,0,0,the in-menu map blacks out for several seconds before loading,2026-12-02T00:00:00Z
+CLAUDE-draft,a011a7f73e33,1680880,Forspoken,story_seed,0,1,0,0,"poor dialogue, uninteresting protagonist, bad writing",2026-12-02T00:00:00Z
+CLAUDE-draft,c5d4f5d10edb,315210,Suicide Squad: Kill the Justice League,perf_seed,0,0,0,0,"worries about future server shutdown, hypothetical",2026-12-02T00:00:00Z
+CLAUDE-draft,b002a152d5ca,1282100,REMNANT II®,story_seed,1,0,0,0,better graphics at the cost of much worse performance,2026-12-02T00:00:00Z
+CLAUDE-draft,f227fa08485a,1680880,Forspoken,perf_seed,1,1,0,0,his 4090 works way too hard for what it renders; story too much of a cliche,2026-12-02T00:00:00Z
+CLAUDE-draft,fa93588b8c8b,1544020,The Callisto Protocol™,random,0,0,0,0,"BORDERLINE says you need a fat card, runs fine on his 4080",2026-12-02T00:00:00Z
+CLAUDE-draft,80f184ae9527,1627720,Lies of P,perf_seed,0,0,0,0,"no frame rate issues or crashes, ran smoothly",2026-12-02T00:00:00Z
+CLAUDE-draft,2060c6cc32f0,1282100,REMNANT II®,random,0,0,0,0,"BORDERLINE short if you only do the story, plus boss design; length not narrative quality",2026-12-02T00:00:00Z
+CLAUDE-draft,c130fd431059,1282100,REMNANT II®,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,2ad2bb894db6,1680880,Forspoken,perf_seed,1,0,0,0,fps drops every second and textures still dont load,2026-12-02T00:00:00Z
+CLAUDE-draft,df6890896be0,1680880,Forspoken,random,0,1,0,0,end-game exposition dump that should have been drip fed,2026-12-02T00:00:00Z
+CLAUDE-draft,787aee05317e,1627720,Lies of P,random,0,0,0,0,"later stages bog-standard with little flair, level design",2026-12-02T00:00:00Z
+CLAUDE-draft,ad042f34dab2,1680880,Forspoken,random,1,0,0,0,loading times break the flow unless you have a good computer,2026-12-02T00:00:00Z
+CLAUDE-draft,021f3e012c0a,1693980,Dead Space,random,1,0,0,0,"a stuttery mess, unplayable for him",2026-12-02T00:00:00Z
+CLAUDE-draft,3172d6e274e2,1693980,Dead Space,random,0,0,0,0,praise,2026-12-02T00:00:00Z
+CLAUDE-draft,21c75827f832,1680880,Forspoken,random,1,0,0,0,"10/10 if you have the specs to run it (you wont), mocks the demands",2026-12-02T00:00:00Z
+CLAUDE-draft,c9e8b407f5cc,1680880,Forspoken,perf_seed,1,0,0,0,"stutters from the start, refunded, sarcastic thanks for the optimization",2026-12-02T00:00:00Z
+CLAUDE-draft,ede28f5eb5f9,1496790,Gotham Knights,random,0,0,0,0,"says the story is good, faults the combat loop",2026-12-02T00:00:00Z
+CLAUDE-draft,021ea3861f8f,1693980,Dead Space,random,0,0,0,0,"didnt need a remake, nothing named",2026-12-02T00:00:00Z
+CLAUDE-draft,bb18dc091372,315210,Suicide Squad: Kill the Justice League,story_seed,0,1,0,0,awful story and side characters,2026-12-02T00:00:00Z
+CLAUDE-draft,cc27db32f833,1680880,Forspoken,story_seed,0,1,0,0,the story is terrible and the writing worse,2026-12-02T00:00:00Z
+CLAUDE-draft,b95987b5aaa4,1627720,Lies of P,story_seed,0,1,0,0,"the story could have been developed further (hedged, otherwise good)",2026-12-02T00:00:00Z
+CLAUDE-draft,f9f04562ffa8,1496790,Gotham Knights,random,0,0,0,0,praise,2026-12-02T00:00:00Z

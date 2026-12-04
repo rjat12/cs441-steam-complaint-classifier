@@ -47,6 +47,10 @@ input[type=text]{font:inherit;background:var(--bg);color:var(--ink);border:1px s
 .codebook{font-size:13px;color:var(--muted);margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
 .codebook b{color:var(--ink)}
 .hide{display:none}
+.draftbar{font-size:12.5px;border:1px dashed var(--line);border-radius:8px;padding:7px 11px;
+  margin-bottom:12px;color:var(--muted)}
+.draftbar b{color:var(--ink)}
+.draftbar.changed{border-style:solid;border-color:var(--story);color:var(--story)}
 </style>
 
 <div class="wrap">
@@ -58,6 +62,8 @@ input[type=text]{font:inherit;background:var(--bg);color:var(--ink);border:1px s
       <input type="text" id="who" placeholder="A1" autocomplete="off"></label>
     <label>Pool file (<code>data/pool/*_pool.jsonl</code>)<br>
       <input type="file" id="file" accept=".jsonl,.json,.csv"></label>
+    <label>Draft labels CSV (optional) — pre-fills each item so you confirm or correct<br>
+      <input type="file" id="draftfile" accept=".csv"></label>
     <label>Limit to first N items (blank = all; use e.g. 200 for the double-labelled subset)<br>
       <input type="text" id="limit" placeholder="" inputmode="numeric"></label>
     <div><button id="start">Start</button></div>
@@ -86,6 +92,7 @@ input[type=text]{font:inherit;background:var(--bg);color:var(--ink);border:1px s
   <div id="app" class="hide">
     <div class="card">
       <div class="meta" id="meta"></div>
+      <div id="draftbar" class="draftbar hide"></div>
       <div class="review" id="review"></div>
       <div class="btns">
         <button data-k="perf">performance complaint<kbd>P</kbd></button>
@@ -108,7 +115,7 @@ input[type=text]{font:inherit;background:var(--bg);color:var(--ink);border:1px s
 </div>
 
 <script>
-const S = {items:[], i:0, who:"", ann:{}, key:""};
+const S = {items:[], i:0, who:"", ann:{}, key:"", draft:{}};
 const $ = s => document.querySelector(s);
 
 function save(){ try{ localStorage.setItem(S.key, JSON.stringify(S.ann)); }catch(e){} }
@@ -135,7 +142,12 @@ function parseCsv(text){
 function cur(){ return S.items[S.i]; }
 function rec(){
   const id = cur().item_id;
-  if(!S.ann[id]) S.ann[id] = {perf:0, story:0, unsure:0, offtopic:0, notes:"", seen:0};
+  if(!S.ann[id]){
+    const d = S.draft[id];
+    S.ann[id] = d ? {perf:+d.perf||0, story:+d.story||0, unsure:0, offtopic:+d.offtopic||0,
+                     notes:"", seen:0}
+                  : {perf:0, story:0, unsure:0, offtopic:0, notes:"", seen:0};
+  }
   return S.ann[id];
 }
 
@@ -152,11 +164,31 @@ function render(){
   $("#review").textContent = it.review || "";
   $("#review").scrollTop = 0;
   for(const b of document.querySelectorAll("button[data-k]")) b.classList.toggle("on", !!r[b.dataset.k]);
+  const d = S.draft[it.item_id];
+  const bar = $("#draftbar");
+  if(d){
+    const changed = (+d.perf||0) !== r.perf || (+d.story||0) !== r.story;
+    bar.classList.remove("hide");
+    bar.classList.toggle("changed", changed);
+    bar.innerHTML = changed
+      ? `you changed this — draft said <b>${lab(+d.perf, +d.story)}</b>, you say <b>${lab(r.perf, r.story)}</b>`
+      : `draft label: <b>${lab(+d.perf, +d.story)}</b> — confirm with <b>Enter</b> or correct it first`;
+  } else bar.classList.add("hide");
   $("#notes").value = r.notes || "";
   const done = Object.values(S.ann).filter(a=>a.seen).length;
   $("#progfill").style.width = (100*done/S.items.length).toFixed(1)+"%";
-  $("#status").textContent = `${done} of ${S.items.length} labelled · annotator ${S.who} · saved locally`;
+  let moved = 0, checked = 0;
+  for(const it of S.items){
+    const a=S.ann[it.item_id], d=S.draft[it.item_id];
+    if(!a||!a.seen||!d) continue;
+    checked++;
+    if((+d.perf||0)!==a.perf || (+d.story||0)!==a.story) moved++;
+  }
+  $("#status").textContent = `${done} of ${S.items.length} reviewed · annotator ${S.who}`
+    + (checked ? ` · corrected ${moved} of ${checked} draft labels (${Math.round(100*moved/checked)}%)` : "")
+    + " · saved locally";
 }
+function lab(p, s){ return p && s ? "both" : p ? "performance" : s ? "story" : "neither"; }
 function esc(s){ return String(s).replace(/[&<>]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
 
 function toggle(k){ const r=rec(); r[k]=r[k]?0:1; r.seen=1; save(); render(); }
@@ -191,6 +223,14 @@ $("#start").onclick=async()=>{
   const lim=parseInt($("#limit").value,10);
   if(!isNaN(lim) && lim>0) items=items.slice(0,lim);
   if(!items.length || !items[0].item_id) return alert("file has no item_id column");
+  const df=$("#draftfile").files[0];
+  S.draft={};
+  if(df){
+    for(const r of parseCsv(await df.text())){
+      if(r.item_id) S.draft[r.item_id]={perf:r.perf, story:r.story, offtopic:r.offtopic};
+    }
+    if(!Object.keys(S.draft).length) return alert("draft file has no item_id rows");
+  }
   S.items=items; S.who=who; S.key="ann:"+who+":"+f.name+":"+items.length;
   S.ann=load();
   const firstUnlabelled=items.findIndex(it=>!(S.ann[it.item_id]||{}).seen);
@@ -201,13 +241,16 @@ $("#start").onclick=async()=>{
 
 $("#export").onclick=()=>{
   const r0=rec(); r0.notes=$("#notes").value; save();
-  const head=["annotator","item_id","appid","game","stratum","perf","story","unsure","offtopic","notes","labeled_at"];
+  const head=["annotator","item_id","appid","game","stratum","perf","story","unsure","offtopic","draft_perf","draft_story","changed_draft","notes","labeled_at"];
   const now=new Date().toISOString();
   const lines=[head.join(",")];
   for(const it of S.items){
     const a=S.ann[it.item_id];
     if(!a || !a.seen) continue;
-    lines.push([S.who,it.item_id,it.appid,it.game,it.stratum||"",a.perf?1:0,a.story?1:0,a.unsure?1:0,a.offtopic?1:0,a.notes||"",now]
+    const d=S.draft[it.item_id];
+    const dp=d?(+d.perf?1:0):"", ds=d?(+d.story?1:0):"";
+    const ch=d?(((dp!==(a.perf?1:0))||(ds!==(a.story?1:0)))?1:0):"";
+    lines.push([S.who,it.item_id,it.appid,it.game,it.stratum||"",a.perf?1:0,a.story?1:0,a.unsure?1:0,a.offtopic?1:0,dp,ds,ch,a.notes||"",now]
       .map(v=>{ v=String(v); return /[",\n]/.test(v) ? '"'+v.replace(/"/g,'""')+'"' : v; }).join(","));
   }
   const blob=new Blob([lines.join("\n")+"\n"],{type:"text/csv"});

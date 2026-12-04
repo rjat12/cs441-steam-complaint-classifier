@@ -1,6 +1,5 @@
-# Colab / GPU extras (on top of requirements.txt) -- for the DistilBERT and
-# embedding models. Not installable on macOS system Python 3.9 without a wheel
-# for torch; run these in Colab.
+# Extras for the two neural models. These DO install on macOS system Python 3.9
+# (torch 2.8 ships arm64 wheels and uses Apple MPS); Colab already has torch.
 torch>=2.2
 transformers>=4.40
 sentence-transformers>=2.7
