@@ -153,13 +153,46 @@ decisions the first draft did not cover. The rules that recurred:
 >    text the way the drafter did may agree with the labels for the same wrong reason.
 >    §4 should be read as *agreement with a drafted label set*, not accuracy against
 >    truth.
-> 3. **49 items are flagged `BORDERLINE`** — reviews where the codebook genuinely admits
->    both readings. They are flagged rather than silently decided, and are where a human
->    reviewer should start.
+> 3. **51 items are flagged `BORDERLINE`** (40 in train/val, 11 in test) — reviews where
+>    the codebook genuinely admits both readings. They are flagged rather than silently
+>    decided, and are where a human reviewer should start.
 >
 > Because the codebook grew mid-pass, items labelled before a rule existed were not
 > systematically re-labelled; the codebook records where each rule was applied from.
 > Full detail in `docs/data_provenance.md`.
+
+**Blind human verification of the drafted test labels.** Consequence 1 above is
+addressable, and the machinery to address it is in the repo. `scripts/verify_labels.py`
+runs a blind human re-labelling pass over the 200-review test set: it never reads the
+draft store, and it hides the sampling stratum that the draft pass could see, so the
+human pass works from strictly less information than the drafts did. The queue is a
+uniform random permutation of the test set fixed at seed 441 and committed before any
+labelling (`reports/verify_queue.json`), so the sample cannot be chosen after the fact
+and any prefix of it remains a uniform random sample — the pass can stop at any point
+without biasing the estimate. The human labels are written under annotator id
+`HUMAN-verify` to a separate file, and exported in the standard schema so
+`src/agreement.py` reports them with no modification.
+
+`scripts/verify_agreement.py` then answers two separate questions. First, do the passes
+agree: per-label percent agreement and Cohen's kappa with a bootstrap CI, plus the 2×2
+confusion, which distinguishes *the drafts over-call this label* from *the drafts miss
+it* — a distinction a single agreement figure hides. Kappa is also reported separately on
+the 11 `BORDERLINE` test items and on the unflagged remainder, since the flagged items
+were flagged for being hard and mixing them in would understate the labels while
+excluding them would overstate them. Second, and more consequentially: every model's
+saved per-item test scores are re-scored against both label sets on identical rows using
+the frozen thresholds, with a bootstrap CI on the difference, and the model ranking under
+each label set is printed. Nothing is re-tuned — the question is how the frozen models
+score under corrected truth. The protocol, and how each possible outcome should be
+reported, is set out in `docs/label_verification.md`.
+
+> **[TODO — results of the verification pass.]** Fill in once `make vagree` has been run:
+> number of reviews re-labelled, per-label kappa with CI, the direction of any systematic
+> skew in the confusion, and whether the model ranking in §4 changes under the human
+> labels. If the kappa is moderate, state here that it bounds the macro-F1 any model
+> could be measured at on this test set, and connect that to the 0.80 target in §4.1. If
+> the ranking moves, the human labels become the reported ground truth and §4 is revised
+> accordingly.
 
 ### 2c. Evaluation design
 
@@ -490,7 +523,8 @@ Artefacts: `reports/model_comparison.csv` (§4.1), `reports/significance.json` (
 data with per-row annotator provenance).
 
 Supporting documents: `docs/data_provenance.md` (labelling disclosure in full),
-`docs/annotation_codebook.md`, `docs/sampling.md`, `docs/results.md`,
+`docs/annotation_codebook.md`, `docs/label_verification.md` (blind verification protocol),
+`docs/sampling.md`, `docs/results.md`,
 `docs/codebook_pilot.md`.
 
 ### Code and data

@@ -16,7 +16,7 @@ from the graded proposal and it is reported here rather than buried.
 | Annotator id in the data | `CLAUDE-draft` (column `annotators` in every split row) |
 | Independent second annotator | **none** |
 | Cohen's kappa | **not computed** — see below |
-| Items flagged `BORDERLINE` by the drafter | 49 (40 train/val, 9 test) |
+| Items flagged `BORDERLINE` by the drafter | 51 (40 train/val, 11 test) |
 | Items flagged `off-topic` | 6 of 1,700 (0.4%), kept with their labels |
 | Free-text note recorded | 1,525 of 1,700 items |
 
