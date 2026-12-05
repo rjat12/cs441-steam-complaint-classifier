@@ -1,12 +1,16 @@
 PY := ./.venv/bin/python
 
-.PHONY: setup gpu verify scrape pools agreement splits baseline distilbert embed perlabel ablate signif plots compare bundle smoke clean-smoke
+.PHONY: setup gpu verify scrape pools agreement vqueue vlabel vstatus vagree splits baseline distilbert embed perlabel ablate signif plots compare bundle smoke clean-smoke
 setup:      ; python3 -m venv .venv && ./.venv/bin/pip install -q -r requirements.txt
 gpu:        ; ./.venv/bin/pip install -q -r requirements-gpu.txt
 verify:     ; $(PY) -m src.verify_games
 scrape:     ; $(PY) -m src.scrape
 pools:      ; $(PY) -m src.sample --split train_val && $(PY) -m src.sample --split test
 agreement:  ; $(PY) -m src.agreement
+vqueue:     ; $(PY) scripts/verify_labels.py queue
+vlabel:     ; $(PY) scripts/verify_labels.py label
+vstatus:    ; $(PY) scripts/verify_labels.py status
+vagree:     ; $(PY) scripts/verify_labels.py build && $(PY) scripts/verify_agreement.py
 splits:     ; $(PY) -m src.build_splits
 baseline:   ; $(PY) -m src.baseline_tfidf
 distilbert: ; $(PY) -m src.distilbert_train
