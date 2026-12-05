@@ -584,9 +584,12 @@ Supporting documents: `docs/data_provenance.md` (labelling disclosure in full),
 
 ### Code and data
 
-- **Code:** [TODO — public repository URL. The report is not graded without this.]
-- **Data:** [TODO — link to `data/splits/` in the repo, or a release archive. The raw
-  scrape is reproducible with `make scrape`; `data/raw/` is git-ignored.]
+- **Code:** https://github.com/rjat12/cs441-steam-complaint-classifier
+- **Data:** https://github.com/rjat12/cs441-steam-complaint-classifier/tree/main/data —
+  the labelled splits are in `data/splits/` (`train.csv`, `val.csv`, `test.csv`), the
+  sampling pools in `data/pool/`, and the raw drafted annotations in
+  `data/annotations/`. `data/raw/` (the 28,500-review scrape) is git-ignored and
+  reproducible with `make scrape`.
 
 ### Group members and contributions
 
