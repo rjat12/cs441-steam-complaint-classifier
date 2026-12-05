@@ -1,0 +1,288 @@
+{
+ "split": "test",
+ "annotator_a": "CLAUDE-draft",
+ "annotator_b": "SONNET-blind",
+ "n_compared": 200,
+ "n_split": 200,
+ "coverage": 1.0,
+ "bootstrap": 10000,
+ "per_label": {
+  "perf": {
+   "n": 200,
+   "pct_agree": 0.985,
+   "kappa": 0.9645,
+   "kappa_ci95": [
+    0.9193,
+    1.0
+   ],
+   "draft_pos_rate": 0.305,
+   "other_pos_rate": 0.3,
+   "confusion": {
+    "both_1": 59,
+    "draft_only": 2,
+    "other_only": 1,
+    "both_0": 138
+   }
+  },
+  "story": {
+   "n": 200,
+   "pct_agree": 0.99,
+   "kappa": 0.9757,
+   "kappa_ci95": [
+    0.9377,
+    1.0
+   ],
+   "draft_pos_rate": 0.285,
+   "other_pos_rate": 0.295,
+   "confusion": {
+    "both_1": 57,
+    "draft_only": 0,
+    "other_only": 2,
+    "both_0": 141
+   }
+  }
+ },
+ "exact_match_agreement": 0.975,
+ "offtopic": {
+  "draft": 1,
+  "other": 2,
+  "both": 1
+ },
+ "subsets": {
+  "borderline-flagged": {
+   "n": 11,
+   "perf": {
+    "pct_agree": 1.0,
+    "kappa": 1.0
+   },
+   "story": {
+    "pct_agree": 0.909,
+    "kappa": 0.744
+   }
+  },
+  "not-flagged": {
+   "n": 189,
+   "perf": {
+    "pct_agree": 0.984,
+    "kappa": 0.963
+   },
+   "story": {
+    "pct_agree": 0.995,
+    "kappa": 0.987
+   }
+  },
+  "stratum=random": {
+   "n": 100,
+   "perf": {
+    "pct_agree": 0.99,
+    "kappa": 0.968
+   },
+   "story": {
+    "pct_agree": 0.99,
+    "kappa": 0.97
+   }
+  },
+  "stratum=seeded": {
+   "n": 100,
+   "perf": {
+    "pct_agree": 0.98,
+    "kappa": 0.959
+   },
+   "story": {
+    "pct_agree": 0.99,
+    "kappa": 0.978
+   }
+  }
+ },
+ "rescoring": {
+  "TF-IDF": {
+   "thresholds": {
+    "perf": 0.6,
+    "story": 0.74
+   },
+   "draft_truth": {
+    "macro_f1": 0.5833,
+    "exact_match": 0.67,
+    "per_label": {
+     "perf": {
+      "precision": 0.8293,
+      "recall": 0.5574,
+      "f1": 0.6667
+     },
+     "story": {
+      "precision": 0.7778,
+      "recall": 0.3684,
+      "f1": 0.5
+     }
+    }
+   },
+   "other_truth": {
+    "macro_f1": 0.5924,
+    "exact_match": 0.665,
+    "per_label": {
+     "perf": {
+      "precision": 0.8293,
+      "recall": 0.5667,
+      "f1": 0.6733
+     },
+     "story": {
+      "precision": 0.8148,
+      "recall": 0.3729,
+      "f1": 0.5116
+     }
+    }
+   },
+   "delta_macro_f1": 0.0091,
+   "delta_ci95": [
+    -0.0088,
+    0.0334
+   ]
+  },
+  "MiniLM": {
+   "thresholds": {
+    "perf": 0.61,
+    "story": 0.78
+   },
+   "draft_truth": {
+    "macro_f1": 0.5311,
+    "exact_match": 0.64,
+    "per_label": {
+     "perf": {
+      "precision": 0.7544,
+      "recall": 0.7049,
+      "f1": 0.7288
+     },
+     "story": {
+      "precision": 0.8,
+      "recall": 0.2105,
+      "f1": 0.3333
+     }
+    }
+   },
+   "other_truth": {
+    "macro_f1": 0.5347,
+    "exact_match": 0.645,
+    "per_label": {
+     "perf": {
+      "precision": 0.7368,
+      "recall": 0.7,
+      "f1": 0.7179
+     },
+     "story": {
+      "precision": 0.8667,
+      "recall": 0.2203,
+      "f1": 0.3514
+     }
+    }
+   },
+   "delta_macro_f1": 0.0036,
+   "delta_ci95": [
+    -0.0203,
+    0.0314
+   ]
+  },
+  "DistilBERT": {
+   "thresholds": {
+    "perf": 0.81,
+    "story": 0.81
+   },
+   "draft_truth": {
+    "macro_f1": 0.6681,
+    "exact_match": 0.72,
+    "per_label": {
+     "perf": {
+      "precision": 0.8529,
+      "recall": 0.4754,
+      "f1": 0.6105
+     },
+     "story": {
+      "precision": 0.7321,
+      "recall": 0.7193,
+      "f1": 0.7257
+     }
+    }
+   },
+   "other_truth": {
+    "macro_f1": 0.6737,
+    "exact_match": 0.725,
+    "per_label": {
+     "perf": {
+      "precision": 0.8529,
+      "recall": 0.4833,
+      "f1": 0.617
+     },
+     "story": {
+      "precision": 0.75,
+      "recall": 0.7119,
+      "f1": 0.7304
+     }
+    }
+   },
+   "delta_macro_f1": 0.0056,
+   "delta_ci95": [
+    -0.01,
+    0.0241
+   ]
+  },
+  "per-label": {
+   "thresholds": {
+    "perf": 0.61,
+    "story": 0.81
+   },
+   "draft_truth": {
+    "macro_f1": 0.7272,
+    "exact_match": 0.73,
+    "per_label": {
+     "perf": {
+      "precision": 0.7544,
+      "recall": 0.7049,
+      "f1": 0.7288
+     },
+     "story": {
+      "precision": 0.7321,
+      "recall": 0.7193,
+      "f1": 0.7257
+     }
+    }
+   },
+   "other_truth": {
+    "macro_f1": 0.7242,
+    "exact_match": 0.735,
+    "per_label": {
+     "perf": {
+      "precision": 0.7368,
+      "recall": 0.7,
+      "f1": 0.7179
+     },
+     "story": {
+      "precision": 0.75,
+      "recall": 0.7119,
+      "f1": 0.7304
+     }
+    }
+   },
+   "delta_macro_f1": -0.003,
+   "delta_ci95": [
+    -0.0218,
+    0.0163
+   ]
+  }
+ },
+ "per_label_models": {
+  "perf": "MiniLM",
+  "story": "DistilBERT"
+ },
+ "ranking_draft_truth": [
+  "per-label",
+  "DistilBERT",
+  "TF-IDF",
+  "MiniLM"
+ ],
+ "ranking_other_truth": [
+  "per-label",
+  "DistilBERT",
+  "TF-IDF",
+  "MiniLM"
+ ],
+ "ranking_stable": true
+}

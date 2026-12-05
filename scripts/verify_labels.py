@@ -8,7 +8,7 @@ kappa reported for the data section.
   queue   -- fix a seeded random order over the split (written once, then reused)
   label   -- blind interactive labelling, resumable, one review at a time
   status  -- progress and running prevalence
-  build   -- export data/annotations/annotations_HUMAN-verify_<split>.csv
+  build   -- export to data/annotations/ (guarded: it would change the splits)
 
 Blindness. `queue` and `label` never open the draft store, and the prompt hides
 the sampling stratum -- the keyword-seed family a review matched -- which the
@@ -231,6 +231,19 @@ def cmd_status(a):
 
 
 def cmd_build(a):
+    """Export to data/annotations/ -- GUARDED, see the warning below."""
+    if not a.allow_split_change:
+        raise SystemExit(
+            "refusing to write into data/annotations/.\n\n"
+            "src/build_splits.py treats an item two annotators label differently as a\n"
+            "disagreement and holds it out of the gold labels until adjudicated.csv\n"
+            "resolves it. Dropping this file in and re-running `make splits` would\n"
+            "therefore shrink the test set below the 200 rows every reported number in\n"
+            "the report was computed on, and the results would no longer reproduce.\n\n"
+            "The agreement figures do not need this file: scripts/verify_agreement.py\n"
+            "reads reports/verify_labels.jsonl directly. Only pass\n"
+            "--allow-split-change if you intend to rebuild the splits and re-run every\n"
+            "model, and adjudicate the disagreements first.")
     store = load_store()
     if not store:
         raise SystemExit("no human labels recorded yet")
@@ -263,5 +276,9 @@ if __name__ == "__main__":
         if name == "label":
             q.add_argument("--limit", type=int, default=0,
                            help="stop after this many new labels this session")
+        if name == "build":
+            q.add_argument("--allow-split-change", action="store_true",
+                           help="write into data/annotations/, which changes what "
+                                "`make splits` produces -- read the refusal message first")
     a = ap.parse_args()
     a.fn(a)

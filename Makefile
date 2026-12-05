@@ -1,6 +1,7 @@
 PY := ./.venv/bin/python
+SOUT ?= /tmp/cs441_second_pass
 
-.PHONY: setup gpu verify scrape pools agreement vqueue vlabel vstatus vagree splits baseline distilbert embed perlabel ablate signif plots compare bundle smoke clean-smoke
+.PHONY: setup gpu verify scrape pools agreement vqueue vlabel vstatus vagree sexport sadd sagree splits baseline distilbert embed perlabel ablate signif plots compare bundle smoke clean-smoke
 setup:      ; python3 -m venv .venv && ./.venv/bin/pip install -q -r requirements.txt
 gpu:        ; ./.venv/bin/pip install -q -r requirements-gpu.txt
 verify:     ; $(PY) -m src.verify_games
@@ -10,7 +11,10 @@ agreement:  ; $(PY) -m src.agreement
 vqueue:     ; $(PY) scripts/verify_labels.py queue
 vlabel:     ; $(PY) scripts/verify_labels.py label
 vstatus:    ; $(PY) scripts/verify_labels.py status
-vagree:     ; $(PY) scripts/verify_labels.py build && $(PY) scripts/verify_agreement.py
+vagree:     ; $(PY) scripts/verify_agreement.py
+sexport:    ; $(PY) scripts/second_annotator.py export --split test --out $(SOUT)
+sadd:       ; $(PY) scripts/second_annotator.py add --split test --out $(SOUT)
+sagree:     ; $(PY) scripts/verify_agreement.py --other reports/second_labels.jsonl --other-name SONNET-blind
 splits:     ; $(PY) -m src.build_splits
 baseline:   ; $(PY) -m src.baseline_tfidf
 distilbert: ; $(PY) -m src.distilbert_train

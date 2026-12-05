@@ -14,9 +14,11 @@ from the graded proposal and it is reported here rather than buried.
 | Sampled for annotation | 1,500 train/val (12 games) + 200 test (7 disjoint games) |
 | Labels | 1,700 items, 2 binary labels each, drafted in one pass by Claude |
 | Annotator id in the data | `CLAUDE-draft` (column `annotators` in every split row) |
-| Independent second annotator | **none** |
-| Cohen's kappa | **not computed** — see below |
+| Independent *human* second annotator | **none** |
+| Independent second annotator (LLM, test set only) | `SONNET-blind`, 200 reviews |
 | Items flagged `BORDERLINE` by the drafter | 51 (40 train/val, 11 test) |
+| Cohen's kappa, drafts vs `SONNET-blind` | 0.964 (`perf`), 0.976 (`story`); 195/200 identical |
+| Caveat on that kappa | both annotators are Claude models — not human verification |
 | Items flagged `off-topic` | 6 of 1,700 (0.4%), kept with their labels |
 | Free-text note recorded | 1,525 of 1,700 items |
 
@@ -25,12 +27,13 @@ test 61 / 57 of 200.
 
 ## Why this matters for the reported numbers
 
-1. **Agreement cannot be reported as planned.** The proposal and the TA's feedback both
-   asked for two people labelling a shared subset with kappa reported. One drafter
-   produced all 1,700 labels, so there is nothing to correlate. `src/agreement.py` and
-   the adjudication path in `src/build_splits.py` are in place and will produce kappa the
-   moment a second annotator's CSV is dropped into `data/annotations/` — the pipeline
-   was built for two annotators and is running with one.
+1. **Human agreement cannot be reported as planned.** The proposal and the TA's feedback
+   both asked for two people labelling a shared subset with kappa reported. One LLM
+   drafter produced all 1,700 labels. A second *model* annotator (`SONNET-blind`) was
+   later run blind over the 200-review test set and agrees with the drafts at kappa
+   0.964 / 0.976, but both annotators are Claude models, so that figure does not stand
+   in for human agreement — see `docs/label_verification.md`. No human has re-labelled
+   any of it. The train/val labels have no second pass at all.
 2. **Model and labeller share a failure mode.** The labels encode one reader's
    interpretation of the codebook. A transformer that reads text the same way can agree
    with the labels for the same wrong reason, which inflates measured accuracy relative

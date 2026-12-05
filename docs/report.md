@@ -144,11 +144,12 @@ decisions the first draft did not cover. The rules that recurred:
 > the codebook above, and carry the annotator id `CLAUDE-draft` in every row of every
 > split. Three consequences:
 >
-> 1. **Inter-annotator agreement cannot be reported as planned.** One drafter produced
->    every label, so there is nothing to correlate. The two-annotator machinery is built
->    and unused: `src/agreement.py` computes Cohen's kappa, `src/build_splits.py` holds
->    out any item two annotators disagree on until it is adjudicated, and the annotation
->    tool pre-fills drafts and records a `changed` flag so a review pass yields a diff.
+> 1. **Human inter-annotator agreement cannot be reported as planned.** The proposal and
+>    the TA's feedback asked for two people labelling a shared subset with kappa reported;
+>    one LLM drafter produced all 1,700 labels instead. A second *model* annotator was
+>    later run blind over the whole test set, and the kappa is reported below — but two
+>    Claude models agreeing is not the same evidence as two people agreeing, and the
+>    human pass remains undone.
 > 2. **The model and the labeller can share a failure mode.** A transformer that reads
 >    text the way the drafter did may agree with the labels for the same wrong reason.
 >    §4 should be read as *agreement with a drafted label set*, not accuracy against
@@ -173,7 +174,8 @@ without biasing the estimate. The human labels are written under annotator id
 `HUMAN-verify` to a separate file, and exported in the standard schema so
 `src/agreement.py` reports them with no modification.
 
-`scripts/verify_agreement.py` then answers two separate questions. First, do the passes
+`scripts/verify_agreement.py` then answers two separate questions, for the human pass
+or for the second-model pass reported below — it takes either annotator's store. First, do the passes
 agree: per-label percent agreement and Cohen's kappa with a bootstrap CI, plus the 2×2
 confusion, which distinguishes *the drafts over-call this label* from *the drafts miss
 it* — a distinction a single agreement figure hides. Kappa is also reported separately on
@@ -186,13 +188,66 @@ each label set is printed. Nothing is re-tuned — the question is how the froze
 score under corrected truth. The protocol, and how each possible outcome should be
 reported, is set out in `docs/label_verification.md`.
 
-> **[TODO — results of the verification pass.]** Fill in once `make vagree` has been run:
-> number of reviews re-labelled, per-label kappa with CI, the direction of any systematic
-> skew in the confusion, and whether the model ranking in §4 changes under the human
-> labels. If the kappa is moderate, state here that it bounds the macro-F1 any model
-> could be measured at on this test set, and connect that to the 0.80 target in §4.1. If
-> the ranking moves, the human labels become the reported ground truth and §4 is revised
-> accordingly.
+**Result: a second annotator, not a human one.** The human pass described above is
+built but was not run. What *was* run is the same protocol with a different LLM as the
+second annotator: all 200 test reviews were re-labelled by Claude Sonnet reading the same
+codebook, with no access to the drafts and without the sampling stratum, under annotator
+id `SONNET-blind` (`scripts/second_annotator.py`, `make sagree`). Agreement with the
+drafts:
+
+| label | % agreement | Cohen's kappa | 95% CI (10k bootstrap) | draft positives | second-pass positives |
+|---|---|---|---|---|---|
+| `perf` | 98.5% | **0.964** | [0.919, 1.000] | 61 (30.5%) | 60 (30.0%) |
+| `story` | 99.0% | **0.976** | [0.938, 1.000] | 57 (28.5%) | 59 (29.5%) |
+
+Both labels are identical on 195 of 200 reviews (97.5%), and neither annotator shows a
+systematic skew — the confusions are 2 vs 1 on `perf` and 0 vs 2 on `story`, so neither
+pass over-calls a label relative to the other.
+
+**This is weaker evidence than it looks, and it is not human verification.** Both
+annotators are Claude models. Agreement that high is consistent with two different
+explanations — the codebook is explicit enough to pin the decisions down, or the two
+models share the same priors about what counts as a complaint — and this experiment
+cannot separate them. Consequence 2 of the disclosure above therefore stands unchanged: a
+transformer that reads text the way both annotators did can still agree with the labels
+for the same wrong reason. A kappa this high between two humans would license much
+stronger claims than it does here.
+
+**What it does establish**, which is narrower but still worth having: the labels are not
+arbitrary. A second labeller working only from the written codebook reproduces 97.5% of
+them, which means the codebook, not unstated case-by-case judgement, is carrying the
+decisions — and that is a property of the *documentation* that a reader can check. It
+also localises the ambiguity. Kappa on `story` falls to 0.74 on the 11 reviews the draft
+pass flagged `BORDERLINE`, against 0.99 on the other 189, so the flags mark genuinely
+contested items rather than being decorative.
+
+**The consequence for §4: none.** Re-scoring every frozen model on the same 200 rows with
+the same thresholds, changing only which label set is treated as ground truth:
+
+| model | macro-F1 (drafts) | macro-F1 (second pass) | delta | 95% CI of delta |
+|---|---|---|---|---|
+| TF-IDF + logreg | 0.583 | 0.592 | +0.009 | [−0.009, +0.033] |
+| frozen MiniLM + logreg | 0.531 | 0.535 | +0.004 | [−0.020, +0.031] |
+| DistilBERT | 0.668 | 0.674 | +0.006 | [−0.010, +0.024] |
+| per-label best | 0.727 | 0.724 | −0.003 | [−0.022, +0.016] |
+
+Every delta is under 0.01 with a CI containing zero, and the model ranking is identical
+under both label sets. So the results in §4 do not depend on which of the two annotators
+is believed, and the 0.80 target is missed by a margin far larger than any plausible
+label disagreement.
+
+**One draft label is wrong.** Of the five disagreements, `741f72eea7a6` (The Callisto
+Protocol, "the graphics were a bit buggy in some parts") is labelled `perf`=1 in the
+drafts, but the codebook explicitly excludes purely cosmetic bugs that do not stop play;
+the second annotator's 0 follows the rule and the draft does not. Two more are genuine
+rule ambiguities (forced upscaling plus an unreliable dodge; vaguely-named "issues"),
+one is a case where the draft follows the gameplay-versus-narrative pacing rule more
+closely than the second pass does, and the fifth was already flagged `BORDERLINE`.
+
+**The wrong label was not corrected.** Editing a test label after the models have been
+scored on it is fitting the test set, which is the one thing the single-scoring protocol
+in §2c exists to prevent. One error in 200 shifts macro-F1 by less than the bootstrap CIs
+in §4.1 already carry, and it is recorded here instead.
 
 ### 2c. Evaluation design
 

@@ -43,7 +43,7 @@ the same written rules the draft pass used, not a remembered version of them.
 make vqueue     # once; already committed, so normally a no-op
 make vlabel     # blind labelling, resumable, ^C-safe
 make vstatus    # progress, running prevalence, pace estimate
-make vagree     # export + agreement + re-scoring
+make vagree     # agreement + re-scoring against the human pass
 ```
 
 At the prompt: `1 0` means perf=1, story=0. Add `off` for an off-topic review,
@@ -53,10 +53,14 @@ crashing loses nothing.
 
 Labels land in `reports/verify_labels.jsonl` under annotator id `HUMAN-verify`,
 kept in a separate file from the drafts so neither pass can overwrite the other.
-`make vagree` also exports
-`data/annotations/annotations_HUMAN-verify_test.csv` in the standard schema,
-which means the pre-existing `src/agreement.py` picks the pass up with no
-changes and reports it alongside any other annotator.
+
+**They are deliberately *not* written into `data/annotations/`.** `build_splits.py`
+treats an item two annotators label differently as a disagreement and holds it
+out of the gold labels until `adjudicated.csv` resolves it, so dropping a second
+annotator's CSV in there and re-running `make splits` would shrink the test set
+below the 200 rows every reported number was computed on. Both `build`
+subcommands refuse unless given `--allow-split-change`, and the agreement
+figures do not need the export: `verify_agreement.py` reads the jsonl directly.
 
 ## What `make vagree` reports
 
@@ -105,3 +109,55 @@ they are.
 A systematic skew in the confusion (one pass consistently over-calling a label)
 is more informative than the kappa and should be quoted directly, because it
 points at a specific codebook rule rather than at vague noise.
+
+
+---
+
+# The second-annotator variant (what was actually run)
+
+The human pass above is built but was not run. The same protocol was run instead
+with a **different model** as the second annotator: `scripts/second_annotator.py`
+exports the test reviews as plain text batches carrying only item id, game,
+whether the review was recommended, and the review text — no labels, no stratum —
+and a separate model instance labels each batch from the codebook alone.
+
+```
+make sexport SOUT=/tmp/cs441_second_pass    # write the blind batches
+# run a second model over each batch_NN.txt -> out_NN.txt
+make sadd    SOUT=/tmp/cs441_second_pass    # ingest, validated against the manifest
+make sagree                                  # agreement + re-scoring
+```
+
+`sadd` validates every line against the batch manifest and refuses to silently
+accept a partial pass: it reports unparsable lines, unknown item ids, and any
+manifest item still missing.
+
+## Result (annotator `SONNET-blind`, all 200 test reviews)
+
+| label | % agreement | Cohen's kappa | 95% CI | draft positives | second-pass positives |
+|---|---|---|---|---|---|
+| `perf` | 98.5% | 0.964 | [0.919, 1.000] | 61 | 60 |
+| `story` | 99.0% | 0.976 | [0.938, 1.000] | 57 | 59 |
+
+Both labels identical on 195/200. Re-scoring every frozen model under each label
+set moves macro-F1 by less than 0.01 with every CI containing zero, and the model
+ranking is unchanged. Full output in `reports/agreement_SONNET-blind.json`.
+
+## How much this is worth
+
+Less than the numbers suggest, and the report says so. Both annotators are Claude
+models, so agreement this high is equally consistent with *the codebook is
+explicit* and with *the two models share priors*, and this design cannot
+distinguish them. It is **not** human verification and does not retire the
+caveat that the model and the labeller may fail together.
+
+What it does support: the labels are reproducible from the written codebook by a
+labeller that never saw them, which is a checkable property of the documentation;
+the `BORDERLINE` flags mark real contested items (`story` kappa 0.74 on those 11
+reviews against 0.99 on the rest); and the conclusions in §4 do not depend on
+which annotator is believed.
+
+Running the human pass would still be worth 25 minutes, because it is the only
+version that breaks the shared-prior confound. Nothing about the second pass
+blocks it — the two stores are separate files and `verify_agreement.py` takes
+either one.
