@@ -119,7 +119,8 @@ def show(r, pos, total, done):
     body = " ".join((r["review"] or "").split())
     print("\n" + "=" * 78)
     # stratum deliberately omitted: it names the keyword family the review matched
-    print(f"[{done + 1} labelled | #{pos} of {total}]  {r['game']}  |  "
+    print(f"[#{pos} of {total} in queue | {done} done, {total - done} left]  "
+          f"{r['game']}  |  "
           f"{'recommended' if str(r['voted_up']) == 'True' else 'NOT recommended'}  |  "
           f"{r['n_chars']}ch  |  {int(r['playtime_at_review_min']) // 60}h played")
     print("-" * 78)
