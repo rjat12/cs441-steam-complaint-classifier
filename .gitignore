@@ -4,3 +4,7 @@ __pycache__/
 data/raw/
 models/
 .DS_Store
+
+# Course materials (instructor PDFs/PPTX, not our work)
+CS 441 - Final Project*.pdf
+CS 441 - Final Project*.pptx
