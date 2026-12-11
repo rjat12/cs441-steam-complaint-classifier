@@ -1,27 +1,4 @@
-"""Compare a second annotator's labels against the LLM drafts, and re-score the models.
-
-Works for any second pass that writes the standard store format -- the blind
-human pass (`scripts/verify_labels.py`, annotator HUMAN-verify) or the blind
-second-model pass (`scripts/second_annotator.py`, annotator SONNET-blind).
-Point --other at its jsonl and name it with --other-name.
-
-Two questions, which are not the same question:
-
-  1. Do the two passes agree?  Per-label percent agreement and Cohen's kappa
-     with a bootstrap CI, plus the 2x2 confusion, so a systematic bias (one pass
-     over-calling a label) is visible rather than averaged away.
-
-  2. Would the reported results change if the second pass were ground truth?
-     Every model's frozen thresholds and saved test scores are re-scored twice
-     on the *same* rows -- once against the drafts, once against the second pass.
-     Restricting to a subset moves the metrics on its own, so only the delta on
-     identical rows is informative. Nothing is re-tuned.
-
-Usage:
-  python scripts/verify_agreement.py                                  # human pass
-  python scripts/verify_agreement.py --other reports/second_labels.jsonl \
-                                     --other-name SONNET-blind
-"""
+"""Compare a second annotator against the drafts, and re-score the models under both label sets."""
 import argparse
 import json
 import sys
@@ -36,8 +13,7 @@ from src.paths import POOL, REPORTS  # noqa: E402
 
 DRAFT = REPORTS / "draft_labels.jsonl"
 
-# (report json, saved per-item scores). Thresholds come from the report and are
-# never re-tuned here: the point is to re-score the frozen models.
+# (report json, saved per-item scores). Thresholds come from the report, never re-tuned.
 MODELS = {
     "TF-IDF": ("tfidf_logreg.json", "tfidf_test_scores.csv"),
     "MiniLM": ("embed_linear.json", "embed_test_scores.csv"),
@@ -160,9 +136,7 @@ def main():
     print(f"off-topic flags: draft {off_d.sum()}, {bname} {off_o.sum()}, "
           f"agreed {int((off_d & off_o).sum())}")
 
-    # Diagnostic subsets. NOT the headline: BORDERLINE items were flagged by the
-    # draft pass precisely because they were hard, so their kappa is expected to
-    # be lower and must not be mixed into the overall estimate.
+    # Diagnostic subsets, not the headline: BORDERLINE items are hard by construction.
     res["subsets"] = {}
     for tag, mask in [("borderline-flagged", borderline), ("not-flagged", ~borderline),
                       ("stratum=random", strata == "random"),

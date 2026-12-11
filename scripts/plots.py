@@ -1,6 +1,6 @@
-"""Figures for the report: PR curves per label, and macro-F1 with bootstrap CIs.
+"""Report figures: PR curves per label, macro-F1 with bootstrap CIs.
 
-Usage:  python scripts/plots.py   -> reports/figures/*.png
+Usage:  python scripts/plots.py
 """
 import json
 import sys

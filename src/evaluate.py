@@ -1,11 +1,4 @@
-"""One metric harness used by every model (baseline, embeddings, DistilBERT) so
-the numbers in the write-up are comparable.
-
-Primary metric: macro-F1 over the two labels.
-Also: per-label precision/recall/F1/support, exact-match accuracy, and the same
-figures restricted to the stratum=='random' subset (the keyword-seeded strata
-inflate label prevalence, so the random subset is the honest prevalence view).
-"""
+"""Shared metric harness: macro-F1, per-label P/R/F1, exact match, random-stratum view."""
 import json
 
 import numpy as np

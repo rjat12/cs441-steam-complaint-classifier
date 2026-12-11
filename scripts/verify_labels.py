@@ -1,24 +1,4 @@
-"""Blind human re-labelling of an already-drafted split, to validate the draft labels.
-
-Every label in reports/draft_labels.jsonl was produced by an LLM (annotator id
-CLAUDE-draft). This tool lets a human re-label the same reviews without seeing
-those drafts, so the two passes can be compared as independent annotators and a
-kappa reported for the data section.
-
-  queue   -- fix a seeded random order over the split (written once, then reused)
-  label   -- blind interactive labelling, resumable, one review at a time
-  status  -- progress and running prevalence
-  build   -- export to data/annotations/ (guarded: it would change the splits)
-
-Blindness. `queue` and `label` never open the draft store, and the prompt hides
-the sampling stratum -- the keyword-seed family a review matched -- which the
-draft pass *did* see. The human pass therefore labels under strictly less
-information than the drafts did, so the agreement it yields is a lower bound.
-
-Stopping early is fine. The queue is a uniform random permutation of the split,
-so any prefix of it is a uniform random sample and the agreement estimate stays
-unbiased at whatever point labelling stops.
-"""
+"""Blind re-labelling of an already-drafted split.  Subcommands: queue, label, status, build."""
 import argparse
 import csv
 import json

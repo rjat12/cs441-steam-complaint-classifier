@@ -1,9 +1,7 @@
-"""Pull raw English reviews for every configured game into data/raw/<appid>.jsonl
+"""Pull raw English reviews for the configured games into data/raw/.
 
 Usage:
-    python -m src.scrape                 # all games
-    python -m src.scrape --split test
-    python -m src.scrape --appid 1091500 --max 300
+    python -m src.scrape [--split test] [--appid 1091500] [--max 300]
 """
 import argparse
 import json

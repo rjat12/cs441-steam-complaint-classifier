@@ -1,26 +1,4 @@
-"""Proposed model: fine-tuned DistilBERT with two sigmoid outputs (multi-label).
-
-Same data, same metric harness and the same selection policy as the TF-IDF
-baseline, so the comparison in the write-up is apples to apples:
-
-  * epoch count *and* both thresholds are chosen on out-of-fold predictions over
-    train+val, with folds grouped by game. Tuning a precision >= 0.80 threshold on
-    the 343-row val split alone rests on about six `story` reviews and does not
-    transfer (see docs/data_provenance.md); grouped OOF gives ~300 `story`
-    positives to estimate precision from.
-  * the model is then refit on all of train+val for the chosen number of epochs
-  * the test split is scored exactly once, with the frozen thresholds
-
-Long reviews are truncated head+tail, not head-only: in this corpus the
-complaint is often the last sentence of an otherwise positive review, and
-10% of reviews are longer than the window.
-
-Runs on CUDA (Colab), Apple MPS, or CPU. Needs torch + transformers, which are
-not in this project's venv -- see notebooks/distilbert_colab.ipynb.
-
-Usage:
-    python -m src.distilbert_train --epochs 4 --folds 5
-"""
+"""Fine-tuned DistilBERT with two sigmoid outputs."""
 import argparse
 import json
 import random

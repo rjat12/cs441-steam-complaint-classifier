@@ -1,14 +1,4 @@
-"""Helpers for producing and recording the LLM draft labels.
-
-  print  -- emit a batch of pool items for labelling
-  add    -- record labels for a batch (idempotent; re-running a batch overwrites it)
-  build  -- turn the recorded labels into an annotator CSV the UI/pipeline can read
-  stats  -- distribution check
-
-The draft file is data/annotations/annotations_CLAUDE-draft_<split>.csv, with
-annotator id CLAUDE-draft, so the provenance is visible in every downstream
-artefact (build_splits copies the annotator ids into each split row).
-"""
+"""Produce and record the draft labels.  Subcommands: print, add, build."""
 import argparse
 import csv
 import json

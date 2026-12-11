@@ -1,11 +1,4 @@
-"""Exact + near-duplicate removal.
-
-Exact: hash of normalised text.
-Near:  MinHash (64 permutations) over word 3-gram shingles, banded LSH, then an
-       exact Jaccard check on candidate pairs. Copy-pasted review-bomb text and
-       boilerplate ("Pros: ... Cons: ...") is extremely common on Steam, and
-       leaving it in would leak between train and validation.
-"""
+"""Exact and near-duplicate removal: normalised hash, then MinHash LSH."""
 import hashlib
 import re
 from collections import defaultdict

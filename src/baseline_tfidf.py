@@ -1,20 +1,4 @@
-"""Baseline: TF-IDF features + one logistic regression per label (binary relevance).
-
-Word 1-2 grams catch phrases like "frame rate", char 3-5 grams catch typos and
-"unoptimised/unoptimized" spelling drift.
-
-Thresholds are chosen under the proposal's precision floor, but *not* on the
-343-row val split: with only 67 `story` positives there, the precision >= 0.80
-region of the val PR curve rests on about six reviews, and the threshold it picks
-(0.94) throws away almost all recall. Instead C and the two thresholds are chosen
-on out-of-fold predictions over train+val, with folds grouped by game so a review
-is never scored by a model that saw its own game. That gives ~500 `perf` and ~300
-`story` positives to estimate precision from. The held-out val split is still
-reported, as a single-fold check on the same choice. Test is scored once, with
-the thresholds frozen.
-
-Usage:  python -m src.baseline_tfidf
-"""
+"""Baseline: TF-IDF features and one logistic regression per label."""
 import argparse
 
 import joblib

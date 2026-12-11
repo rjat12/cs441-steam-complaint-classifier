@@ -1,19 +1,4 @@
-"""Merge annotations into gold labels and write game-disjoint train/val/test CSVs.
-
-  data/annotations/annotations_*.csv  (+ optional adjudicated.csv)
-  data/pool/{train_val,test}_pool.csv
-        -> data/splits/{train,val,test}.csv
-
-Rules
-  * one annotator on an item      -> that label is gold
-  * several annotators, all agree -> gold
-  * several annotators, disagree  -> gold only if adjudicated.csv resolves it,
-                                     otherwise held out and reported
-  * 'unsure' with no adjudication -> held out and reported
-  * train / val are split by GAME, never by review
-
-Usage:  python -m src.build_splits [--val-frac 0.2]
-"""
+"""Merge annotations into gold labels and write game-disjoint train/val/test CSVs."""
 import argparse
 import itertools
 

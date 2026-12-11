@@ -1,11 +1,4 @@
-"""Inter-annotator agreement on the doubly-labelled subset.
-
-Reads every data/annotations/annotations_*.csv, finds items labelled by more
-than one annotator, and reports per-label Cohen's kappa + percent agreement.
-Disagreements are written to reports/disagreements.csv for adjudication.
-
-Usage:  python -m src.agreement
-"""
+"""Per-label Cohen's kappa and percent agreement on doubly-labelled items."""
 import glob
 
 import pandas as pd

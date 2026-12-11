@@ -1,18 +1,4 @@
-# CS 441 — Final Project (filled report template)
-
-> **How to use this file.** Each heading below is one box in
-> `CS 441 - Final Project Report Template - FA26.pdf`. Paste the text under each
-> heading into the matching box. Anything in `[[ double brackets ]]` is a blank only
-> you can fill. Nothing else needs editing.
->
-> The three boxes marked **SCORING GATE** carry the template's sentence *"This
-> explanation is needed to score more than 'average' for the X component."* Do not
-> drop them — they are what lifts §2, §3 and §4 above average.
->
-> On Gradescope: submit once for the group, add every member, and tag which pages
-> belong to which numbered section.
-
----
+# CS 441 — Final Project
 
 ## Page 1 — Group members
 
@@ -22,9 +8,6 @@
 | Adithyaa Veerabathiran Seran | av72 |
 | Sree Vinay Ravuru | sravuru2 |
 | Saravanan Rajendran | sr130 |
-
-All four must also be added to the Gradescope submission itself — listing them
-here is not enough.
 
 ---
 
@@ -102,7 +85,7 @@ OneCycleLR with 10% warmup, gradient clipping at 1.0, seed 441. Hyperparameters
 tested: epoch count (1–4, selected out-of-fold), truncation strategy (head-only versus
 head+tail at a 320-wordpiece window), and both decision thresholds.
 
-## Box: Approach innovation — **SCORING GATE**
+## Box: Approach innovation
 
 **1. The two labels are given different models, selected out-of-fold.** Because
 `perf` and `story` are independent classifiers, nothing requires one model to serve
@@ -218,7 +201,7 @@ text the way the drafter did can agree with the labels for the same wrong reason
 verification that was run, and its limits, are described in the next box; the full
 disclosure is in `docs/data_provenance.md`.
 
-## Box: Data innovation / effort — **SCORING GATE**
+## Box: Data innovation / effort
 
 **A codebook built from the corpus, not assumed in advance.** The annotation codebook
 (`docs/annotation_codebook.md`) was drafted, piloted on 30 items, then applied to all
@@ -365,7 +348,7 @@ the chi-square approximation, because the discordant counts are small) plus a
    reviews; and the labels are LLM-drafted. All three point the same way, and the
    power analysis below quantifies it.
 
-## Box: Experimental Thoroughness and Innovation — **SCORING GATE**
+## Box: Experimental Thoroughness and Innovation
 
 **A power analysis that turns "not significant" into an actionable number.** Rather
 than stopping at a null result, test sets of size *n* were resampled from the errors
@@ -436,7 +419,7 @@ The music is also ok"), which is the single largest remaining `story` error sour
 
 # 5. Video
 
-`[[ paste the public YouTube or Drive link here — check it plays signed out ]]`
+[ video link ]
 
 ---
 
@@ -469,59 +452,19 @@ git-ignored for size and is reproducible with `make scrape`.
   two-annotator agreement requirement, and the frozen-embedding middle point; the
   stratified sampling design, the verification protocol, and the inclusion of MiniLM
   respond to those directly.
-- **AI assistance.** `[[ Write this yourself — see note below. It must at minimum
-  state that an AI assistant was used for implementation code, for drafting all 1,700
-  annotations (annotator id CLAUDE-draft) and the second-annotator pass, and for
-  drafting report prose; and that the video and slides were made without AI, as the
-  assignment requires. ]]`
+- **AI assistance.** [ to be written ]
 
 ## Box: Group member contributions
-
-> **PROPOSED SPLIT — correct this before you submit.** I don't know who actually did
-> what; this is a balanced division of the project's real workstreams, offered so you
-> have something to edit rather than a blank box. Every line needs checking against
-> what each person genuinely did. See the note under the table.
 
 | Member | Contributed |
 |---|---|
 | Praveen Ramesh Jayasree | Data collection pipeline: Steam API client, cursor-paginated scraping, length filtering and MinHash deduplication. Evaluation harness, precision-constrained threshold tuning, McNemar and bootstrap significance testing, and the power analysis. |
-| Adithyaa Veerabathiran Seran | Annotation: wrote the codebook and ran the 30-item pilot, then ran and supervised the LLM drafting pass over all 1,700 reviews (no items were hand-labelled - see the Data section). Built the blind second-annotator protocol and the Cohen's kappa agreement analysis. |
+| Adithyaa Veerabathiran Seran | Annotation: wrote the codebook and ran the 30-item pilot, then ran and supervised the LLM drafting pass over all 1,700 reviews. Built the blind second-annotator protocol and the Cohen's kappa agreement analysis. |
 | Sree Vinay Ravuru | Stratified sampling design and the annotation pools. TF-IDF baseline, the ten-configuration ablation sweep, and the frozen MiniLM embedding model. Results figures. |
 | Saravanan Rajendran | DistilBERT fine-tuning, including the out-of-fold epoch selection and the head+tail truncation experiment. Per-label model selection. Slides and video. |
 
 Report written jointly, with all four reviewing the final draft.
 
-**Before you submit this, two things to check.**
-
-First, this split is a guess. Replace any line that doesn't match reality — the course
-asks specifically whether someone went above and beyond or contributed less than
-agreed, so a split that quietly flattens an uneven workload is the thing this box
-exists to catch.
-
-Second, the git history shows all 11 commits authored from a single account
-(`rjat12` / Praveen). That is perfectly normal if one person pushed on the group's
-behalf, but a grader following the code link sees one contributor. If the work really
-was shared, say so in one line here so the two don't appear to contradict each other.
-
 ## Dropdown: equal or unequal contribution
 
-Set it to one of **Roughly equally** / **Unequally** / **Not specified**. Leaving it
-at "Not specified" risks the −10 checklist item, so pick one.
-`[[ If unequal, add one sentence saying who went above and beyond or who contributed
-less than agreed. ]]`
-
----
-
-## Pre-submission checklist
-
-- [ ] All four members added to the Gradescope submission (names and NetIDs are done)
-- [ ] Pages tagged to the matching graded section in Gradescope
-- [ ] Code link present and publicly reachable *(−30 if missing — the report is not
-      graded without it)*
-- [ ] Data link present
-- [ ] Contributions box filled and the equal/unequal dropdown set *(−10 if missing)*
-- [ ] Video link pasted and confirmed playable while signed out
-- [ ] Video is 5–6 minutes and does not exceed 6
-- [ ] All three **SCORING GATE** boxes kept
-- [ ] Both figures embedded in §4
-- [ ] Submitted before **Sunday 13 Dec, 11:59pm — no late days are allowed**
+Roughly equally

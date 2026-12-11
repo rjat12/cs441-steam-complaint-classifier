@@ -1,26 +1,4 @@
-"""Blind labelling pass by a second LLM annotator, independent of the drafts.
-
-The 1,700 draft labels all came from one annotator (`CLAUDE-draft`), so no
-inter-annotator agreement could be reported. This runs a genuinely separate
-annotator over the same test set: a different model, reading the same codebook,
-with no access to the drafts.
-
-  export  -- write review text batches for the annotator (no labels, no stratum)
-  add     -- ingest returned labels, validating against the batch manifest
-  status  -- coverage and prevalence
-  build   -- export to data/annotations/ (guarded: it would change the splits)
-
-What this is and is not. It measures whether two independent labellers converge
-on the codebook, which bounds how much of the label set is arbitrary. It is NOT
-human verification: both annotators are LLMs and may share a failure mode, so
-the §2b caveat about the model and the labeller failing together still stands.
-
-Blindness is structural, not promised. `export` writes item id, game, whether
-the review was recommended, and the review text -- nothing else. The sampling
-stratum is withheld (it names the keyword family the review matched, which the
-draft pass did see) and so is every draft label. The annotator is run on the
-batch files alone.
-"""
+"""Blind second-annotator pass over a split.  Subcommands: export, add, build."""
 import argparse
 import csv
 import json
