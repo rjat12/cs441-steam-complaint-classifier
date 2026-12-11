@@ -7,4 +7,9 @@ models/
 
 # Course materials (instructor PDFs/PPTX, not our work)
 CS 441 - Final Project*.pdf
-CS 441 - Final Project*.pptx
+CS 441 - Final Project Template.pptx
+
+# Video prep, kept local
+docs/video_script.md
+docs/video_fact_sheet.md
+CS441_final_project_slides.pptx
