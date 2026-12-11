@@ -18,8 +18,13 @@
 
 | Group Member Names | NetIDs |
 |---|---|
-| `[[ name ]]` | `[[ netid ]]` |
-| `[[ name, if any ]]` | `[[ netid ]]` |
+| Praveen Ramesh Jayasree | `[[ netid ]]` |
+| Adithyaa Veerabathiran Seran | `[[ netid ]]` |
+| Sree Vinay Ravuru | `[[ netid ]]` |
+| Saravanan Rajendran | `[[ netid ]]` |
+
+All four must also be added to the Gradescope submission itself — listing them
+here is not enough.
 
 ---
 
@@ -472,10 +477,27 @@ git-ignored for size and is reproducible with `make scrape`.
 
 ## Box: Group member contributions
 
-`[[ Write this yourself. Name each member and what they actually did — e.g. data
-collection and scraping, codebook and annotation, baseline models, DistilBERT
-fine-tuning, evaluation and significance testing, report, video. If you are working
-solo, say so explicitly here rather than leaving it blank: a blank box is the −10. ]]`
+Assign each workstream below to whoever actually did it, then delete this note.
+The workstreams are the real ones in this project:
+
+- scraping and the Steam API client; filtering and deduplication
+- stratified sampling design and the annotation pools
+- annotation codebook, the 30-item pilot, and labelling
+- blind second-annotator pass and the agreement analysis
+- TF-IDF baseline and the ablation sweep
+- frozen MiniLM embedding model
+- DistilBERT fine-tuning and the truncation experiment
+- evaluation harness, threshold tuning, significance testing and power analysis
+- figures
+- report
+- slides and video
+
+| Member | Contributed |
+|---|---|
+| Praveen Ramesh Jayasree | `[[ … ]]` |
+| Adithyaa Veerabathiran Seran | `[[ … ]]` |
+| Sree Vinay Ravuru | `[[ … ]]` |
+| Saravanan Rajendran | `[[ … ]]` |
 
 ## Dropdown: equal or unequal contribution
 
@@ -488,8 +510,8 @@ less than agreed. ]]`
 
 ## Pre-submission checklist
 
-- [ ] Group member names **and NetIDs** on page 1, and every member added to the
-      Gradescope submission
+- [ ] NetIDs filled in on page 1 (names are done), and all four members added to
+      the Gradescope submission
 - [ ] Pages tagged to the matching graded section in Gradescope
 - [ ] Code link present and publicly reachable *(−30 if missing — the report is not
       graded without it)*
