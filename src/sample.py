@@ -1,17 +1,4 @@
-"""Turn raw reviews into annotation pools.
-
-Pipeline per split:
-  load raw jsonl for that split's games
-    -> length + language filter
-    -> exact dedupe -> near-dup dedupe (within and across games)
-    -> assign sampling stratum (random / perf_seed / story_seed)
-    -> stratified sample, balanced across games and across voted_up
-    -> write data/pool/<split>_pool.csv  (+ .jsonl for the annotation UI)
-
-Usage:
-    python -m src.sample --split train_val
-    python -m src.sample --split test
-"""
+"""Turn raw reviews into stratified annotation pools."""
 import argparse
 import hashlib
 import json

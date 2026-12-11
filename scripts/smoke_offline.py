@@ -1,12 +1,4 @@
-"""Offline end-to-end smoke test: synthesises a fake review corpus, then runs
-sample -> annotate (simulated) -> agreement -> build_splits -> baseline.
-
-Proves the pipeline wiring without touching the network or data/. Everything
-lands in a throwaway directory. The numbers it prints are meaningless as
-results -- the data is synthetic.
-
-Usage:  python scripts/smoke_offline.py /tmp/smoke
-"""
+"""Offline end-to-end run on a synthetic corpus, no network or real data touched."""
 import hashlib
 import json
 import os

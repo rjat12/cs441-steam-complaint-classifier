@@ -1,10 +1,6 @@
-"""Collect every model's test report into one table for the write-up.
-
-Reads whatever reports exist, so it can be run after the baseline alone and
-again once the neural models have finished.
+"""Collect every model's test report into one table.
 
 Usage:  python scripts/compare_models.py
-        -> reports/model_comparison.csv  (+ markdown on stdout)
 """
 import csv
 import json

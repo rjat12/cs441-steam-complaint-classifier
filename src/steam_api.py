@@ -4,9 +4,7 @@ import urllib.parse
 
 import requests
 
-# Steam renamed this endpoint: /appreviews/<id> now 302s to the store homepage.
-# /ajaxappreviews/<id> is what the store page itself calls (confirmed by reading
-# the app page's own network requests). Same JSON shape and cursor protocol.
+# /appreviews/<id> now 302s to the store homepage; /ajaxappreviews/<id> is what works.
 APPREVIEWS = "https://store.steampowered.com/ajaxappreviews/{appid}"
 APPDETAILS = "https://store.steampowered.com/api/appdetails"
 UA = "cs441-steam-review-study/1.0 (academic coursework; contact via course staff)"

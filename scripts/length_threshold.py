@@ -1,14 +1,4 @@
-"""How much signal does the min_chars filter throw away?
-
-config/games.yaml drops reviews under `scrape.min_chars`. Set it too high and the
-corpus loses exactly the terse complaints the app would meet in production
-("unoptimised garbage, crashes constantly"); set it too low and annotators burn
-time on "good game". This prints, per length bucket, how many reviews there are
-and what share touch the perf/story seed vocabulary, so the threshold is a
-documented choice rather than a guess.
-
-Usage:  python scripts/length_threshold.py
-"""
+"""Measure how much complaint signal the min_chars filter discards."""
 import glob
 import json
 import sys

@@ -1,6 +1,4 @@
-"""Zip the minimum needed to fine-tune DistilBERT on Colab's GPU.
-
-The bundle is code + labelled splits only: no raw scrape, no models, no reports.
+"""Zip code and labelled splits for fine-tuning on Colab.
 
 Usage:  python scripts/make_colab_bundle.py [out.zip]
 """

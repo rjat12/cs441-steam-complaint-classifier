@@ -1,15 +1,4 @@
-"""Middle point between the two models (suggested in the proposal review):
-frozen sentence-embedding features + one logistic regression per label.
-
-No fine-tuning, so it isolates how much of DistilBERT's gain comes from
-contextual representations versus from task-specific fine-tuning.
-
-C and both thresholds are chosen on grouped-by-game out-of-fold predictions over
-train+val, the same policy as the other two models (see docs/data_provenance.md
-for why not on the val split).
-
-Usage:  python -m src.embed_linear   (needs sentence-transformers)
-"""
+"""Frozen sentence embeddings with one logistic regression per label."""
 import argparse
 
 import numpy as np

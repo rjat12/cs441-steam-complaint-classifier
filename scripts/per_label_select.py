@@ -1,11 +1,4 @@
-"""Pick the best model per label on OOF, then score that combination on test once.
-
-`perf` and `story` are independent classifiers, so nothing requires one model to
-serve both. Which model wins each label is decided on the out-of-fold numbers
-(never on test), and only the resulting combination is scored on test.
-
-Usage:  python scripts/per_label_select.py
-"""
+"""Pick each label's best model on OOF, then score that pair on test once."""
 import json
 import sys
 from pathlib import Path

@@ -1,8 +1,4 @@
-"""Vary the baseline's key design decisions and measure each one (rubric 3b).
-
-Everything is scored on grouped-by-game out-of-fold predictions over train+val,
-the same protocol used to pick the deployed configuration, so no ablation touches
-the test split. Each row changes one thing from the chosen setup.
+"""Vary the baseline's design decisions, each scored on grouped-by-game OOF.
 
 Usage:  python scripts/ablations.py
 """

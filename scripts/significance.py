@@ -1,19 +1,6 @@
-"""Is one model significantly better than another on the test set? (rubric 3c)
+"""McNemar's exact test and bootstrap CIs between models on the test set.
 
-Two tests, because they answer different questions:
-
-  * McNemar's exact test on paired per-label correctness. The two models saw the
-    same 200 reviews, so the right comparison is the discordant pairs: reviews one
-    got right and the other got wrong. Exact binomial, not the chi-square
-    approximation, because the discordant counts here are small (5-30).
-  * Bootstrap confidence intervals on macro-F1 and on the paired difference,
-    resampling reviews with replacement (10,000 draws, percentile interval). F1 is
-    not an average over reviews, so it has no closed-form standard error.
-
-Both are computed at each model's frozen threshold, the same operating point used
-in the results table. Nothing here is used to choose a model.
-
-Usage:  python scripts/significance.py [--boot 10000]
+Usage:  python scripts/significance.py [--power]
 """
 import argparse
 import itertools
