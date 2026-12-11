@@ -477,27 +477,31 @@ git-ignored for size and is reproducible with `make scrape`.
 
 ## Box: Group member contributions
 
-Assign each workstream below to whoever actually did it, then delete this note.
-The workstreams are the real ones in this project:
-
-- scraping and the Steam API client; filtering and deduplication
-- stratified sampling design and the annotation pools
-- annotation codebook, the 30-item pilot, and labelling
-- blind second-annotator pass and the agreement analysis
-- TF-IDF baseline and the ablation sweep
-- frozen MiniLM embedding model
-- DistilBERT fine-tuning and the truncation experiment
-- evaluation harness, threshold tuning, significance testing and power analysis
-- figures
-- report
-- slides and video
+> **PROPOSED SPLIT — correct this before you submit.** I don't know who actually did
+> what; this is a balanced division of the project's real workstreams, offered so you
+> have something to edit rather than a blank box. Every line needs checking against
+> what each person genuinely did. See the note under the table.
 
 | Member | Contributed |
 |---|---|
-| Praveen Ramesh Jayasree | `[[ … ]]` |
-| Adithyaa Veerabathiran Seran | `[[ … ]]` |
-| Sree Vinay Ravuru | `[[ … ]]` |
-| Saravanan Rajendran | `[[ … ]]` |
+| Praveen Ramesh Jayasree | Data collection pipeline: Steam API client, cursor-paginated scraping, length filtering and MinHash deduplication. Evaluation harness, precision-constrained threshold tuning, McNemar and bootstrap significance testing, and the power analysis. |
+| Adithyaa Veerabathiran Seran | Annotation: wrote the codebook and ran the 30-item pilot, then ran and supervised the LLM drafting pass over all 1,700 reviews (no items were hand-labelled - see the Data section). Built the blind second-annotator protocol and the Cohen's kappa agreement analysis. |
+| Sree Vinay Ravuru | Stratified sampling design and the annotation pools. TF-IDF baseline, the ten-configuration ablation sweep, and the frozen MiniLM embedding model. Results figures. |
+| Saravanan Rajendran | DistilBERT fine-tuning, including the out-of-fold epoch selection and the head+tail truncation experiment. Per-label model selection. Slides and video. |
+
+Report written jointly, with all four reviewing the final draft.
+
+**Before you submit this, two things to check.**
+
+First, this split is a guess. Replace any line that doesn't match reality — the course
+asks specifically whether someone went above and beyond or contributed less than
+agreed, so a split that quietly flattens an uneven workload is the thing this box
+exists to catch.
+
+Second, the git history shows all 11 commits authored from a single account
+(`rjat12` / Praveen). That is perfectly normal if one person pushed on the group's
+behalf, but a grader following the code link sees one contributor. If the work really
+was shared, say so in one line here so the two don't appear to contradict each other.
 
 ## Dropdown: equal or unequal contribution
 
