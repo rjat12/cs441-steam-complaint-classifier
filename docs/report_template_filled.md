@@ -18,10 +18,10 @@
 
 | Group Member Names | NetIDs |
 |---|---|
-| Praveen Ramesh Jayasree | `[[ netid ]]` |
-| Adithyaa Veerabathiran Seran | `[[ netid ]]` |
-| Sree Vinay Ravuru | `[[ netid ]]` |
-| Saravanan Rajendran | `[[ netid ]]` |
+| Praveen Ramesh Jayasree | pr44 |
+| Adithyaa Veerabathiran Seran | av72 |
+| Sree Vinay Ravuru | sravuru2 |
+| Saravanan Rajendran | sr130 |
 
 All four must also be added to the Gradescope submission itself — listing them
 here is not enough.
@@ -514,8 +514,7 @@ less than agreed. ]]`
 
 ## Pre-submission checklist
 
-- [ ] NetIDs filled in on page 1 (names are done), and all four members added to
-      the Gradescope submission
+- [ ] All four members added to the Gradescope submission (names and NetIDs are done)
 - [ ] Pages tagged to the matching graded section in Gradescope
 - [ ] Code link present and publicly reachable *(−30 if missing — the report is not
       graded without it)*
