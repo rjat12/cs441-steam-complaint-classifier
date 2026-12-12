@@ -585,6 +585,7 @@ Supporting documents: `docs/data_provenance.md` (labelling disclosure in full),
 ### Code and data
 
 - **Code:** https://github.com/rjat12/cs441-steam-complaint-classifier
+- **Video:** https://drive.google.com/file/d/1mITso81_U0Pldh8XWr4QCCQWny-6DLu5/view?usp=sharing
 - **Data:** https://github.com/rjat12/cs441-steam-complaint-classifier/tree/main/data —
   the labelled splits are in `data/splits/` (`train.csv`, `val.csv`, `test.csv`), the
   sampling pools in `data/pool/`, and the raw drafted annotations in
@@ -593,8 +594,15 @@ Supporting documents: `docs/data_provenance.md` (labelling disclosure in full),
 
 ### Group members and contributions
 
-[TODO — list every member and what each contributed. Add all members to the Gradescope
-submission.]
+| Member | Contributed |
+|---|---|
+| Praveen Ramesh Jayasree | Data collection pipeline: Steam API client, cursor-paginated scraping, length filtering and MinHash deduplication. Evaluation harness, precision-constrained threshold tuning, McNemar and bootstrap significance testing, and the power analysis. |
+| Adithyaa Veerabathiran Seran | Annotation: wrote the codebook and ran the 30-item pilot, then ran and supervised the LLM drafting pass over all 1,700 reviews. Built the blind second-annotator protocol and the Cohen's kappa agreement analysis. |
+| Sree Vinay Ravuru | Stratified sampling design and the annotation pools. TF-IDF baseline, the ten-configuration ablation sweep, and the frozen MiniLM embedding model. Results figures. |
+| Saravanan Rajendran | DistilBERT fine-tuning, including the out-of-fold epoch selection and the head+tail truncation experiment. Per-label model selection. Slides and video. |
+
+Report written jointly, with all four reviewing the final draft. Contribution was roughly
+equal.
 
 ### Acknowledgements
 

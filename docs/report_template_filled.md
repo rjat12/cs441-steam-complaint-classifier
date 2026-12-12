@@ -419,7 +419,7 @@ The music is also ok"), which is the single largest remaining `story` error sour
 
 # 5. Video
 
-[ video link ]
+https://drive.google.com/file/d/1mITso81_U0Pldh8XWr4QCCQWny-6DLu5/view?usp=sharing
 
 ---
 
