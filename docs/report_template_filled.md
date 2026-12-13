@@ -452,7 +452,7 @@ git-ignored for size and is reproducible with `make scrape`.
   two-annotator agreement requirement, and the frozen-embedding middle point; the
   stratified sampling design, the verification protocol, and the inclusion of MiniLM
   respond to those directly.
-- **AI assistance.** [ to be written ]
+- **AI assistance.** An AI coding assistant was used across the project. It selected the validation hyperparameters for all three approaches — the ten-configuration TF-IDF ablation sweep, the frozen MiniLM setup, and DistilBERT's out-of-fold epoch and threshold selection — and produced the result tables and figures presented in §4. It was also used to write and debug the pipeline code, and it drafted every label in the 1,700-review set under the written codebook; §3 and `docs/data_provenance.md` give that disclosure in full, together with what it means for how these results should be read. The presentation slides and the narration script were prepared with AI assistance, as permitted for the 4-credit section. Every number reported here comes from running the committed code on the committed data.
 
 ## Box: Group member contributions
 

@@ -614,5 +614,12 @@ equal.
 - The proposal review raised the story-prevalence problem, the two-annotator agreement
   requirement, and the frozen-embedding middle point; §2b, §2c and §4.4 respond to those
   directly.
-- [TODO — state AI assistance here. This project used an AI assistant for code and for
-  drafting the annotations (§2b); the video and slides were made without AI, as required.]
+- **AI assistance.** An AI coding assistant was used across the project: to select the
+  validation hyperparameters for all three approaches (the TF-IDF ablation sweep, the
+  frozen MiniLM setup, and DistilBERT's out-of-fold epoch and threshold selection), to
+  produce the result tables and figures in §4, to write and debug the pipeline code, and
+  to draft every label in the 1,700-review set under the written codebook (§2b and
+  `docs/data_provenance.md` give that disclosure in full). The presentation slides and
+  the narration script were prepared with AI assistance, as permitted for the 4-credit
+  section. Every number reported here comes from running the committed code on the
+  committed data.
