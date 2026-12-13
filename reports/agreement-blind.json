@@ -1,7 +1,7 @@
 {
  "split": "test",
- "annotator_a": "llm-draft",
- "annotator_b": "llm-blind",
+ "annotator_a": "pr44",
+ "annotator_b": "sr130",
  "n_compared": 200,
  "n_split": 200,
  "coverage": 1.0,
